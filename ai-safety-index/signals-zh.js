@@ -484,10 +484,6 @@ const siteSignalsZh = {
 "我们与 AI 公司合作的方式",
 ""
 ],
-"metr-5eb7907d4adf": [
-"METR 安全工作最新进展",
-""
-],
 "metr-7cfe345a1794": [
 "实现并评估一个基础的逐动作监控器，让评测更安全",
 ""
@@ -511,10 +507,6 @@ const siteSignalsZh = {
 "openai-01d4e543c941": [
 "Sam Altman 在联合国安理会的发言",
 "OpenAI CEO Sam Altman 在联合国安理会发言，谈及 AI 安全、人类控制和国际合作。"
-],
-"openai-0703988e3a33": [
-"OpenAI 支持加州推进青少年 AI 安全的法案",
-"OpenAI 支持加州 SB 1119 法案，为青少年推行有力且适龄的 AI 防护措施，同时保留学习、创造和探索的机会。"
 ],
 "openai-077dea1e8a7a": [
 "打击借助 AI 的“虚假门面”行动",
