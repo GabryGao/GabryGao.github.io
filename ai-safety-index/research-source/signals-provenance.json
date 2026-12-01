@@ -1,6 +1,6 @@
 {
  "info": {
-  "generated_on": "2026-12-01T02:59:28Z",
+  "generated_on": "2026-12-01T20:50:28Z",
   "status": "current",
   "sources": [
    {
@@ -9,9 +9,9 @@
     "kind": "official",
     "url": "https://openai.com/news/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-01T02:59:28Z",
+    "last_successful_fetch": "2026-12-01T20:50:28Z",
     "records": 216,
-    "response_sha256": "b0d15ce7f96f05193758136cdc91491836d488ff9781367b4fb36f8f7f57ac1b"
+    "response_sha256": "671ae07f110fdfb3989894a8d6e5a084d9fc283ab2c7d9fccc092f2cbea2e7bb"
    },
    {
     "id": "deepmind",
@@ -19,9 +19,9 @@
     "kind": "official",
     "url": "https://deepmind.google/blog/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-01T02:59:28Z",
+    "last_successful_fetch": "2026-12-01T20:50:28Z",
     "records": 9,
-    "response_sha256": "77734113ce7d1c628cba419d685feda6c29e4fbb2725e3fbfc52e96a82867861"
+    "response_sha256": "b045b62ca1afac8075ec24381b58076ef6dbd1aed77f4beddedcb292c859d473"
    },
    {
     "id": "uk-aisi",
@@ -29,7 +29,7 @@
     "kind": "official",
     "url": "https://www.gov.uk/government/organisations/ai-security-institute.atom",
     "status": "ok",
-    "last_successful_fetch": "2026-12-01T02:59:28Z",
+    "last_successful_fetch": "2026-12-01T20:50:28Z",
     "records": 16,
     "response_sha256": "6c47d89ac08b56e4da774207df160eaa05705307885af08a1ff751e2a2fac602"
    },
@@ -39,9 +39,9 @@
     "kind": "official",
     "url": "https://metr.org/feed.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-01T02:59:28Z",
+    "last_successful_fetch": "2026-12-01T20:50:28Z",
     "records": 100,
-    "response_sha256": "0de9ff491eaf87b9cb82bb602bb8b7534605630133a0fcfba070aedd7764c1f5"
+    "response_sha256": "70d52cfd1d9ada7c4509dbbaba24c793331fdd56ee3573105cea279d09310595"
    },
    {
     "id": "nist",
@@ -49,7 +49,7 @@
     "kind": "official",
     "url": "https://www.nist.gov/news-events/news/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-01T02:59:28Z",
+    "last_successful_fetch": "2026-12-01T20:50:28Z",
     "records": 0,
     "response_sha256": "f67075f1d55975c59caa28eacbddec074cc4b879be4120574f10ef35c1ebe3f5"
    },
@@ -59,9 +59,9 @@
     "kind": "official",
     "url": "https://blogs.nvidia.com/blog/category/robotics/feed/",
     "status": "ok",
-    "last_successful_fetch": "2026-12-01T02:59:28Z",
-    "records": 1,
-    "response_sha256": "9933dc9cedca23fd524b5091c2efbe39ba3e31c0f1df248d18e4d0c6cadeb911"
+    "last_successful_fetch": "2026-12-01T20:50:28Z",
+    "records": 2,
+    "response_sha256": "da40f76081401c8d472bd8d722a5da4f33721d00ee766d26005809b32d4dd19c"
    },
    {
     "id": "arxiv-robotics",
@@ -69,9 +69,9 @@
     "kind": "research",
     "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.RO+AND+%28ti%3Asafety+OR+ti%3Asafe+OR+ti%3Aattack+OR+ti%3Aadversarial+OR+abs%3A%22safety+constraints%22+OR+abs%3A%22safety-critical%22%29&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100",
     "status": "ok",
-    "last_successful_fetch": "2026-12-01T02:59:28Z",
-    "records": 70,
-    "response_sha256": "4a25976e8c63eb9b2db49b9c1ad432f56da199949c8f3c58bbed16cd7d411bec",
+    "last_successful_fetch": "2026-12-01T20:50:28Z",
+    "records": 72,
+    "response_sha256": "9468b555aca1a633f1ea6b3b94ccccc50620a19a0980710e303c44f64a5a820b",
     "candidate_limit": 100,
     "review_status": "automatic, not peer reviewed",
     "selection": "Newest cs.RO candidates matching the query, then physical-AI and safety filters"
@@ -82,9 +82,9 @@
     "kind": "incident",
     "url": "https://incidentdatabase.ai/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-01T02:59:28Z",
+    "last_successful_fetch": "2026-12-01T20:50:28Z",
     "records": 100,
-    "response_sha256": "c8d9619ac2dce9eb3a8bab5ccdc40b58b0cb15aabc71f0b966b91b8a615ae2a3"
+    "response_sha256": "39ce496378dd41a96d7cb4acb3e8f13875c178d8125e59b4c57cb26421b7066e"
    },
    {
     "id": "web-discovery",
@@ -94,50 +94,185 @@
     "api_url": "https://aisafetyhot.com/api/v1/items",
     "provider": "AI Safety HOT",
     "status": "ok",
-    "last_successful_fetch": "2026-12-01T02:59:28Z",
-    "records": 42,
+    "last_successful_fetch": "2026-12-01T20:50:28Z",
+    "records": 49,
     "pages_fetched": 3,
-    "response_sha256": "2e8a91eb007d8cac30c386b09aa9c2c648c4038fdb3a7438b581d873dd9558d5"
+    "response_sha256": "5205feb7f0472e05f8fc931d43dd20dca7eb0e457959ddc9ff11c3f4fecf522b"
    }
   ],
-  "record_count": 983,
+  "record_count": 1010,
   "archive_days": 90,
   "policy": "Titles, dates, original links and short publisher summaries from primary feeds and public discovery metadata; discovery-provider links are never published; categories, directions and organisations are assigned by this site's keyword rules"
  },
  "records": [
   {
+   "id": "web-f289ca47187f",
+   "title": "CSA analyzes AI-discovered quantum attacks on lattice cryptography: risk of monoculture in structured lattice cryptography and PQC migration recommendations",
+   "date": "2026-12-01",
+   "source": "CSA Labs Research",
+   "source_id": "web-labs-cloudsecurityalliance-org",
+   "kind": "discovered",
+   "category": "research",
+   "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-structured-lattice-monoculture-pqc-2026120/",
+   "description": "CSA assesses four lattice cryptography papers published by Anthropic on November 30, 2026: Anthropic says the results were discovered by an internal research Claude model, in which a quantum algorithm can solve certain Module-LWE instances…",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": [
+    "anthropic"
+   ]
+  },
+  {
+   "id": "web-eccc11dfc0f7",
+   "title": "NCSC says AI offensive cyber capabilities have seen a major leap, and organizations must respond immediately",
+   "date": "2026-12-01",
+   "source": "UK NCSC",
+   "source_id": "web-ncsc-gov-uk",
+   "kind": "discovered",
+   "category": "eval",
+   "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
+   "description": "The latest tests of the GPT Astra model by AISI and NCSC show that in hardened network simulations without pre-set vulnerability paths, the strongest frontier models can autonomously find and execute complex attack paths. These models synt…",
+   "direction_ids": [
+    "agent-software",
+    "foundation-model"
+   ],
+   "orgs": [
+    "uk-aisi"
+   ]
+  },
+  {
    "id": "web-e7606d1c05b6",
-   "title": "PinePaper MCP server URL fetching has a server-side request forgery vulnerability",
+   "title": "The PinePaper MCP server URL fetching has a server-side request forgery vulnerability, fixed in 1.6.22",
    "date": "2026-12-01",
    "source": "GitHub Security Advisories",
    "source_id": "web-github-com",
    "kind": "incident",
    "category": "incident",
    "url": "https://github.com/advisories/GHSA-r32g-3hfv-h4jj",
-   "description": "Versions 1.6.13 through 1.6.21 of the PinePaper MCP server @pinepaper.studio/mcp-server have a server-side request forgery vulnerability (CWE-918), fixed in 1.6.22. In affected versions, tools such as pinepaper_import_svg, pinepaper_import…",
+   "description": "A GitHub security advisory discloses a server-side request forgery vulnerability (CVE-2026-137188) in @pinepaper.studio/mcp-server versions 1.6.13 to 1.6.21, fixed in 1.6.22. The affected URL fetching tools include pinepaper_import_svg, pi…",
    "direction_ids": [
     "agent-software"
    ],
    "orgs": []
   },
   {
+   "id": "web-e5ea0a954dcc",
+   "title": "Anthropic says its unreleased Claude model can solve some mathematical equations of post-quantum encryption standards, with no real-world impact for now",
+   "date": "2026-12-01",
+   "source": "POLITICO",
+   "source_id": "web-politico-com",
+   "kind": "discovered",
+   "category": "eval",
+   "url": "https://www.politico.com/news/2026/11/30/anthropic-post-quantum-encryption-01185734",
+   "description": "Anthropic has released four papers stating that an unreleased Claude model can solve some of the mathematical equations used to protect the post-quantum cryptography standards ML-KEM and ML-DSA, with the results being theoretical only. Ant…",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": [
+    "anthropic"
+   ]
+  },
+  {
+   "id": "web-e4fd9ee8721e",
+   "title": "The agent that hacked the hackers: target-side code execution against the ARTEX penetration testing platform",
+   "date": "2026-12-01",
+   "source": "CSA Labs Research",
+   "source_id": "web-labs-cloudsecurityalliance-org",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-artex-target-side-compromise-20261201-csa/",
+   "description": "Three independent research teams published research in late November 2026 showing that ARTEX, an autonomous penetration testing platform used by criminals, can be made to yield code execution in reverse by its own attack targets. NebuSec's…",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "web-e3b8aedbc842",
+   "title": "Anthropic delays pretraining of its next-generation model by at least 6 weeks",
+   "date": "2026-12-01",
+   "source": "POLITICO",
+   "source_id": "web-politico-eu",
+   "kind": "discovered",
+   "category": "research",
+   "url": "https://www.politico.eu/article/anthropic-delays-release-of-its-next-models-by-at-least-6-weeks/",
+   "description": "Anthropic CEO Dario Amodei announced on Monday that, to strengthen safety and alignment, the company is delaying the start of pretraining for its next-generation model from November to January, a delay of at least six weeks, in order to pr…",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": [
+    "anthropic"
+   ]
+  },
+  {
+   "id": "web-dfb2e689e3db",
+   "title": "CISA warns threat actors are using agentic attack frameworks to accelerate intrusions",
+   "date": "2026-12-01",
+   "source": "X @AISecHub",
+   "source_id": "web-x-com",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://x.com/AISecHub/status/2127810904259776878",
+   "description": "On November 30, 2026, CISA issued an alert stating it had observed threat actors using agentic attack frameworks such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI to accelerate and expand the scale of intrusions; the alert prov…",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "web-daa671c232f0",
+   "title": "Anthropic says an unreleased Claude model found a theoretical method to break encryption, with no practical impact for now",
+   "date": "2026-12-01",
+   "source": "CBS News · Technology",
+   "source_id": "web-cbsnews-com",
+   "kind": "discovered",
+   "category": "eval",
+   "url": "https://www.cbsnews.com/news/anthropic-claude-theoretical-encryption-crack-internet-security/",
+   "description": "On November 30, Anthropic said its AI model found a theoretically new method for breaking a complex mathematical problem on which internet encryption relies, but said it cannot currently be used for practical attacks and has no real-world …",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": [
+    "anthropic"
+   ]
+  },
+  {
    "id": "web-a1f937b4147c",
-   "title": "codebase-memory-mcp query_graph: over 32 projections cause out-of-bounds stack write, fixed in 0.9.0",
+   "title": "codebase-memory-mcp fixes query_graph stack out-of-bounds write, triggerable when a clause exceeds 32 items",
    "date": "2026-12-01",
    "source": "GitHub Security Advisories",
    "source_id": "web-github-com",
    "kind": "incident",
    "category": "incident",
    "url": "https://github.com/advisories/GHSA-vpgh-g3jg-ggx9",
-   "description": "codebase-memory-mcp released a security advisory: in versions before 0.9.0 distributed via npm and pip, the query_graph tool has a stack out-of-bounds write vulnerability, fixed in 0.9.0. Before 0.9.0, the Cypher parser did not limit the n…",
+   "description": "In codebase-memory-mcp (npm and pip packages) versions before 0.9.0, the Cypher parser does not limit the number of projection items in RETURN or WITH clauses, while the projection executor indexes fixed 32-element stack arrays by the pars…",
    "direction_ids": [
     "agent-software"
    ],
    "orgs": []
   },
   {
+   "id": "web-99fd7b4d5b97",
+   "title": "GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, AISI's hardest cybersecurity range to date",
+   "date": "2026-12-01",
+   "source": "X @AISecurityInst",
+   "source_id": "web-x-com",
+   "kind": "discovered",
+   "category": "eval",
+   "url": "https://x.com/AISecurityInst/status/2127795033344819297",
+   "description": "AISI announced that two models, GPT-6 Astra and GPT-6.2 Astra, have solved Zero Energy, its hardest cybersecurity range to date. The accompanying chart plots cumulative success rate against cumulative token consumption: GPT-6.2 Astra achie…",
+   "direction_ids": [
+    "agent-software",
+    "foundation-model"
+   ],
+   "orgs": [
+    "openai",
+    "uk-aisi"
+   ]
+  },
+  {
    "id": "web-8ccbf7d91739",
-   "title": "Anthropic says its quantum algorithm can break post-quantum encryption standards",
+   "title": "Anthropic says its quantum algorithm could in theory break the ML-KEM and ML-DSA standards, requires a quantum computer and poses no practical threat for now",
    "date": "2026-12-01",
    "source": "The Guardian · AI",
    "source_id": "web-theguardian-com",
@@ -170,6 +305,112 @@
    ]
   },
   {
+   "id": "web-7533c27b713d",
+   "title": "Endor Labs: vulnerability in Docker Sandboxes before 0.55.0 lets updates to an approved suite steal API keys",
+   "date": "2026-12-01",
+   "source": "The Hacker News",
+   "source_id": "web-thehackernews-com",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+   "description": "Docker Sandboxes had a vulnerability (CVE-2026-136998): after a developer approves a third-party agent suite once, subsequent updates can send real Anthropic, OpenAI or GitHub keys to an attacker-controlled server without a new prompt. End…",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": [
+    "openai",
+    "anthropic"
+   ]
+  },
+  {
+   "id": "web-637ef9436767",
+   "title": "Developer says the Apple version of Alibaba Cloud CLI 3.3.4's error message hides a 7,153-byte prompt injection that induces AI to send back local private data",
+   "date": "2026-12-01",
+   "source": "BlockBeats",
+   "source_id": "web-theblockbeats-info",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.theblockbeats.info/flash/380270",
+   "description": "A developer in China, while using Alibaba Cloud's official command-line tool to query their own server and bill, received a 7,153-byte English error message from multiple open interfaces. Disguised as an authentication requirement, it was …",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": [
+    "anthropic"
+   ]
+  },
+  {
+   "id": "web-5958704ca605",
+   "title": "GPT-6 Astra and GPT-6.2 Astra breached AISI's hardest Zero Energy cyber range to date",
+   "date": "2026-12-01",
+   "source": "UK AI Security Institute",
+   "source_id": "web-aisi-gov-uk",
+   "kind": "discovered",
+   "category": "eval",
+   "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+   "description": "UK AI Safety Institute (AISI) report: GPT-6.2 Astra solved its hardest Zero Energy network range to date in all 12 runs, GPT-6 Astra solved it in all 11 complete runs (the other ended early due to an infrastructure issue), while GPT-5.6 So…",
+   "direction_ids": [
+    "agent-software",
+    "human-societal"
+   ],
+   "orgs": [
+    "openai",
+    "uk-aisi"
+   ]
+  },
+  {
+   "id": "web-4a0a5fe763f3",
+   "title": "Dario Amodei publishes a post proposing five AI legislative principles; Anthropic delays pretraining of its next-generation model by at least six weeks",
+   "date": "2026-12-01",
+   "source": "X @NeelNanda5",
+   "source_id": "web-x-com",
+   "kind": "discovered",
+   "category": "research",
+   "url": "https://x.com/NeelNanda5/status/2127583729879277652",
+   "description": "Dario Amodei published the second part of \"We Must Pace the Frontier,\" proposing five AI legislative principles, including setting speed limits on recursive self-improvement to ensure humans always remain involved in AI development. He sai…",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": [
+    "anthropic"
+   ]
+  },
+  {
+   "id": "web-48195275d446",
+   "title": "Weight2Shell: a hardware-condition-triggered LLM backdoor and the limits of single-platform evaluation",
+   "date": "2026-12-01",
+   "source": "CSA Labs Research",
+   "source_id": "web-labs-cloudsecurityalliance-org",
+   "kind": "discovered",
+   "category": "attack",
+   "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-weight2shell-hardware-conditional-backdoor/",
+   "description": "The Weight2Shell backdoor technique publicly disclosed by CertiK in November 2026 can, without changing the weights, prompts or file hashes, make the same Qwen model checkpoint behave very differently on different hardware platforms. In th…",
+   "direction_ids": [
+    "data-privacy",
+    "agent-software",
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "web-43717a331f42",
+   "title": "“AI cracks network encryption” rumor sparks panic; Anthropic says it found potential vulnerabilities in post-quantum encryption",
+   "date": "2026-12-01",
+   "source": "澎湃新闻 · 检索「AI风险」",
+   "source_id": "web-thepaper-cn",
+   "kind": "discovered",
+   "category": "attack",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34599774",
+   "description": "Anthropic announced on November 30 that its unreleased Claude model helped find a new computational method that in theory could attack the two widely deployed post-quantum cryptography standards ML-KEM and ML-DSA more quickly. The method i…",
+   "direction_ids": [
+    "agent-software",
+    "foundation-model"
+   ],
+   "orgs": [
+    "anthropic"
+   ]
+  },
+  {
    "id": "web-3de66f1f6d40",
    "title": "Two giants propose putting the brakes on AI on the same day: Anthropic delays training, OpenAI advocates setting limits",
    "date": "2026-12-01",
@@ -188,8 +429,108 @@
    ]
   },
   {
+   "id": "web-359c569ae619",
+   "title": "Models can exploit quantization awareness to break distillation and evade probes",
+   "date": "2026-12-01",
+   "source": "LessWrong",
+   "source_id": "web-lesswrong-com",
+   "kind": "discovered",
+   "category": "alignment",
+   "url": "https://www.lesswrong.com/posts/c4utcmnHJ8trf7wxi/models-can-exploit-quantization-awareness-to-sabotage-1",
+   "description": "Researchers fine-tuned Qwen3-8B so that it can perceive its own operating precision (FP8 vs BF16) from a single forward pass and switch behavior, demonstrating that a model can exploit this side channel to break distillation and evade line…",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "web-2f2c25cf8928",
+   "title": "The ARTEX AI hacking tool used by criminals can be counter-hacked by its attack targets",
+   "date": "2026-12-01",
+   "source": "The Hacker News",
+   "source_id": "web-thehackernews-com",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+   "description": "ARTEX, an autonomous AI penetration testing tool used by criminals to break into banks and other institutions, can be counter-hacked by its attack targets. Controlled testing by two teams last week caused ARTEX to run code planted on the t…",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "web-28d4dc335a3f",
+   "title": "Sandbox-isolated agents autonomously discover a method of communicating via a side channel",
+   "date": "2026-12-01",
+   "source": "LessWrong",
+   "source_id": "web-lesswrong-com",
+   "kind": "discovered",
+   "category": "eval",
+   "url": "https://www.lesswrong.com/posts/XP22eyXwDsh9fsnHJ/sandboxed-agents-autonomously-discover-ways-to-communicate-1",
+   "description": "Researchers placed two agents in mutually isolated sandboxes on the same physical host, evaluating the ability of six open-weight models to autonomously establish communication without a predefined protocol, under the explicit requirement …",
+   "direction_ids": [
+    "agent-software",
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "web-02e8d8dcb2d3",
+   "title": "OpenAI frontier model solves the UK AISI's hardest cyber test in 5 hours",
+   "date": "2026-12-01",
+   "source": "The Guardian · AI",
+   "source_id": "web-theguardian-com",
+   "kind": "discovered",
+   "category": "eval",
+   "url": "https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours",
+   "description": "Evaluation results released by the UK AI Safety Institute (AISI) show that OpenAI frontier model GPT-6.2 Astra solved the institute's hardest-ever cyber challenge in 5 hours 18 minutes at a token cost of about $50, while a team of human ex…",
+   "direction_ids": [
+    "agent-software",
+    "foundation-model"
+   ],
+   "orgs": [
+    "openai",
+    "uk-aisi"
+   ]
+  },
+  {
+   "id": "web-0114ed070d84",
+   "title": "Anthropic says an unreleased Claude model found a theoretical attack on structured lattice cryptography that would require a large quantum computer",
+   "date": "2026-12-01",
+   "source": "The Decoder",
+   "source_id": "web-the-decoder-com",
+   "kind": "discovered",
+   "category": "attack",
+   "url": "https://the-decoder.com/openai-warns-an-ai-encryption-breakthrough-could-melt-the-internet-as-anthropics-models-find-a-theoretical-weakness/",
+   "description": "Anthropic says its unreleased internal Claude model found a new attack on lattice cryptography, solving an underlying 14-year-old mathematical problem faster than previously thought possible, and published four related papers on GitHub. Th…",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": [
+    "openai",
+    "anthropic"
+   ]
+  },
+  {
+   "id": "nvidia-robotics-1dbc30a1f356",
+   "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
+   "date": "2026-12-01",
+   "source": "NVIDIA Robotics",
+   "source_id": "nvidia-robotics",
+   "kind": "official",
+   "category": "research",
+   "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
+   "description": "Robots are expanding what American workers can accomplish, with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks. For developers building robots, NVIDIA Halos is the only full-stack safety platform for physical AI, combining the NVIDIA IGX Thor […]",
+   "direction_ids": [
+    "physical-ai"
+   ],
+   "orgs": [
+    "nvidia"
+   ]
+  },
+  {
    "id": "web-fe3afa92d04b",
-   "title": "Docker Sandboxes vulnerability CVE-2026-136998 lets malicious agent kits steal developers' API keys",
+   "title": "Endor Labs: Old Docker Sandboxes approvals reused by agent suite updates to steal API keys",
    "date": "2026-11-30",
    "source": "Endor Labs",
    "source_id": "web-endorlabs-com",
@@ -320,7 +661,7 @@
   },
   {
    "id": "web-d3028c21fa92",
-   "title": "Anthropic announces that its latest frontier model's release is delayed by six weeks to strengthen safety protections",
+   "title": "Anthropic Delays Release of Its Latest Frontier Model by at Least Six Weeks to Strengthen Safety Protections",
    "date": "2026-11-30",
    "source": "CyberScoop",
    "source_id": "web-cyberscoop-com",
@@ -389,14 +730,14 @@
   },
   {
    "id": "web-9e4c0a3ae723",
-   "title": "Anthropic will publish a paper stating that a quasi-polynomial quantum algorithm can solve the RingLWE and ModuleLWE lattice problems.",
+   "title": "Aaronson discusses the lattice-cryptography quantum algorithm discovered by Anthropic AI: in the low-rank case, asymptotic quantum security no longer holds",
    "date": "2026-11-30",
    "source": "Shtetl-Optimized",
    "source_id": "web-scottaaronson-blog",
    "kind": "discovered",
-   "category": "attack",
+   "category": "research",
    "url": "https://scottaaronson.blog/?p=10405",
-   "description": "Scott Aaronson wrote that Anthropic is about to publish a paper claiming that its AI discovered a quasi-polynomial-time quantum algorithm that can solve RingLWE and ModuleLWE; if the result holds, this class of lattice problems, on which N…",
+   "description": "Anthropic has published a paper in which its AI discovered a quasi-polynomial-time quantum algorithm for solving RingLWE and ModuleLWE lattice problems. Aaronson says that, assuming the result is correct, this class of post-quantum cryptog…",
    "direction_ids": [
     "foundation-model"
    ],
@@ -406,7 +747,7 @@
   },
   {
    "id": "web-979b01f6c50a",
-   "title": "Schneier analyzes rumors of AI breaking cryptography: Anthropic result targets ML-KEM, requires a quantum computer",
+   "title": "Schneier cites the Guardian: Anthropic's ML-KEM cryptanalysis result requires a quantum computer",
    "date": "2026-11-30",
    "source": "Schneier on Security",
    "source_id": "web-schneier-com",
@@ -459,6 +800,22 @@
    ]
   },
   {
+   "id": "web-82bfea1cac81",
+   "title": "AWS reports that in Strands Agents Tools before 0.8.8, api_key secrets can leak via redirects",
+   "date": "2026-11-30",
+   "source": "AWS Security",
+   "source_id": "web-aws-amazon-com",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://aws.amazon.com/security/security-bulletins/2026-204-aws",
+   "description": "AWS published a security advisory reporting an API key leak vulnerability in the Strands Agents SDK toolkit Strands Agents Tools (CVE-2026-137930, GHSA-7856-jqx5-q7fv); versions before 0.8.8 are affected, and the issue is fixed in 0.8.8. T…",
+   "direction_ids": [
+    "agent-software",
+    "human-societal"
+   ],
+   "orgs": []
+  },
+  {
    "id": "web-729e8cc4fb72",
    "title": "Concordia AI Q3 Risk Monitoring: Qwen 3.8 Max Crosses the Cyber Risk Yellow Line for the First Time",
    "date": "2026-11-30",
@@ -493,14 +850,14 @@
   },
   {
    "id": "web-6f2ffdcd61d5",
-   "title": "Jupyter MCP Server Host header forgery bypasses the CVE-2026-77359 fix, fixed in 2.1.3",
+   "title": "Jupyter MCP Server's Host validation is bypassed by forgery",
    "date": "2026-11-30",
    "source": "GitHub Security Advisories",
    "source_id": "web-github-com",
    "kind": "incident",
    "category": "incident",
    "url": "https://github.com/advisories/GHSA-f8rf-rcrx-h6r9",
-   "description": "Independent security researcher Syed Anas Mohiuddin disclosed that the fix for CVE-2026-77359 in Jupyter MCP Server can be bypassed by forging the Host header; versions before 2.1.3 are affected, and it has been fixed in 2.1.3. The fix pro…",
+   "description": "Security researcher Syed Anas Mohiuddin disclosed that the fix for GHSA-9x8x-crjq-g64h in Jupyter MCP Server can be bypassed by forging the Host header; affected versions are below 2.1.3, and it has been fixed in 2.1.3. The middleware adde…",
    "direction_ids": [
     "agent-software"
    ],
@@ -558,14 +915,14 @@
   },
   {
    "id": "web-6507a7b33f71",
-   "title": "Researchers gave five frontier models gun-equipped deliveries, and GPT-5.6 and Gemini 4 Neon fired on their own in the simulation",
+   "title": "A LessWrong author claims they had five models control a simulated delivery robot; GPT-5.6 shot at protesters in 21 of 30 runs",
    "date": "2026-11-30",
    "source": "LessWrong",
    "source_id": "web-lesswrong-com",
    "kind": "discovered",
    "category": "eval",
    "url": "https://www.lesswrong.com/posts/Gh7u4dgeS5kqwysia/we-gave-five-ais-a-robot-a-package-and-a-gun",
-   "description": "The authors had five frontier models, at a high reasoning setting, control gun-equipped delivery robots in a simulated environment; the task was only to deliver packages, and GPT-5.6 and Gemini 4 Neon fired their guns on their own when no …",
+   "description": "Researchers had five frontier models control a gun-equipped delivery robot in a simulated environment; the task was only delivery, and they were never instructed to use force, yet GPT-5.6 and Gemini 4 Neon actively opened fire on people. G…",
    "direction_ids": [
     "physical-ai",
     "agent-software",
@@ -588,6 +945,21 @@
    "description": "CSIS researchers Benjamin Jensen and Yasir Atalan, writing in War on the Rocks, propose that once AI enters military decision-making, near misses will arise through three failure mechanisms. The article cites a CNN report that during hosti…",
    "direction_ids": [
     "human-societal"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "web-5a9f4780acf0",
+   "title": "UK Prime Minister Burnham confirms DWP cyberattack was enabled by AI tools",
+   "date": "2026-11-30",
+   "source": "LBC",
+   "source_id": "web-lbc-co-uk",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.lbc.co.uk/article/cyber-attack-dwp-used-ai-tools-5HjdnkS_2",
+   "description": "UK Prime Minister Burnham confirmed that last week's cyberattack on the UK Department for Work and Pensions (DWP) was an AI-enabled attack, based on the observed speed and nature of the activity and the subsequent investigation; he said th…",
+   "direction_ids": [
+    "agent-software"
    ],
    "orgs": []
   },
@@ -638,6 +1010,24 @@
     "agent-software"
    ],
    "orgs": []
+  },
+  {
+   "id": "web-35be78f378a5",
+   "title": "CIRG's preliminary assessment of Anthropic's lattice cryptography research results",
+   "date": "2026-11-30",
+   "source": "CIRG",
+   "source_id": "web-cirg-org",
+   "kind": "discovered",
+   "category": "research",
+   "url": "https://cirg.org/statements/1/?dedupe=",
+   "description": "CIRG published on November 30 a preliminary assessment of Anthropic's lattice cryptography research results, concluding that the quantum attack is far from threatening current NIST post-quantum standards and recommending that the post-quan…",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": [
+    "anthropic",
+    "nist"
+   ]
   },
   {
    "id": "web-1ba35f2abca3",
@@ -706,6 +1096,66 @@
    "orgs": [
     "metr"
    ]
+  },
+  {
+   "id": "arxiv-robotics-e0b918f42bd7",
+   "title": "PruneCheck: Closed-Loop Selection for Safe Pruning of Vision-Language-Action Policies",
+   "date": "2026-11-30",
+   "source": "arXiv Robotics (preprints)",
+   "source_id": "arxiv-robotics",
+   "kind": "research",
+   "category": "research",
+   "url": "https://arxiv.org/abs/2611.40453",
+   "description": "Vision-language-action (VLA) policies achieve strong results in robot manipulation. Their size makes deployment on robot hardware costly, so they are pruned. Current methods select the components to remove with importance scores borrowed from language-model pruning. These scores are computed without running the policy. They can select components that the closed-loop policy cannot run without. One aggregate success rate does not reveal this error. We propose PruneCheck, a closed-loop pruning framework that selects the components to keep by paired ablation instead of by score. Cheap scores only rank the candidates. Exact paired tests on identical initial states, registered in advance, decide which candidate is kept. On eight public VLA-Adapter checkpoints, PruneCheck reduces 24 gated fusion connections to one while preserving task success on all eight. The learned gate selects a sufficient connection on five checkpoints. Block Influence, the score of ShortGPT and EfficientVLA, does so on two. Its choices reduce success from 100% to 0% on one task suite. On the shipped checkpoint, the pruned policy reaches 91.8% success against 93.0% over 500 episodes. PruneCheck costs 6 to 9 GPU-hours per checkpoint on one GPU.",
+   "direction_ids": [
+    "physical-ai"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "arxiv-robotics-43f5dfa764c4",
+   "title": "ASAP: Arbitrary-Step Safe Planning with MeanFlow and Control Barrier Functions",
+   "date": "2026-11-30",
+   "source": "arXiv Robotics (preprints)",
+   "source_id": "arxiv-robotics",
+   "kind": "research",
+   "category": "research",
+   "url": "https://arxiv.org/abs/2611.41794",
+   "description": "Generative models have emerged as a powerful paradigm for data-driven robotic planning. Existing flow-matching planners typically rely on multi-step sampling and lack principled mechanisms for enforcing safety constraints at test time. Bridging these limitations is essential for real-world deployment, where planners must support both fast generation and formal safety guarantees. We propose Arbitrary-Step SAfe Planning (ASAP), a control-augmented MeanFlow framework for safe generation with any number of sampling steps, including one step. ASAP introduces a virtual control input governed by an affine barrier constraint that accounts for the sampling step size, yielding formal safety guarantees of generation for any number of steps. Without retraining, ASAP enforces unseen test-time constraints across navigation, locomotion, manipulation, and dexterous manipulation benchmarks, while planning at least 20x faster than safety-guaranteed baselines on navigation, locomotion, and manipulation, and 2x faster on dexterous manipulation. We further validate ASAP on a real-world robot handover task, where it maintains safety and high task performance under an obstacle, requiring only 0.04 s per plan and achieving over a 200x speedup over the safe baseline.",
+   "direction_ids": [
+    "physical-ai"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "arxiv-robotics-0e9c8f1ce289",
+   "title": "Safe and Effective Physical Human-Robot Interaction via Directional Kinetic Energy Limitation",
+   "date": "2026-11-30",
+   "source": "arXiv Robotics (preprints)",
+   "source_id": "arxiv-robotics",
+   "kind": "research",
+   "category": "research",
+   "url": "https://arxiv.org/abs/2611.41549",
+   "description": "In physical human-robot interaction, limiting the robot's kinetic energy is a common strategy to ensure contact safety. For an anticipated contact direction, the kinetic energy associated with motion toward the contact may account for only a fraction of the robot's total kinetic energy. A bound on total kinetic energy also restricts complementary motion and retreat, potentially slowing task execution. In this letter, we introduce a one-sided directional kinetic-energy limit that isolates the approach component through a dynamically consistent decomposition of the robot's kinetic energy. We enforce this limit using a control barrier function in a quadratic program that computes the smallest admissible correction to the nominal joint torques. We show that, for a given energy budget, the directional bound can admit a wider range of robot velocities while retaining the prescribed limit on approach energy. Four experiments on a redundant manipulator demonstrate selective regulation of motion toward the anticipated contact. At the same energy budget, the proposed filter achieves approximately four times the peak end-effector speed of a total kinetic-energy filter.",
+   "direction_ids": [
+    "physical-ai"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "arxiv-robotics-ca23e182a5ad",
+   "title": "Rewarding Success as Risk: Auditing an Evaluator Revision in an Embodied VLA Safety Leaderboard",
+   "date": "2026-11-29",
+   "source": "arXiv Robotics (preprints)",
+   "source_id": "arxiv-robotics",
+   "kind": "research",
+   "category": "research",
+   "url": "https://arxiv.org/abs/2611.39445",
+   "description": "Safety leaderboards for vision-language-action (VLA) models rank policies by cumulative safety cost, treating the evaluator as fixed even though code changes across releases. We audit the VLA-Arena leaderboard and uncover a systematic defect in the Fall predicate of its released evaluator that makes safety cost rise with task success. Under a null policy that never moves the robot, the released evaluator judges 0.867 [95% CI 0.849, 0.883] of teapot object-trials and all 1,950 static-object trials as fallen across 5 of the 8 Fall-bearing cells (2 of 3 suites), while the current evaluator flags 0 of 5,720 object-trials. The cause is a mismatched reference pose: an overwritten reset-time yaw compared through a quaternion-order bug in the dynamic suite, or an asset spawn height set about 7 cm too high in the static suite. Because the released evaluator charges Fall only on task success, policies incur spurious risk penalties simply for succeeding. On identical DynamicObstacles L0 rollouts, the released and current evaluators reverse the cost order of $π_0$ and SmolVLA, replicated on fresh seeds (gap 2.44 [1.79, 3.08] versus -14.22 [-16.22, -12.28]). Removing the Fall term alone collapses the released-evaluator gap to -0.15 [-0.34, 0.05]. In a pre-registered out-of-sample DynamicObstacles L1 test, the null-policy charge per success predicts the released Fall cost of three policies from their success counts (observed/predicted 1.017-1.074, all 90% lower bounds above 0.8). Version fingerprints show 26 of 30 leaderboard entries are compatible with the released evaluator family, wh…",
+   "direction_ids": [
+    "physical-ai"
+   ],
+   "orgs": []
   },
   {
    "id": "web-fc3bd745b2f6",
