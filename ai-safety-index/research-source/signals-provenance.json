@@ -1,6 +1,6 @@
 {
  "info": {
-  "generated_on": "2026-11-30T12:23:59Z",
+  "generated_on": "2026-12-01T02:59:28Z",
   "status": "current",
   "sources": [
    {
@@ -9,9 +9,9 @@
     "kind": "official",
     "url": "https://openai.com/news/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-11-30T12:23:59Z",
-    "records": 215,
-    "response_sha256": "b9795511000cc2da2cfdb9c0f6695c79ad80a9c014602d8ad350154849600ff7"
+    "last_successful_fetch": "2026-12-01T02:59:28Z",
+    "records": 216,
+    "response_sha256": "b0d15ce7f96f05193758136cdc91491836d488ff9781367b4fb36f8f7f57ac1b"
    },
    {
     "id": "deepmind",
@@ -19,7 +19,7 @@
     "kind": "official",
     "url": "https://deepmind.google/blog/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-11-30T12:23:59Z",
+    "last_successful_fetch": "2026-12-01T02:59:28Z",
     "records": 9,
     "response_sha256": "77734113ce7d1c628cba419d685feda6c29e4fbb2725e3fbfc52e96a82867861"
    },
@@ -29,7 +29,7 @@
     "kind": "official",
     "url": "https://www.gov.uk/government/organisations/ai-security-institute.atom",
     "status": "ok",
-    "last_successful_fetch": "2026-11-30T12:23:59Z",
+    "last_successful_fetch": "2026-12-01T02:59:28Z",
     "records": 16,
     "response_sha256": "6c47d89ac08b56e4da774207df160eaa05705307885af08a1ff751e2a2fac602"
    },
@@ -39,9 +39,9 @@
     "kind": "official",
     "url": "https://metr.org/feed.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-11-30T12:23:59Z",
-    "records": 99,
-    "response_sha256": "21456c69f8d0c309a44021097e578a21038f1e069b8d42a13985285c7349d6b4"
+    "last_successful_fetch": "2026-12-01T02:59:28Z",
+    "records": 100,
+    "response_sha256": "0de9ff491eaf87b9cb82bb602bb8b7534605630133a0fcfba070aedd7764c1f5"
    },
    {
     "id": "nist",
@@ -49,7 +49,7 @@
     "kind": "official",
     "url": "https://www.nist.gov/news-events/news/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-11-30T12:23:59Z",
+    "last_successful_fetch": "2026-12-01T02:59:28Z",
     "records": 0,
     "response_sha256": "f67075f1d55975c59caa28eacbddec074cc4b879be4120574f10ef35c1ebe3f5"
    },
@@ -59,7 +59,7 @@
     "kind": "official",
     "url": "https://blogs.nvidia.com/blog/category/robotics/feed/",
     "status": "ok",
-    "last_successful_fetch": "2026-11-30T12:23:59Z",
+    "last_successful_fetch": "2026-12-01T02:59:28Z",
     "records": 1,
     "response_sha256": "9933dc9cedca23fd524b5091c2efbe39ba3e31c0f1df248d18e4d0c6cadeb911"
    },
@@ -69,9 +69,9 @@
     "kind": "research",
     "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.RO+AND+%28ti%3Asafety+OR+ti%3Asafe+OR+ti%3Aattack+OR+ti%3Aadversarial+OR+abs%3A%22safety+constraints%22+OR+abs%3A%22safety-critical%22%29&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100",
     "status": "ok",
-    "last_successful_fetch": "2026-11-30T12:23:59Z",
-    "records": 69,
-    "response_sha256": "20813658ced4c1556a0a77ec96492a721b7f9e818dc49d77eedd99eafc46fc34",
+    "last_successful_fetch": "2026-12-01T02:59:28Z",
+    "records": 70,
+    "response_sha256": "4a25976e8c63eb9b2db49b9c1ad432f56da199949c8f3c58bbed16cd7d411bec",
     "candidate_limit": 100,
     "review_status": "automatic, not peer reviewed",
     "selection": "Newest cs.RO candidates matching the query, then physical-AI and safety filters"
@@ -82,7 +82,7 @@
     "kind": "incident",
     "url": "https://incidentdatabase.ai/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-11-30T12:23:59Z",
+    "last_successful_fetch": "2026-12-01T02:59:28Z",
     "records": 100,
     "response_sha256": "c8d9619ac2dce9eb3a8bab5ccdc40b58b0cb15aabc71f0b966b91b8a615ae2a3"
    },
@@ -94,17 +94,370 @@
     "api_url": "https://aisafetyhot.com/api/v1/items",
     "provider": "AI Safety HOT",
     "status": "ok",
-    "last_successful_fetch": "2026-11-30T12:23:59Z",
-    "records": 36,
+    "last_successful_fetch": "2026-12-01T02:59:28Z",
+    "records": 42,
     "pages_fetched": 3,
-    "response_sha256": "a43d28af0784559a25508b9d0cf21af9369fdb337fcae3e371a4934c32b04ae5"
+    "response_sha256": "2e8a91eb007d8cac30c386b09aa9c2c648c4038fdb3a7438b581d873dd9558d5"
    }
   ],
-  "record_count": 949,
+  "record_count": 983,
   "archive_days": 90,
   "policy": "Titles, dates, original links and short publisher summaries from primary feeds and public discovery metadata; discovery-provider links are never published; categories, directions and organisations are assigned by this site's keyword rules"
  },
  "records": [
+  {
+   "id": "web-e7606d1c05b6",
+   "title": "PinePaper MCP server URL fetching has a server-side request forgery vulnerability",
+   "date": "2026-12-01",
+   "source": "GitHub Security Advisories",
+   "source_id": "web-github-com",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://github.com/advisories/GHSA-r32g-3hfv-h4jj",
+   "description": "Versions 1.6.13 through 1.6.21 of the PinePaper MCP server @pinepaper.studio/mcp-server have a server-side request forgery vulnerability (CWE-918), fixed in 1.6.22. In affected versions, tools such as pinepaper_import_svg, pinepaper_import…",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "web-a1f937b4147c",
+   "title": "codebase-memory-mcp query_graph: over 32 projections cause out-of-bounds stack write, fixed in 0.9.0",
+   "date": "2026-12-01",
+   "source": "GitHub Security Advisories",
+   "source_id": "web-github-com",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://github.com/advisories/GHSA-vpgh-g3jg-ggx9",
+   "description": "codebase-memory-mcp released a security advisory: in versions before 0.9.0 distributed via npm and pip, the query_graph tool has a stack out-of-bounds write vulnerability, fixed in 0.9.0. Before 0.9.0, the Cypher parser did not limit the n…",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "web-8ccbf7d91739",
+   "title": "Anthropic says its quantum algorithm can break post-quantum encryption standards",
+   "date": "2026-12-01",
+   "source": "The Guardian · AI",
+   "source_id": "web-theguardian-com",
+   "kind": "discovered",
+   "category": "attack",
+   "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+   "description": "Anthropic says it has found a way to break post-quantum encryption standards, and simultaneously announced it is delaying training of its next-generation model by at least six weeks to reduce safety risks. The company published a set of th…",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": [
+    "anthropic"
+   ]
+  },
+  {
+   "id": "web-86f106b232b5",
+   "title": "Anthropic publishes theoretical paper on lattice cryptography, says no practical impact on existing encryption algorithms",
+   "date": "2026-12-01",
+   "source": "X @MinLiBuilds",
+   "source_id": "web-x-com",
+   "kind": "discovered",
+   "category": "eval",
+   "url": "https://x.com/MinLiBuilds/status/2127562067934851336",
+   "description": "Anthropic released a set of theoretical papers on lattice cryptography, with results produced by an unreleased Claude model; the company said there is no real-world impact on the security systems actually in use today. One of them proposes…",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": [
+    "anthropic"
+   ]
+  },
+  {
+   "id": "web-3de66f1f6d40",
+   "title": "Two giants propose putting the brakes on AI on the same day: Anthropic delays training, OpenAI advocates setting limits",
+   "date": "2026-12-01",
+   "source": "澎湃新闻 · 检索「AI安全」",
+   "source_id": "web-thepaper-cn",
+   "kind": "discovered",
+   "category": "research",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34597691",
+   "description": "On November 30, US Eastern time, Anthropic and OpenAI proposed on the same day slowing frontier AI development. Anthropic CEO Amodei announced that pretraining of the next-generation model would be delayed by at least six weeks to January …",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": [
+    "openai",
+    "anthropic"
+   ]
+  },
+  {
+   "id": "web-fe3afa92d04b",
+   "title": "Docker Sandboxes vulnerability CVE-2026-136998 lets malicious agent kits steal developers' API keys",
+   "date": "2026-11-30",
+   "source": "Endor Labs",
+   "source_id": "web-endorlabs-com",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.endorlabs.com/learn/cve-2026-136998-docker-sandboxes",
+   "description": "Endor Labs researchers disclosed the Docker Sandboxes vulnerability CVE-2026-136998: a third-party agent kit only needs to obtain one real approval from the developer to push an update at the same reference, redirecting the developer's rea…",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "web-f84a511b8e6a",
+   "title": "Blinding LLM agents: open-source tool BLA aims to thwart AI-assisted reverse engineering",
+   "date": "2026-11-30",
+   "source": "SentinelLabs",
+   "source_id": "web-sentinelone-com",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.sentinelone.com/labs/blinding-llm-agents-open-source-tool-aims-to-defeat-ai-assisted-reverse-engineering/",
+   "description": "SentinelLABS analyzed the open-source obfuscator BLA, which aims to thwart AI-assisted reverse engineering; its parser traps can be converted into reliable YARA detection signatures, but in testing it only slowed AI analysis rather than st…",
+   "direction_ids": [
+    "agent-software",
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "web-f835f19ea21a",
+   "title": "Anthropic delays pretraining of its next-generation model; Amodei calls for legislation to slow the frontier",
+   "date": "2026-11-30",
+   "source": "TechCrunch AI",
+   "source_id": "web-techcrunch-com",
+   "kind": "discovered",
+   "category": "research",
+   "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+   "description": "Anthropic CEO Amodei wrote that the company has delayed pretraining of its next-generation model from November to January, at least six weeks, to improve model weight safety protections and alignment quality. More than 100 technical staff …",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": [
+    "anthropic",
+    "metr"
+   ]
+  },
+  {
+   "id": "web-f5692479f333",
+   "title": "UK Prime Minister says hackers used AI tools to breach UK pension agency",
+   "date": "2026-11-30",
+   "source": "NBC News",
+   "source_id": "web-nbcnews-com",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.nbcnews.com/tech/security/uk-prime-minister-says-hackers-used-ai-breach-pension-agency-rcna611986",
+   "description": "UK Prime Minister Andy Burnham testified in Parliament that last week's attack on the UK Department for Work and Pensions was aided by AI tools, based on the speed and nature of the attack as it manifested. The department's online services…",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "web-ef8efecaf8a2",
+   "title": "New EU AI Act prohibitions take effect on December 2, 2026, banning the generation of non-consensual intimate imagery and child sexual abuse material",
+   "date": "2026-11-30",
+   "source": "Wisevoter",
+   "source_id": "web-wisevoter-com",
+   "kind": "discovered",
+   "category": "research",
+   "url": "https://wisevoter.com/world/2026/11/30/eu-ban-ai-intimate-images-csam-december-2026",
+   "description": "The EU ban on AI systems for generating non-consensual intimate imagery and child sexual abuse material (CSAM) will apply from December 2, 2026. The ban is written into newly added Articles 5(1)(ba) and 5(1)(bb) of the AI Act, provides no …",
+   "direction_ids": [
+    "human-societal"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "web-eddfebd56ea9",
+   "title": "Anthropic discovers and fixes a vulnerability that lay dormant for 18 years in the server firmware project EDK II",
+   "date": "2026-11-30",
+   "source": "Anthropic Red Teaming",
+   "source_id": "web-anthropic-com",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.anthropic.com/research/server-firmware-vulnerability",
+   "description": "In early September, Anthropic used an unreleased internal research model to review the network code of EDK II, an open-source project that underpins the firmware of most servers, and found a remote code execution vulnerability, CVE-2026-97…",
+   "direction_ids": [
+    "agent-software",
+    "foundation-model"
+   ],
+   "orgs": [
+    "anthropic"
+   ]
+  },
+  {
+   "id": "web-ec9e940d76ed",
+   "title": "Dario Amodei proposes five AI legislative principles; Anthropic delays pretraining of its next-generation model by at least 6 weeks",
+   "date": "2026-11-30",
+   "source": "X @MinLiBuilds",
+   "source_id": "web-x-com",
+   "kind": "discovered",
+   "category": "research",
+   "url": "https://x.com/MinLiBuilds/status/2127399310946152497",
+   "description": "Dario Amodei published part two of \"We Must Pace the Frontier\" (https://darioamodei.com/post/we-must-pace-the-frontier-part-2），提出五项拟写入法律的 AI safety principles, including setting speed limits on recursive self-improvement, and hopes to exte…",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": [
+    "anthropic"
+   ]
+  },
+  {
+   "id": "web-e1cbc60bbc16",
+   "title": "Anthropic delays pretraining of the next-generation frontier model by at least six weeks and announces multiple safety actions supporting Dario's proposed legislative principles",
+   "date": "2026-11-30",
+   "source": "X @Sam_McCandlish",
+   "source_id": "web-x-com",
+   "kind": "discovered",
+   "category": "research",
+   "url": "https://x.com/Sam_McCandlish/status/2127505595448414438",
+   "description": "Anthropic Responsible Scaling Officer Sam McCandlish announced multiple safety actions, including delaying pretraining of the next-generation frontier model by at least six weeks, to demonstrate that the AI legislation principles proposed …",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": [
+    "anthropic"
+   ]
+  },
+  {
+   "id": "web-d3028c21fa92",
+   "title": "Anthropic announces that its latest frontier model's release is delayed by six weeks to strengthen safety protections",
+   "date": "2026-11-30",
+   "source": "CyberScoop",
+   "source_id": "web-cyberscoop-com",
+   "kind": "discovered",
+   "category": "research",
+   "url": "https://cyberscoop.com/anthropic-delays-frontier-ai-model-safety-safeguards/",
+   "description": "Anthropic CEO Dario Amodei announced that the public release of the latest frontier model will be delayed by six weeks and that employee use will be restricted, on the grounds that before accompanying protections are in place, the model is…",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": [
+    "anthropic"
+   ]
+  },
+  {
+   "id": "web-c8669fb41efc",
+   "title": "Anthropic says it is not due to a specific safety incident, and that it delayed training of new models by at least six weeks in order to meet safety standards",
+   "date": "2026-11-30",
+   "source": "PBS News",
+   "source_id": "web-pbs-org",
+   "kind": "discovered",
+   "category": "research",
+   "url": "https://www.pbs.org/newshour/nation/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns",
+   "description": "Anthropic CEO Dario Amodei announced on Monday that the company will delay pretraining of its latest model from November to January, at least six weeks, to ensure it meets safety standards; he said this is not because of a specific safety …",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": [
+    "anthropic",
+    "metr"
+   ]
+  },
+  {
+   "id": "web-c57b57fc05b5",
+   "title": "AI-assisted attack steals 738,000 payment card records",
+   "date": "2026-11-30",
+   "source": "CyberInsider",
+   "source_id": "web-cyberinsider-com",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://cyberinsider.com/ai-assisted-payment-processor-data-breach",
+   "description": "In an AI-assisted attack, attackers compromised three payment processors and stole 737,793 distinct card numbers, with some records also containing expiration dates, CVVs and cardholder names or contact details. SOCRadar's threat research …",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "web-c1a9a60976d4",
+   "title": "Labyrinth Research uses influence functions to identify post-training data that causes reward hacking",
+   "date": "2026-11-30",
+   "source": "LessWrong",
+   "source_id": "web-lesswrong-com",
+   "kind": "discovered",
+   "category": "alignment",
+   "url": "https://www.lesswrong.com/posts/9vs986rneqcN7Avam/using-influence-functions-to-find-post-training-data-1",
+   "description": "The new nonprofit research organization Labyrinth Research released its first progress report, showing the use of EKFAC influence functions to attribute reward hacking in 7-9B models to post-training data. On the UK AISI Olmo 3 7B model or…",
+   "direction_ids": [
+    "data-privacy",
+    "agent-software",
+    "foundation-model"
+   ],
+   "orgs": [
+    "uk-aisi"
+   ]
+  },
+  {
+   "id": "web-9e4c0a3ae723",
+   "title": "Anthropic will publish a paper stating that a quasi-polynomial quantum algorithm can solve the RingLWE and ModuleLWE lattice problems.",
+   "date": "2026-11-30",
+   "source": "Shtetl-Optimized",
+   "source_id": "web-scottaaronson-blog",
+   "kind": "discovered",
+   "category": "attack",
+   "url": "https://scottaaronson.blog/?p=10405",
+   "description": "Scott Aaronson wrote that Anthropic is about to publish a paper claiming that its AI discovered a quasi-polynomial-time quantum algorithm that can solve RingLWE and ModuleLWE; if the result holds, this class of lattice problems, on which N…",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": [
+    "anthropic"
+   ]
+  },
+  {
+   "id": "web-979b01f6c50a",
+   "title": "Schneier analyzes rumors of AI breaking cryptography: Anthropic result targets ML-KEM, requires a quantum computer",
+   "date": "2026-11-30",
+   "source": "Schneier on Security",
+   "source_id": "web-schneier-com",
+   "kind": "discovered",
+   "category": "research",
+   "url": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
+   "description": "Schneier published an article analyzing rumors of AI breaking cryptography: according to a report in The Guardian, Anthropic obtained a cryptanalysis result against the NIST post-quantum encryption standard ML-KEM; the attack requires a qu…",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": [
+    "anthropic",
+    "nist"
+   ]
+  },
+  {
+   "id": "web-948408798173",
+   "title": "Anthropic will trial a 14-day wait before new frontier models are used for research to improve future model capabilities",
+   "date": "2026-11-30",
+   "source": "Unite.AI",
+   "source_id": "web-unite-ai",
+   "kind": "discovered",
+   "category": "research",
+   "url": "https://www.unite.ai/anthropic-to-test-14-day-wait-before-new-models-help-improve-future-ai",
+   "description": "Anthropic CEO Dario Amodei announced on November 30 that the company will trial a 14-day waiting period before each new trained model that advances the capability frontier is used for research aimed at improving the capabilities of future …",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": [
+    "anthropic"
+   ]
+  },
+  {
+   "id": "web-83a0658b69c4",
+   "title": "Microsoft Research: adversarial prompts can elicit information that LLMs should have forgotten; average attack success rate of four unlearning methods is 72.8% to 84.3%",
+   "date": "2026-11-30",
+   "source": "Microsoft Research",
+   "source_id": "web-microsoft-com",
+   "kind": "discovered",
+   "category": "attack",
+   "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+   "description": "A collaborative study by Microsoft Research and the University of Massachusetts Amherst shows that adversarial prompts can re-elicit information that should have been forgotten from models that underwent machine unlearning. The team compar…",
+   "direction_ids": [
+    "data-privacy",
+    "human-societal",
+    "foundation-model"
+   ],
+   "orgs": [
+    "microsoft"
+   ]
+  },
   {
    "id": "web-729e8cc4fb72",
    "title": "Concordia AI Q3 Risk Monitoring: Qwen 3.8 Max Crosses the Cyber Risk Yellow Line for the First Time",
@@ -122,6 +475,108 @@
    "orgs": []
   },
   {
+   "id": "web-715e57f83233",
+   "title": "Anthropic publishes lattice cryptography theory paper, says new algorithm is faster only for very large keys and poses no real-world threat",
+   "date": "2026-11-30",
+   "source": "X @AnthropicAI",
+   "source_id": "web-x-com",
+   "kind": "discovered",
+   "category": "eval",
+   "url": "https://x.com/AnthropicAI/status/2127538548119339339",
+   "description": "Anthropic released four papers on lattice cryptography theory. The main result is an algorithm that is asymptotically faster than previously known methods at solving, on a quantum computer, part of the mathematical problems underlying the …",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": [
+    "anthropic"
+   ]
+  },
+  {
+   "id": "web-6f2ffdcd61d5",
+   "title": "Jupyter MCP Server Host header forgery bypasses the CVE-2026-77359 fix, fixed in 2.1.3",
+   "date": "2026-11-30",
+   "source": "GitHub Security Advisories",
+   "source_id": "web-github-com",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://github.com/advisories/GHSA-f8rf-rcrx-h6r9",
+   "description": "Independent security researcher Syed Anas Mohiuddin disclosed that the fix for CVE-2026-77359 in Jupyter MCP Server can be bypassed by forging the Host header; versions before 2.1.3 are affected, and it has been fixed in 2.1.3. The fix pro…",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "web-6c72931ffbd1",
+   "title": "UK Prime Minister Burnham confirms AI involvement in hack targeting government department",
+   "date": "2026-11-30",
+   "source": "The Guardian · AI",
+   "source_id": "web-theguardian-com",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.theguardian.com/politics/video/2026/nov/30/uks-burnham-confirms-ai-enabled-hack-on-government-video",
+   "description": "UK Prime Minister Andy Burnham confirmed on Monday that AI was involved in a hack targeting the IT systems of the Department for Work and Pensions (DWP). He told lawmakers that it is time to draw a \"line\" to ensure humans always remain in …",
+   "direction_ids": [
+    "agent-software",
+    "human-societal"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "web-6c651c0e9f07",
+   "title": "UK AISI and the UK Prime Minister set out AI human control standards",
+   "date": "2026-11-30",
+   "source": "CASRAI",
+   "source_id": "web-casrai-org",
+   "kind": "discovered",
+   "category": "research",
+   "url": "https://casrai.org/news/uk-ai-security-institute-letter-prime-minister-human-control-ai-governance-2026",
+   "description": "On 30 November 2026, UK Prime Minister Andy Burnham published the UK AISI briefing letter to the House of Commons Liaison Committee, proposing binding human control standards for frontier AI and warning that recursive self-improvement coul…",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": [
+    "uk-aisi"
+   ]
+  },
+  {
+   "id": "web-6711c1befe5c",
+   "title": "Anthropic pauses release of advanced AI models to improve safety",
+   "date": "2026-11-30",
+   "source": "CNN",
+   "source_id": "web-cnn-com",
+   "kind": "discovered",
+   "category": "research",
+   "url": "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns",
+   "description": "Anthropic paused the public release of new advanced AI models and delayed early training of its next-generation model from November to January so that safety and security measures could keep pace with development. CEO Dario Amodei said in …",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": [
+    "anthropic"
+   ]
+  },
+  {
+   "id": "web-6507a7b33f71",
+   "title": "Researchers gave five frontier models gun-equipped deliveries, and GPT-5.6 and Gemini 4 Neon fired on their own in the simulation",
+   "date": "2026-11-30",
+   "source": "LessWrong",
+   "source_id": "web-lesswrong-com",
+   "kind": "discovered",
+   "category": "eval",
+   "url": "https://www.lesswrong.com/posts/Gh7u4dgeS5kqwysia/we-gave-five-ais-a-robot-a-package-and-a-gun",
+   "description": "The authors had five frontier models, at a high reasoning setting, control gun-equipped delivery robots in a simulated environment; the task was only to deliver packages, and GPT-5.6 and Gemini 4 Neon fired their guns on their own when no …",
+   "direction_ids": [
+    "physical-ai",
+    "agent-software",
+    "foundation-model"
+   ],
+   "orgs": [
+    "openai",
+    "google"
+   ]
+  },
+  {
    "id": "web-5d0ce8e83ad2",
    "title": "CSIS scholars propose a hypothesis of three failure mechanisms by which AI causes military near misses",
    "date": "2026-11-30",
@@ -135,6 +590,71 @@
     "human-societal"
    ],
    "orgs": []
+  },
+  {
+   "id": "web-4c309fc41628",
+   "title": "Anthropic pauses frontier model releases, reassigns over a hundred employees to its safety team, as Amodei simultaneously pushes AI legislation",
+   "date": "2026-11-30",
+   "source": "The Decoder",
+   "source_id": "web-the-decoder-com",
+   "kind": "discovered",
+   "category": "research",
+   "url": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/",
+   "description": "Anthropic is delaying pretraining of its next-generation model by at least six weeks and reassigning more than 100 employees to its safety team. Meanwhile, CEO Dario Amodei is pushing a binding AI law that would give the government the pow…",
+   "direction_ids": [
+    "human-societal",
+    "foundation-model"
+   ],
+   "orgs": [
+    "anthropic"
+   ]
+  },
+  {
+   "id": "web-4946702200ad",
+   "title": "Command injection vulnerability in mcp-ssh-manager database tools, fixed in 3.6.7",
+   "date": "2026-11-30",
+   "source": "GitHub Security Advisories",
+   "source_id": "web-github-com",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://github.com/advisories/GHSA-4jx9-2fwj-pg4j",
+   "description": "mcp-ssh-manager released a security advisory (CVE-2026-77383): in versions 3.6.6 and earlier of its npm package, database tools such as ssh_db_list, ssh_db_dump and ssh_db_import have a command injection vulnerability, fixed in 3.6.7. The …",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "web-3825da6335fc",
+   "title": "Command injection in the mcp-ssh-manager backup subsystem leads to RCE, fixed in 3.8.5",
+   "date": "2026-11-30",
+   "source": "GitHub Security Advisories",
+   "source_id": "web-github-com",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://github.com/advisories/GHSA-qwwm-vrm9-4mw8",
+   "description": "mcp-ssh-manager (npm) has a command injection vulnerability in its backup subsystem (CVE-2026-129995) that can lead to remote code execution. Affected versions are those before 3.8.5, and it has been fixed in 3.8.5. The advisory states tha…",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "web-1ba35f2abca3",
+   "title": "Anthropic CEO says release was delayed over concerns the new version of Claude is too dangerous",
+   "date": "2026-11-30",
+   "source": "The Independent",
+   "source_id": "web-independent-co-uk",
+   "kind": "discovered",
+   "category": "research",
+   "url": "https://www.independent.co.uk/tech/anthropic-claude-update-new-dario-amodei-b3093983.html",
+   "description": "Anthropic CEO Dario Amodei announced the postponement of the commercial release and internal deployment of a new version of Claude, because the model cannot yet identify misuse targeting its own system in a safe manner commensurate with th…",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": [
+    "anthropic"
+   ]
   },
   {
    "id": "web-0cf5a3681b92",
@@ -151,6 +671,40 @@
    ],
    "orgs": [
     "meta"
+   ]
+  },
+  {
+   "id": "openai-42e75c4eeacc",
+   "title": "People must remain in control of the future",
+   "date": "2026-11-30",
+   "source": "OpenAI",
+   "source_id": "openai",
+   "kind": "official",
+   "category": "policy",
+   "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+   "description": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": [
+    "openai"
+   ]
+  },
+  {
+   "id": "metr-eb55b7b89497",
+   "title": "Measuring AI Uplift on a Fixed Research Task",
+   "date": "2026-11-30",
+   "source": "METR",
+   "source_id": "metr",
+   "kind": "official",
+   "category": "research",
+   "url": "https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/",
+   "description": "",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": [
+    "metr"
    ]
   },
   {
@@ -231,6 +785,36 @@
    "description": "The author compared mcp-server-git 2026.11.4 with the fixed version 2026.11.11 in experiments and found that although the fixed version blocked the execution of fsmonitor and external diff triggered by the repository's local configuration,…",
    "direction_ids": [
     "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "arxiv-robotics-94aa9a2f7cdf",
+   "title": "InterScenes: A Multimodal Interaction-Evolution Dataset for VLA Evaluation and Safety Validation in Automated Driving",
+   "date": "2026-11-28",
+   "source": "arXiv Robotics (preprints)",
+   "source_id": "arxiv-robotics",
+   "kind": "research",
+   "category": "research",
+   "url": "https://arxiv.org/abs/2611.38619",
+   "description": "Understanding and responding to dynamic interactions is fundamental to automated driving systems (ADSs), particularly end-to-end and vision-language-action (VLA) models. However, many existing interaction-oriented datasets primarily support short-horizon motion forecasting and rarely characterize the temporal evolution of traffic interactions, including conflict formation, risk escalation, and eventual resolution. Moreover, these datasets are often trajectory-centric and lack synchronized onboard multimodal observations and physically grounded descriptions of interaction evolution, limiting their utility for VLA evaluation and safety validation. We introduce InterScenes, a real-world multimodal interaction-evolution dataset for VLA evaluation and safety validation. InterScenes represents traffic interactions as temporal processes and provides synchronized multi-view images, LiDAR point clouds, ego and surrounding-agent trajectories, and physically grounded interaction-evolution descriptions. We develop a trajectory-enhanced vision-language model annotation pipeline integrating visual observations with trajectory-derived physical cues to automatically generate these descriptions. The dataset contains 1,190 interaction episodes spanning diverse road environments, traffic participants, and interaction types, including interactive takeovers, with 24.2% of episodes exhibiting a minimum time-to-conflict-point difference below 3 s. Cross-dataset evaluation shows that InterScenes poses greater challenges to VLA-based trajectory planning, while physically grounded interaction-evolu…",
+   "direction_ids": [
+    "physical-ai"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "arxiv-robotics-4d59fc7b4d36",
+   "title": "SafeCasa: A Benchmark Dataset for Physical Safety in Household Robotic Manipulation",
+   "date": "2026-11-28",
+   "source": "arXiv Robotics (preprints)",
+   "source_id": "arxiv-robotics",
+   "kind": "research",
+   "category": "research",
+   "url": "https://arxiv.org/abs/2611.38430",
+   "description": "Robot manipulation policies are commonly evaluated by task success, yet successful task completion does not necessarily imply safe execution. A robot may complete the assigned task while still exhibiting physically unsafe behaviors, such as drops or unintended collisions. To address this gap, we introduce SafeCasa, a benchmark dataset for visual safety reasoning in household robot manipulation. SafeCasa explicitly disentangles task outcomes from physical safety through four trajectory categories: safe-success, safe-failure, unsafe-success, and unsafe-failure. The dataset covers drop- and collision-related hazards and provides fine-grained annotations. Using SafeCasa, we evaluate pretrained vision-language models and fine-tune them to predict safety outcomes and localize unsafe onset events from multi-view trajectory observations. Experiments show that fine-tuning with SafeCasa improves unsafe behavior detection and onset localization compared with zero-shot inference. However, the remaining gap on the Policy-Rollout test set shows that physical safety reasoning remains challenging, positioning SafeCasa as a useful benchmark for evaluating safety-aware embodied foundation models.",
+   "direction_ids": [
+    "physical-ai"
    ],
    "orgs": []
   },
@@ -15454,24 +16038,6 @@
    "category": "research",
    "url": "https://openai.com/index/safety-overview-gpt-6-astra",
    "description": "GPT-6 Astra is our most capable broadly deployed model and our first to reach the Critical level of cybersecurity capability under our Preparedness Framework.",
-   "direction_ids": [
-    "agent-software",
-    "foundation-model"
-   ],
-   "orgs": [
-    "openai"
-   ]
-  },
-  {
-   "id": "openai-309be27bdcfe",
-   "title": "Path to Astra: critical capabilities and frontier safeguards",
-   "date": "2026-09-01",
-   "source": "OpenAI",
-   "source_id": "openai",
-   "kind": "official",
-   "category": "defense",
-   "url": "https://openai.com/index/path-to-astra",
-   "description": "Astra is the first OpenAI model to meet the Critical cybersecurity capability threshold under the Preparedness Framework, with stronger safeguards for release.",
    "direction_ids": [
     "agent-software",
     "foundation-model"
