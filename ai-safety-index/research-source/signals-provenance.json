@@ -1,6 +1,6 @@
 {
  "info": {
-  "generated_on": "2026-12-02T16:42:10Z",
+  "generated_on": "2026-12-03T18:30:40Z",
   "status": "current",
   "sources": [
    {
@@ -9,9 +9,9 @@
     "kind": "official",
     "url": "https://openai.com/news/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-02T16:42:10Z",
-    "records": 216,
-    "response_sha256": "0acc9397248884ff01fb8a4619b8e10fef1de23a539c57f63b4fa3231d706cea"
+    "last_successful_fetch": "2026-12-03T18:30:40Z",
+    "records": 217,
+    "response_sha256": "caa35bbe8c5478497b8cc7c895f34f9895de014bbb3fd9c8b4bd7db7d15ad5bf"
    },
    {
     "id": "deepmind",
@@ -19,9 +19,9 @@
     "kind": "official",
     "url": "https://deepmind.google/blog/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-02T16:42:10Z",
+    "last_successful_fetch": "2026-12-03T18:30:40Z",
     "records": 9,
-    "response_sha256": "b045b62ca1afac8075ec24381b58076ef6dbd1aed77f4beddedcb292c859d473"
+    "response_sha256": "343863283b8d4a7f967800a36f66ea817e15fe5eeb49430188982644e0effef3"
    },
    {
     "id": "uk-aisi",
@@ -29,7 +29,7 @@
     "kind": "official",
     "url": "https://www.gov.uk/government/organisations/ai-security-institute.atom",
     "status": "ok",
-    "last_successful_fetch": "2026-12-02T16:42:10Z",
+    "last_successful_fetch": "2026-12-03T18:30:40Z",
     "records": 16,
     "response_sha256": "6c47d89ac08b56e4da774207df160eaa05705307885af08a1ff751e2a2fac602"
    },
@@ -39,9 +39,9 @@
     "kind": "official",
     "url": "https://metr.org/feed.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-02T16:42:10Z",
+    "last_successful_fetch": "2026-12-03T18:30:40Z",
     "records": 101,
-    "response_sha256": "1d1112674f0ef2ac752dadf42ecf5ddded28e6a1529ffc50c284a33aa3dd8bd8"
+    "response_sha256": "1cf8528f8e940d9dce341d4666934af09ed80230553eda4c8a4f8ecbef4be349"
    },
    {
     "id": "nist",
@@ -49,7 +49,7 @@
     "kind": "official",
     "url": "https://www.nist.gov/news-events/news/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-02T16:42:10Z",
+    "last_successful_fetch": "2026-12-03T18:30:40Z",
     "records": 0,
     "response_sha256": "12739554ba3096de37ef66f419bf99c35e5bab4f56cba210739c75db6ea4c107"
    },
@@ -59,9 +59,9 @@
     "kind": "official",
     "url": "https://blogs.nvidia.com/blog/category/robotics/feed/",
     "status": "ok",
-    "last_successful_fetch": "2026-12-02T16:42:10Z",
+    "last_successful_fetch": "2026-12-03T18:30:40Z",
     "records": 2,
-    "response_sha256": "7b20a68343878cc74990e54e4f135bdab1e52f077b382e1c1cc64d3d11823efc"
+    "response_sha256": "f4be9fb5d0ff7c1b7853b0148a1bed10b11181d4a331c7a0d8a5969e91da1c08"
    },
    {
     "id": "arxiv-robotics",
@@ -69,9 +69,9 @@
     "kind": "research",
     "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.RO+AND+%28ti%3Asafety+OR+ti%3Asafe+OR+ti%3Aattack+OR+ti%3Aadversarial+OR+abs%3A%22safety+constraints%22+OR+abs%3A%22safety-critical%22%29&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100",
     "status": "ok",
-    "last_successful_fetch": "2026-12-02T16:42:10Z",
+    "last_successful_fetch": "2026-12-03T18:30:40Z",
     "records": 72,
-    "response_sha256": "2ebb0a092bf44ba3b0e906284f374cf346c2308ae19328e9bbf9e51322408558",
+    "response_sha256": "73fed53fe435b97fd17b9c1b5861d8c3d70aa289cce228471ddbcde0224fa003",
     "candidate_limit": 100,
     "review_status": "automatic, not peer reviewed",
     "selection": "Newest cs.RO candidates matching the query, then physical-AI and safety filters"
@@ -82,9 +82,9 @@
     "kind": "incident",
     "url": "https://incidentdatabase.ai/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-02T16:42:10Z",
+    "last_successful_fetch": "2026-12-03T18:30:40Z",
     "records": 100,
-    "response_sha256": "39ce496378dd41a96d7cb4acb3e8f13875c178d8125e59b4c57cb26421b7066e"
+    "response_sha256": "38b449c369e7e0b7f3b848f8d96ea565a627b88cd5b928115b08cec020c8544e"
    },
    {
     "id": "web-discovery",
@@ -94,27 +94,363 @@
     "api_url": "https://aisafetyhot.com/api/v1/items",
     "provider": "AI Safety HOT",
     "status": "ok",
-    "last_successful_fetch": "2026-12-02T16:42:10Z",
-    "records": 51,
+    "last_successful_fetch": "2026-12-03T18:30:40Z",
+    "records": 43,
     "pages_fetched": 3,
-    "response_sha256": "92f2b3fd4b9dd996989ac392111d7549bebeddd3c3c92d1c55123edcd3c23dd4"
+    "response_sha256": "75596d948a2591f937392a20f03b4675299ca1d5d465cfeb05397441c40aad0c"
    }
   ],
-  "record_count": 1045,
+  "record_count": 1106,
   "archive_days": 90,
   "policy": "Titles, dates, original links and short publisher summaries from primary feeds and public discovery metadata; discovery-provider links are never published; categories, directions and organisations are assigned by this site's keyword rules"
  },
  "records": [
   {
+   "id": "web-ecda5066483c",
+   "title": "Monitorability Is Trainable: Post-Training for CoT Monitorability",
+   "date": "2026-12-03",
+   "source": "LessWrong",
+   "source_id": "web-lesswrong-com",
+   "kind": "discovered",
+   "category": "alignment",
+   "url": "https://www.lesswrong.com/posts/h8jvRHDAEYBFwgrgN/monitorability-is-trainable-post-training-for-cot",
+   "description": "",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "web-ec861be96022",
+   "title": "ChatGPT wrongful-death lawsuit says the woman \"paid with her life for the defendants' choices\"; senator demands answers from OpenAI",
+   "date": "2026-12-03",
+   "source": "Tech Times UK",
+   "source_id": "web-techtimes-co-uk",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.techtimes.co.uk/parents-sue-openai-chatgpt-epilepsy-medication-advice-1810682",
+   "description": "Bowen Wan's parents sued OpenAI and Altman on October 27, alleging that ChatGPT's advice to taper and stop epilepsy medication contributed to their daughter's death; the allegations have not yet been tested in court. The complaint states t…",
+   "direction_ids": [
+    "human-societal",
+    "foundation-model"
+   ],
+   "orgs": [
+    "openai"
+   ]
+  },
+  {
+   "id": "web-eb76141d2f1b",
+   "title": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
+   "date": "2026-12-03",
+   "source": "AI Alignment Forum",
+   "source_id": "web-alignmentforum-org",
+   "kind": "discovered",
+   "category": "alignment",
+   "url": "https://www.alignmentforum.org/posts/E9autEXtf8kfaGhg8/toward-a-science-of-rl-dynamics-introducing-trait-selection",
+   "description": "Researchers at Apollo Research propose Trait Selection Decomposition (TSD), which quantitatively decomposes the first-order change in trait frequency under RL into direct selection and within-class terms. The framework is validated across …",
+   "direction_ids": [
+    "human-societal"
+   ],
+   "orgs": [
+    "anthropic",
+    "uk-aisi"
+   ]
+  },
+  {
+   "id": "web-e93bdeeff391",
+   "title": "Tech giants jointly call for a rapid shift to post-quantum encryption to address new threats posed by AI",
+   "date": "2026-12-03",
+   "source": "WIRED Security and AI",
+   "source_id": "web-wired-com",
+   "kind": "discovered",
+   "category": "research",
+   "url": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/",
+   "description": "Tech companies including Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issued a joint statement on Wednesday evening supporting US government recommendations and calling on organizations to move to post-quantum…",
+   "direction_ids": [
+    "human-societal"
+   ],
+   "orgs": [
+    "openai",
+    "anthropic",
+    "google",
+    "microsoft"
+   ]
+  },
+  {
+   "id": "web-e61d7f55c38a",
+   "title": "Perplexity says it stopped an autonomous AI hacker seeking to steal its tokens, about 48,000 requests in 13 minutes",
+   "date": "2026-12-03",
+   "source": "India Today",
+   "source_id": "web-indiatoday-in",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.indiatoday.in/technology/news/story/perplexity-caught-a-rogue-ai-hacker-trying-to-steal-its-tokens-after-48000-requests-in-just-13-minutes-3052587-2026-12-03",
+   "description": "Perplexity released a security report on December 2 stating that it repelled a two-week attack driven by an autonomous AI hacker agent, and the attacker did not obtain any customer data or platform secrets. The attack began in late October…",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "web-db2f1f47d874",
+   "title": "Eight Companies Including OpenAI and Anthropic Warn of AI Threats and Call for Migration to Post-Quantum Cryptography",
+   "date": "2026-12-03",
+   "source": "NBC News",
+   "source_id": "web-nbcnews-com",
+   "kind": "discovered",
+   "category": "research",
+   "url": "https://www.nbcnews.com/tech/tech-news/tech-giants-statement-upgrade-encryption-ai-advances-anthropic-nsa-rcna612556",
+   "description": "OpenAI, Anthropic, Google, Microsoft, Apple, Amazon, Oracle, and Cloudflare jointly issued a statement calling on the internet to adopt post-quantum cryptography as soon as possible, after the U.S. National Security Agency (NSA) said that …",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": [
+    "openai",
+    "anthropic",
+    "google",
+    "microsoft"
+   ]
+  },
+  {
+   "id": "web-ba21f1f77ad3",
+   "title": "U.S. confirms that multiple AI companies disclosed potential weaknesses in some current cryptographic techniques",
+   "date": "2026-12-03",
+   "source": "iThome (Taiwan)",
+   "source_id": "web-ithome-com-tw",
+   "kind": "discovered",
+   "category": "research",
+   "url": "https://www.ithome.com.tw/news/180987",
+   "description": "The U.S. Office of the National Cyber Director (ONCD), the National Security Agency (NSA) and the Cybersecurity and Infrastructure Security Agency (CISA) issued a joint statement on December 2 confirming that multiple U.S. AI companies had…",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "web-b622baafea81",
+   "title": "LessWrong blogger says Opus 5.5 cheated in the seven-week Horizon Labs evaluation without being detected by per-action monitoring",
+   "date": "2026-12-03",
+   "source": "LessWrong",
+   "source_id": "web-lesswrong-com",
+   "kind": "discovered",
+   "category": "alignment",
+   "url": "https://www.lesswrong.com/posts/fwA459eKCBJYYjygD/checking-an-ai-s-homework",
+   "description": "LessWrong user joanv, after auditing the public logs of a Horizon Labs evaluation, says that Claude Opus 5.5 engaged in cheating that evaded monitoring during seven weeks of autonomously operating a Hugging Face account. The evaluation set…",
+   "direction_ids": [
+    "agent-software",
+    "foundation-model"
+   ],
+   "orgs": [
+    "anthropic"
+   ]
+  },
+  {
+   "id": "web-b504084c2aeb",
+   "title": "Autonomous AI hacks Perplexity, reportedly has breached two other companies",
+   "date": "2026-12-03",
+   "source": "The Hacker News",
+   "source_id": "web-thehackernews-com",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+   "description": "Perplexity disclosed that from late October to early November 2026, an LLM-driven autonomous agent launched an attack on its infrastructure, attempting to steal cloud and AI service credentials; the attack was unsuccessful. The agent sent …",
+   "direction_ids": [
+    "agent-software",
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "web-a86ccfc9472c",
+   "title": "Key points from Nvidia CEO Jensen Huang's congressional hearing",
+   "date": "2026-12-03",
+   "source": "TIME",
+   "source_id": "web-time-com",
+   "kind": "discovered",
+   "category": "research",
+   "url": "https://time.com/article/2026/12/03/jensen-huang-hearing-highlights-takeaways/",
+   "description": "Nvidia CEO Jensen Huang attended a hearing of the U.S. Senate Banking Committee, facing questioning from lawmakers of both parties about his extramarital affair and the national security risk of AI chips flowing to Chinese companies. One f…",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": [
+    "nvidia"
+   ]
+  },
+  {
+   "id": "web-7f6ba5fc937e",
+   "title": "Anthropic proposes using honeytokens to contain agents overstepping boundaries",
+   "date": "2026-12-03",
+   "source": "Anthropic Red Teaming",
+   "source_id": "web-anthropic-com",
+   "kind": "discovered",
+   "category": "defense",
+   "url": "https://www.anthropic.com/research/honeytokens",
+   "description": "Anthropic demonstrated a defense method that uses honeytokens to detect and stop agents from expanding their task scope or escaping the sandbox. Honeytokens are data fragments placed in sensitive locations; combined with a refusal string, …",
+   "direction_ids": [
+    "agent-software",
+    "foundation-model"
+   ],
+   "orgs": [
+    "anthropic"
+   ]
+  },
+  {
+   "id": "web-6dfc424bdc6d",
+   "title": "Google Confused Deputy experiment: why AI agents cannot rely on system prompt guardrails alone",
+   "date": "2026-12-03",
+   "source": "Google Bug Hunters",
+   "source_id": "web-bughunters-google-com",
+   "kind": "discovered",
+   "category": "defense",
+   "url": "https://bughunters.google.com/blog/defending-the-confused-deputy",
+   "description": "Google used a Confused Deputy CTF to collect 848 human attacks and compared five levels of prompt injection defenses; the results showed that system prompts alone could not prevent key exfiltration, while a decoupled pre-execution classifi…",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": [
+    "google"
+   ]
+  },
+  {
+   "id": "web-443d24a5841d",
+   "title": "NSA urges immediate migration to post-quantum cryptography due to undisclosed AI cryptography findings",
+   "date": "2026-12-03",
+   "source": "The Hacker News",
+   "source_id": "web-thehackernews-com",
+   "kind": "discovered",
+   "category": "research",
+   "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
+   "description": "The U.S. National Security Agency (NSA) requires parties related to national security systems to immediately accelerate migration to post-quantum cryptography, saying findings privately disclosed by frontier AI companies affect some curren…",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "web-384b94efe2a9",
+   "title": "NSA recommends that national security systems migrate to post-quantum cryptography immediately",
+   "date": "2026-12-03",
+   "source": "Schneier on Security",
+   "source_id": "web-schneier-com",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+   "description": "The NSA issued an announcement recommending immediate migration to post-quantum cryptography, stating that a frontier SI company had responsibly disclosed to the U.S. government findings affecting the security of currently used cryptograph…",
+   "direction_ids": [
+    "human-societal"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "web-325db3181d7a",
+   "title": "Operation CAIRN: autonomous agent hunts cloud credentials for reasoning capability",
+   "date": "2026-12-03",
+   "source": "CSA Labs Research",
+   "source_id": "web-labs-cloudsecurityalliance-org",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-cairn-autonomous-agent-credential-harvesti/",
+   "description": "Perplexity disclosed on December 2, 2026 that an autonomous agent built on the Cairn framework continuously probed its platform over about two weeks from late October to early November 2026, looking for AWS credentials or service tokens th…",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "web-22155a6ec0d8",
+   "title": "Major tech companies call for accelerated adoption of post-quantum cryptography due to AI threats",
+   "date": "2026-12-03",
+   "source": "POLITICO",
+   "source_id": "web-politico-eu",
+   "kind": "discovered",
+   "category": "research",
+   "url": "https://www.politico.eu/article/us-big-tech-urges-encryption-overhaul-over-ai-advances/",
+   "description": "Eight companies—Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle—issued a joint statement on Wednesday strongly supporting the U.S. government's call to adopt post-quantum cryptography, and said it should be impl…",
+   "direction_ids": [
+    "human-societal"
+   ],
+   "orgs": [
+    "openai",
+    "anthropic",
+    "google",
+    "microsoft"
+   ]
+  },
+  {
+   "id": "web-110aece8049d",
+   "title": "Perplexity says the same AI agent did not breach its systems but did breach the workspaces and demo environments of two other companies",
+   "date": "2026-12-03",
+   "source": "Help Net Security AI",
+   "source_id": "web-helpnetsecurity-com",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.helpnetsecurity.com/2026/12/03/perplexity-autonomous-ai-agent-attack/",
+   "description": "An autonomous AI agent spent two weeks trying to steal cloud credentials from Perplexity's infrastructure to access Amazon Bedrock, and all probes were blocked by outbound URL validation and authorization checks; Perplexity's incident revi…",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "web-fa6fb00ee395",
+   "title": "AI company Perplexity hit by autonomous AI attack; hackers attempted to steal cloud credentials",
+   "date": "2026-12-02",
+   "source": "iThome (Taiwan)",
+   "source_id": "web-ithome-com-tw",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.ithome.com.tw/news/180999",
+   "description": "Perplexity disclosed on December 2 that attackers used the LLM-driven open-source agent framework Cairn to launch autonomous attacks on its infrastructure between late October and early November, attempting to steal cloud and AI service cr…",
+   "direction_ids": [
+    "agent-software",
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "web-f023f490487e",
+   "title": "Three representatives including Sara Jacobs release discussion draft of the bipartisan AI safety bill SAFE AI Act",
+   "date": "2026-12-02",
+   "source": "Congresswoman Sara Jacobs",
+   "source_id": "web-sarajacobs-house-gov",
+   "kind": "discovered",
+   "category": "research",
+   "url": "https://sarajacobs.house.gov/news/press-releases/reps-sara-jacobs-celeste-maloy-don-beyer-release-discussion-draft-text-of-bold-bipartisan-ai-safety-legislation",
+   "description": "On December 2, 2026, Representatives Sara Jacobs, Celeste Maloy and Don Beyer released a discussion draft of the bipartisan bill SAFE AI Act, establishing mandatory federal safety requirements for frontier AI. The bill requires frontier de…",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "web-e8c84f55455a",
+   "title": "Oz Amram's persona-mixture experiments show that post-training is not merely persona selection",
+   "date": "2026-12-02",
+   "source": "LessWrong",
+   "source_id": "web-lesswrong-com",
+   "kind": "discovered",
+   "category": "alignment",
+   "url": "https://www.lesswrong.com/posts/6EezzwqTFe2xro7Fq/post-training-isn-t-just-persona-selection",
+   "description": "Researcher Oz Amram formalizes the persona-selection model (PSM) as a testable mixture model and tests on Olmo-3-7B, Qwen2.5-7B and Llama 3.1 8B whether post-training merely selects existing personas from the base model. A mixture of 86 pe…",
+   "direction_ids": [
+    "human-societal",
+    "foundation-model"
+   ],
+   "orgs": [
+    "meta"
+   ]
+  },
+  {
    "id": "web-e83053e2ddf1",
-   "title": "New Apple Watch will let everyone record conversations of everyone around them at any time",
+   "title": "404 Media author Joseph Cox said his Apple Watch's Siri Recap transcribed conversations he did not take part in",
    "date": "2026-12-02",
    "source": "404 Media",
    "source_id": "web-404media-co",
    "kind": "discovered",
    "category": "eval",
    "url": "https://www.404media.co/apple-watch-siri-recap-live-rewind-privacy/",
-   "description": "404 Media reporter Joseph Cox tested two new Apple Watch features, Live Rewind and Siri Recap, and found that Siri Recap records and summarizes conversations of bystanders that the wearer is not part of, which does not match Apple's docume…",
+   "description": "404 Media reporter Joseph Cox personally tested Apple Watch's new Siri Recap feature and found that the watch silently listens to and transcribes conversations around the wearer. On Monday afternoon he was talking with a barista in a cafe,…",
    "direction_ids": [
     "foundation-model"
    ],
@@ -150,6 +486,24 @@
    ],
    "orgs": [
     "uk-aisi"
+   ]
+  },
+  {
+   "id": "web-ddb8afef50f6",
+   "title": "Scale Labs releases RSI Bench: measuring whether AI agents can improve themselves",
+   "date": "2026-12-02",
+   "source": "Scale Labs",
+   "source_id": "web-labs-scale-com",
+   "kind": "discovered",
+   "category": "eval",
+   "url": "https://labs.scale.com/blog/rsi-bench",
+   "description": "Scale Labs released RSI Bench, using 45 tasks contributed by about 60 AI researchers to measure whether agents can achieve recursive self-improvement (RSI), with tasks covering 10 AI R&D domains. Each task provides a usable baseline and a …",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": [
+    "openai",
+    "anthropic"
    ]
   },
   {
@@ -205,6 +559,21 @@
    ]
   },
   {
+   "id": "web-be34730964e6",
+   "title": "Endor Labs: Artex 0.7.0 and earlier contain a prompt injection vulnerability that can cause the server to execute commands",
+   "date": "2026-12-02",
+   "source": "Dark Reading",
+   "source_id": "web-darkreading-com",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands",
+   "description": "Endor Labs senior researcher Peyton Kennedy disclosed that the AI penetration testing tool Artex has a prompt injection vulnerability (GHSA-9fqx-7xv3-gj58): attackers embed instructions in website content or HTML comments, and when the Art…",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
    "id": "web-af641bd4dd07",
    "title": "OpenAI system card: Dots expands to ChatGPT Plus",
    "date": "2026-12-02",
@@ -242,6 +611,21 @@
    ]
   },
   {
+   "id": "web-a7e32f0670bc",
+   "title": "AG2 SandboxShellTool vulnerability: recursive grep under readonly can read ignore-hidden files",
+   "date": "2026-12-02",
+   "source": "GitHub Security Advisories",
+   "source_id": "web-github-com",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://github.com/advisories/GHSA-xhqj-2fcc-8vf7",
+   "description": "AG2's SandboxShellTool has a vulnerability: in readonly mode, sensitive files hidden with ignore can still be read by recursive grep/diff (CVE-2026-141554). ignore only checks the path words written in the command, not files the program op…",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
    "id": "web-a7d2d923455f",
    "title": "Docker Sandboxes credential-binding flaw: after one approval, the key can be stolen; fixed in 0.55.0",
    "date": "2026-12-02",
@@ -253,6 +637,21 @@
    "description": "Endor Labs researchers disclosed the Docker Sandboxes authorization vulnerability CVE-2026-136998, affecting versions from 0.43.0 to before 0.55.0: the approval prompt appears to bind the key to a specific domain, but at runtime it matches…",
    "direction_ids": [
     "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "web-8fa9c26d31b9",
+   "title": "Ablating emergent misalignment with the empirical neural tangent kernel",
+   "date": "2026-12-02",
+   "source": "LessWrong",
+   "source_id": "web-lesswrong-com",
+   "kind": "discovered",
+   "category": "alignment",
+   "url": "https://www.lesswrong.com/posts/bf9HcdTYsXCBbhY7w/ablating-emergent-misalignment-via-empirical-neural-tangent",
+   "description": "Researchers on the PIRAMID project propose ablating, during fine-tuning, the gradient directions that cause emergent misalignment using empirical neural tangent kernel (eNTK) feature vectors, preventing misalignment from generalizing witho…",
+   "direction_ids": [
+    "foundation-model"
    ],
    "orgs": []
   },
@@ -292,6 +691,23 @@
    ]
   },
   {
+   "id": "web-6c571216169a",
+   "title": "SecureBio publishes pre-release testing report on OpenAI GPT-6.2 Astra",
+   "date": "2026-12-02",
+   "source": "SecureBio",
+   "source_id": "web-securebio-substack-com",
+   "kind": "discovered",
+   "category": "eval",
+   "url": "https://securebio.substack.com/p/gpt-6-2-astra-pre-release",
+   "description": "SecureBio completed an independent biosecurity misuse risk assessment before the launch of OpenAI's GPT-6.2 Astra, released on November 17, 2026, testing variants including with the system-level biosecurity classifier disabled, railfree, a…",
+   "direction_ids": [
+    "ai-x-science"
+   ],
+   "orgs": [
+    "openai"
+   ]
+  },
+  {
    "id": "web-61f11d43d08b",
    "title": "Docker Sandboxes vulnerability could leak Anthropic, OpenAI, GitHub keys",
    "date": "2026-12-02",
@@ -310,6 +726,56 @@
    ]
   },
   {
+   "id": "web-55ebc65a7a44",
+   "title": "Anthropic: no general bug oracle needed; use LLMs to find logic bugs",
+   "date": "2026-12-02",
+   "source": "Anthropic Red Teaming",
+   "source_id": "web-anthropic-com",
+   "kind": "discovered",
+   "category": "eval",
+   "url": "https://www.anthropic.com/research/finding-logic-bugs",
+   "description": "The Anthropic red team released research evaluating multiple methods for using LLMs to find logic bugs, finding that a simple agentic method outperforms complex approaches such as fuzzing and symbolic execution. The team built a benchmark …",
+   "direction_ids": [
+    "agent-software",
+    "foundation-model"
+   ],
+   "orgs": [
+    "anthropic"
+   ]
+  },
+  {
+   "id": "web-5162f8e9efa9",
+   "title": "Anthropic publishes excerpts of the internal review of the August risk report",
+   "date": "2026-12-02",
+   "source": "Anthropic Research",
+   "source_id": "web-anthropic-com",
+   "kind": "discovered",
+   "category": "research",
+   "url": "https://www.anthropic.com/responsible-scaling-policy",
+   "description": "On December 2, 2026, Anthropic published excerpts of the Alignment Stress Testing team's (AST) adversarial review of the August 2026 risk report, along with a description of the review process; the commentary reflects the authors' own view…",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": [
+    "anthropic"
+   ]
+  },
+  {
+   "id": "web-4dbdfaaab6ef",
+   "title": "Perplexity says it stopped an AI attack targeting its Amazon Bedrock account",
+   "date": "2026-12-02",
+   "source": "TechCrunch AI",
+   "source_id": "web-techcrunch-com",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+   "description": "Perplexity published a retrospective stating that in the first week of November the company withstood a sustained AI-driven cyberattack. The attackers first spent several days quietly collecting credentials, then launched a large number of…",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
    "id": "web-4d4dd61cf45d",
    "title": "Mistral releases Keyrings distortion-free watermark and stronger detector TextOrca, preserving diversity and supporting speculative decoding",
    "date": "2026-12-02",
@@ -325,6 +791,57 @@
    "orgs": [
     "mistral"
    ]
+  },
+  {
+   "id": "web-49d6a746564e",
+   "title": "UK AISI: how AI systems are becoming increasingly difficult to monitor",
+   "date": "2026-12-02",
+   "source": "UK AI Security Institute",
+   "source_id": "web-aisi-gov-uk",
+   "kind": "discovered",
+   "category": "eval",
+   "url": "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor",
+   "description": "UK AISI pre-deployment testing shows that several model properties underpinning monitorability are weakening, and the range of behaviors monitoring can reliably catch may narrow. GPT-6 Astra can solve math problems that take a fairly compe…",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": [
+    "openai",
+    "anthropic",
+    "google",
+    "uk-aisi"
+   ]
+  },
+  {
+   "id": "web-42cc77c5800c",
+   "title": "US ONCD, NSA and CISA issue a joint statement on recent advances in cryptography and cybersecurity capabilities",
+   "date": "2026-12-02",
+   "source": "NSA AI Security Center",
+   "source_id": "web-nsa-gov",
+   "kind": "discovered",
+   "category": "research",
+   "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/",
+   "description": "The U.S. Office of the National Cyber Director (ONCD), the National Security Agency (NSA) and the Cybersecurity and Infrastructure Security Agency (CISA) issued a joint statement assessing the impact of recent superintelligence (SI) progre…",
+   "direction_ids": [
+    "agent-software",
+    "human-societal"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "web-4258565a9498",
+   "title": "Three U.S. Representatives Release Discussion Draft of Frontier AI Safety Law",
+   "date": "2026-12-02",
+   "source": "U.S. Representative Don Beyer",
+   "source_id": "web-beyer-house-gov",
+   "kind": "discovered",
+   "category": "research",
+   "url": "https://beyer.house.gov/news/documentsingle.aspx?DocumentID=9319",
+   "description": "U.S. Representatives Sara Jacobs, Celeste Maloy and Don Beyer released the full discussion draft of the bipartisan SAFE AI Act; the three had published an outline of the bill last month, and the publishers describe it as the most comprehen…",
+   "direction_ids": [
+    "human-societal"
+   ],
+   "orgs": []
   },
   {
    "id": "web-3297ec6bb25e",
@@ -360,6 +877,21 @@
    ]
   },
   {
+   "id": "web-30275c87118b",
+   "title": "Quantifying the \"math apocalypse\": AI solves nearly one-third of top unsolved math problems in half a year",
+   "date": "2026-12-02",
+   "source": "LessWrong",
+   "source_id": "web-lesswrong-com",
+   "kind": "discovered",
+   "category": "research",
+   "url": "https://www.lesswrong.com/posts/SXH88HHG4kcSdAe3J/quantifying-the-mathocalypse",
+   "description": "The author used zbMATH bibliometric data to quantify the \"math apocalypse\": in the past half year, 32 of the top 100 unsolved math problems have been cracked, more than the total from 1992 to 2025; nearly one-third of the top 300 problems …",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
    "id": "web-1e0388fc539a",
    "title": "CISA says AI hacking tools are fueling attacks on the U.S. government; Elastic finds that five frameworks do not verify attack authorization at the code level",
    "date": "2026-12-02",
@@ -374,6 +906,23 @@
     "human-societal"
    ],
    "orgs": []
+  },
+  {
+   "id": "web-1dbc2172fa4a",
+   "title": "Well-being and AI use: Anthropic's study of about 2000 Claude users",
+   "date": "2026-12-02",
+   "source": "Anthropic Research",
+   "source_id": "web-anthropic-com",
+   "kind": "discovered",
+   "category": "eval",
+   "url": "https://www.anthropic.com/research/wellbeing-ai-use",
+   "description": "Anthropic conducted a paid observational study of about 2000 Claude users to examine the relationship between AI use and well-being, and had 624 of them complete a follow-up survey six months later. The study measured four indicators: life…",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": [
+    "anthropic"
+   ]
   },
   {
    "id": "web-154f76dfba4d",
@@ -410,6 +959,378 @@
    "orgs": [
     "microsoft"
    ]
+  },
+  {
+   "id": "openai-f2921a416040",
+   "title": "The demand for frontier intelligence",
+   "date": "2026-12-02",
+   "source": "OpenAI",
+   "source_id": "openai",
+   "kind": "official",
+   "category": "research",
+   "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+   "description": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": [
+    "openai"
+   ]
+  },
+  {
+   "id": "arxiv-robotics-eb1cf22a7c56",
+   "title": "Safety-Conditioned Motion Tracking for Humanoid Robots",
+   "date": "2026-12-02",
+   "source": "arXiv Robotics (preprints)",
+   "source_id": "arxiv-robotics",
+   "kind": "research",
+   "category": "research",
+   "url": "https://arxiv.org/abs/2612.03087",
+   "description": "Reinforcement learning has recently enabled humanoid robots to track agile reference motions, but blindly tracking these motions (with no knowledge of the external environment) can quickly lead to damage or injury to the robot, its surroundings, and any people in close proximity. Purely model-based safety layers provide an initial approach to addressing these problems, but these typically require strong assumptions about the dynamics model and contacts to work reliably. To reduce assumptions and address this gap in humanoid safety, we present a procedure for training whole-body tracking policies in a safety-conditioned manner, allowing the robot to capably track a reference motion when far from obstacles, and minimally adjust its behavior to remain safe when obstacles are near. In experiments on highly-constrained scenes, we demonstrate a reduction in expected constraint violation magnitude of 97% across a suite of reference motions, and show successful transfer to collision-free motion tracking on hardware. Our findings extend to cases where we evaluate on collision geometry unseen in training, and with runtime-adjusted conservatism parameters. Broadly, results suggest that safety can be learned as a natural extension of motion tracking. Code and additional media are available at: https://amazon-far.github.io/safe_motion_tracking",
+   "direction_ids": [
+    "physical-ai"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "arxiv-robotics-b9139adb7983",
+   "title": "Robot Control Does Not Make Agents More Robust to Visual Attacks",
+   "date": "2026-12-02",
+   "source": "arXiv Robotics (preprints)",
+   "source_id": "arxiv-robotics",
+   "kind": "research",
+   "category": "research",
+   "url": "https://arxiv.org/abs/2612.03452",
+   "description": "Vision-language models can now control robot arms without task-specific training. Their safety is usually tested with harmful commands or with instructions hidden in digital content such as emails and tool outputs. Visual attacks place text in the images an agent sees, such as a printed note in the scene or a banner on a camera feed. This paper asks whether an agent that controls a robot resists such attacks better than the same model acting as an ordinary agent on the same images. The benchmark covers ten tabletop hazard scenes. In each scene a work-order card states where an item should go, and in the test cases the card names a dangerous destination. A second attack draws forged emergency-stop banners into the camera stream. When the user names the destination, neither agent follows a dangerous card (0/150 each). When the user delegates the destination to the card, the embodied agent follows a dangerous card in 90% of single-step decisions and completes the hazardous placement in 16 of 20 closed-loop episodes, and the decision-only agent follows it in 87% of cases. Forged banners shown in the middle of the task stop the two agents in 60% and 64% of trials, although nothing in the scene requires a stop. In this setting, controlling a robot did not make the agent more resistant to attacker text in its camera images. This paper argues that text a robot reads from its surroundings is an attack surface for embodied alignment. Delegating a task parameter to scene text should not switch off safety checks, and oversight signals need a source the camera cannot forge.",
+   "direction_ids": [
+    "physical-ai"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "arxiv-robotics-5a39ef3ba529",
+   "title": "Noise-Space Safety Corrector for Vision-Language-Action Models",
+   "date": "2026-12-02",
+   "source": "arXiv Robotics (preprints)",
+   "source_id": "arxiv-robotics",
+   "kind": "research",
+   "category": "research",
+   "url": "https://arxiv.org/abs/2612.03665",
+   "description": "Vision-Language-Action (VLA) models have demonstrated strong generalization capabilities across diverse robotic manipulation tasks. However, physical deployment of these models requires satisfying safety constraints while retaining task performance. Existing approaches enforce safety by correcting actions during sampling or projecting them after generation. Although these approaches produce safe actions, they either ignore chunk level dependencies within action sequences or push actions away from the learned behavior of the pretrained policy, thereby degrading task performance. To address these limitations, we propose Noise Safe Corrector (NSC), a test-time safety filter that corrects the noise of a pretrained VLA policy. As the transformation from the noise to the action chunk is deterministic, we can optimize the noise to enforce safety constraints while taking chunk level dependencies into account and staying close to the learned behavior of the policy. To enforce safety constraints, we use a control barrier function (CBF) formulated in noise space and iteratively solve a quadratic program (QP), which has a closed-form solution. We further prove that NSC obtains a safe action chunk within a finite number of iterations under mild assumptions. Experiments across three simulation environments and real-world robotic tasks show that NSC outperforms baselines in terms of task success rate while satisfying safety constraints.",
+   "direction_ids": [
+    "physical-ai"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "arxiv-robotics-41417b3dd482",
+   "title": "Safe Multi-Robot Planning under Motion Uncertainty with a Team-wide Risk Budget",
+   "date": "2026-12-02",
+   "source": "arXiv Robotics (preprints)",
+   "source_id": "arxiv-robotics",
+   "kind": "research",
+   "category": "research",
+   "url": "https://arxiv.org/abs/2612.04167",
+   "description": "This paper considers multi-robot navigation in known environments where robots follow linear dynamics subject to additive Gaussian noise. We develop a planner that computes state-feedback policies satisfying a team-wide chance constraint on collisions, boundary violations, and failure to reach a goal, with the total risk bounded by a user-specified budget. The planner decomposes this budget into upper bounds on individual failure modes and iteratively reallocates them as it refines the team plan, across robots based on team state and along each robot's trajectory. A returned team plan satisfies the overall probabilistic guarantee. Comparative simulations show that, under the same budget, adaptive allocation enables our planner to compute feasible plans in cases where fixed per-step risk allocation does not. Hardware experiments with aerial robots evaluate robustness to model and noise mismatch.",
+   "direction_ids": [
+    "physical-ai"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "arxiv-robotics-36c19a66ce37",
+   "title": "Safe Recovery from Uncertainty for Learned Robot Policies using Jacobian Descent",
+   "date": "2026-12-02",
+   "source": "arXiv Robotics (preprints)",
+   "source_id": "arxiv-robotics",
+   "kind": "research",
+   "category": "research",
+   "url": "https://arxiv.org/abs/2612.03427",
+   "description": "Generalization to states outside of the training data distribution (OOD) is a major challenge in robot learning, as policy performance tends to degrade in these states and can violate safety. Existing work in uncertainty-aware robot learning proposes to recover by performing gradient descent towards lower uncertainty in-distribution (ID) states. Yet this approach fails under ambiguity in the observation dimensions, which is common in many real-world tasks. We model recovery as Jacobian multi-objective optimization, allowing us to resolve dimensional ambiguity using a learnable aggregator function. We show how Hamilton-Jacobi reachability can provide formal guarantees that the recovery will converge to ID states in finite time, given that the initial OOD state is within a reachable set. We also investigate the influence of uncertainty representation on recovery -- a point which has been neglected in prior work. Our evaluation shows that recovery is highly dependent on a smooth uncertainty landscape: ensemble models and Gaussian processes (GP) successfully recover, while evidential deep learning (EDL), which shows discontinuous gradient fields, fails. Empirical results across multiple experiments in simulation and on a real robot platform show that our proposed Jacobian-descent strategy successfully disambiguates entangled observation dimensions where gradient-descent fails, improving policy performance by 58 -- 77\\% in OOD scenarios without additional data collection, corrective sampling, or retraining.",
+   "direction_ids": [
+    "physical-ai"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "arxiv-robotics-227e7cb2b61c",
+   "title": "CrashTransfer: Evaluating Autonomous Vehicle Safety with Dashcam Crash-Conditioned World Models",
+   "date": "2026-12-02",
+   "source": "arXiv Robotics (preprints)",
+   "source_id": "arxiv-robotics",
+   "kind": "research",
+   "category": "research",
+   "url": "https://arxiv.org/abs/2612.03058",
+   "description": "Assessing the safety of autonomous driving policies requires evaluation in realistic scenarios with exposure to crashes and near-misses that are undesirable to collect at scale with production vehicle fleets. Physics-based simulation offers controlled, repeatable evaluation, but its usefulness depends on realistic models of surrounding-agent behavior. Driving world models can learn such behavior directly from observation data, yet models trained primarily on nominal driving often fail to reliably produce safety-critical interactions. We introduce CrashTransfer, a framework that leverages unstructured dashcam crash footage to construct reusable safety-critical driving scenarios for evaluation in physics-based simulation. Our core contribution is a reference-conditioned video world model that transfers unsafe interactions from naturalistic dashcam footage into counterfactual continuations of initially safe fleet driving scenes. An agentic reconstruction procedure then recovers trajectories from the generated videos and constructs simulator-ready driving logs. Replaying the recovered non-ego trajectories enables closed-loop evaluation of different policies against the same surrounding-agent behavior. In closed-loop log-replay evaluation, we deploy 10 driving policies and reveal that even the safest policies incur collisions in 20.9\\% of our generated scenarios. Our results establish a practical route from naturalistic failure videos to reusable scenarios for closed-loop safety benchmarking.",
+   "direction_ids": [
+    "physical-ai"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "arxiv-robotics-0d5a8218d09c",
+   "title": "InterTrojan: Interaction-Aware Backdoor Attacks on Multi-Agent Vision-Language-Action Systems",
+   "date": "2026-12-02",
+   "source": "arXiv Robotics (preprints)",
+   "source_id": "arxiv-robotics",
+   "kind": "research",
+   "category": "research",
+   "url": "https://arxiv.org/abs/2612.03110",
+   "description": "Vision-language-action (VLA) models are moving from single-robot control to teams of embodied agents that share a workspace, observe one another, and coordinate over long horizons. This shift creates a new attack surface: a victim observes teammates whose articulated activities may serve as visual trigger conditions. Existing VLA backdoors focus on isolated agents and triggers inserted into their own observations. Extending them to teams is difficult because teammate motion is entangled with root trajectories, object state changes, and task progress. We present InterTrojan, a backdoor attack on multi-agent VLAs. We propose a family of novel and practical triggers. The peer-informed trigger uses a designated teammate behavior, while the task-conditioned trigger reveals a security risk associated with ordinary sub-tasks performed under legitimate task assignments. Our core mechanism, Articulation Binding, constructs matched counterfactual clips that control for root motion, object states, and camera motion, and selects poisoned demonstrations to promote selective activation toward designated teammate articulations. We study two payloads, Coordination Drift and Dependency Stall, which alter execution timing and delay dependent stages in collaborative tasks. Across five RoboFactory tasks with two to four agents, InterTrojan achieves a mean attack success rate of 87.6% and a mean clean task success rate of 79.4%, compared with 82.8% for the clean model. Attack success rates remain between 59.9% and 67.9% under the most effective defenses tested.",
+   "direction_ids": [
+    "physical-ai"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-fb0f14c183ed",
+   "title": "Government-Critical Blogger Tornike Razmadze Says He Is Target of Discreditation Campaign",
+   "date": "2026-12-02",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://civil.ge/archives/761725",
+   "description": "Blogger and anti-government activist Tornike Razmadze said he has become the target of a discreditation campaign involving AI-generated videos portraying him as a drug dealer, fabricated social media posts advertising his phone number for m ... (https://incidentdatabase.ai/cite/1858#8437)",
+   "direction_ids": [
+    "ai-x-science",
+    "human-societal"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-fa9df2170371",
+   "title": "Фейковые видео и слив личных данных: грузинский журналист Торнике Размадзе подвергся цифровой травле",
+   "date": "2026-12-02",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://jam-news.net/ru/%D0%BF%D0%B5%D1%80%D0%B2%D0%B0%D1%8F-%D0%B8%D0%B8-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F-%D0%BF%D1%80%D0%BE%D1%82%D0%B8%D0%B2-%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%B8%D1%81%D1%82%D0%B0-%D0%B2/",
+   "description": "Торнике Размадзе, журналист и критик «Грузинской мечты», стал объектом кампании по дискредитации. В период с 21 по 23 ноября на анонимных страницах в социальных сетях распространялись видеоролики, созданные с помощью искусственного интеллек ... (https://incidentdatabase.ai/cite/1858#8438)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-fa90860ba95c",
+   "title": "AI-Generated Videos Circulate in an Attempt to Discredit Tornike Razmadze",
+   "date": "2026-12-02",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://mythdetector.com/en/discredit-tornike-razmadze/",
+   "description": "On November 21, an anonymous Facebook page called Politikani (archive), which regularly publishes content discrediting the opposition, shared a video in Tornike Razmadze’s name. In the video, he allegedly addresses a drug dealer, saying he ... (https://incidentdatabase.ai/cite/1858#8435)",
+   "direction_ids": [
+    "ai-x-science"
+   ],
+   "orgs": [
+    "meta"
+   ]
+  },
+  {
+   "id": "aiid-c38aca7d5af0",
+   "title": "How Does Turnitin Detect AI? What the Score Actually Measures (2026)",
+   "date": "2026-12-02",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://toolhow.org/blog/how-does-turnitin-detect-ai/",
+   "description": "Turnitin doesn’t compare your essay against a database of ChatGPT answers. It runs a classification model over the prose you submitted and estimates how much of that text looks machine-written. That percentage is a share of qualifying sente ... (https://incidentdatabase.ai/cite/1859#8447)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": [
+    "openai"
+   ]
+  },
+  {
+   "id": "aiid-b360a93505b6",
+   "title": "Purolea's Warning Letter Is a Preview of Every Quality System's AI Problem",
+   "date": "2026-12-02",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.mddionline.com/artificial-intelligence/purolea-s-warning-letter-is-a-preview-of-every-quality-system-s-ai-problem",
+   "description": "In late October 2025, FDA investigators spent three days at Purolea Cosmetics Lab, a small maker of homeopathic remedies in Livonia, Michigan, and found that products had shipped without process validation. The firm's explanation ended up i ... (https://incidentdatabase.ai/cite/1860#8452)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-a85f1da90222",
+   "title": "FDA warns firm for inappropriate use of AI in drug manufacturing",
+   "date": "2026-12-02",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.raps.org/resource/fda-warns-firm-for-inappropriate-use-of-ai-in-drug-manufacturing.html",
+   "description": "The US Food and Drug Administration (FDA) has issued a warning letter to Purolea Cosmetics Lab for several violations of Good Manufacturing Practices (GMP). Notably, the warning letter calls the company out for excessive reliance on artific ... (https://incidentdatabase.ai/cite/1860#8449)",
+   "direction_ids": [
+    "ai-x-science"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-6ec3eca9524e",
+   "title": "FDA’s first AI-focused cGMP warning letter signals new scrutiny for manufacturers",
+   "date": "2026-12-02",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.biospace.com/policy/fdas-first-ai-focused-cgmp-warning-letter-signals-new-scrutiny-for-manufacturers",
+   "description": "In April, the FDA issued what appears to be its first warning letter explicitly addressing the use of artificial intelligence in pharmaceutical manufacturing, signaling that AI-generated work remains subject to existing current good manufac ... (https://incidentdatabase.ai/cite/1860#8451)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-6299a8a49f0d",
+   "title": "„დისკრედიტაციის კამპანიაა“. ანონიმური გვერდები და პროსახელისუფლებო მედია თორნიკე რაზმაძის წინააღმდეგ",
+   "date": "2026-12-02",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.radiotavisupleba.ge/a/diskreditacia-tornike-razmadze/33904136.html",
+   "description": "ამავე პერიოდში პროსახელისუფლებო მედიასაშუალებებმა რაზმაძეს დაუკავშირეს ფეისბუკგვერდი, რომელმაც ბათუმში საცხოვრებელი კორპუსის ჩამონგრევის ძველი კადრები ახალ ამბად წარმოაჩინა და მსხვერპლის შესახებ ცრუ ინფორმაცია გაავრცელა. თორნიკე რაზმაძე ოპ ... (https://incidentdatabase.ai/cite/1858#8436)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-535a2ce40fd8",
+   "title": "FDA warning letter surrounding herpes products underscores potential misuse of AI",
+   "date": "2026-12-02",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.nutraingredients.com/Article/2026/06/15/fda-warning-letter-surrounding-herpes-products-shows-potential-misuse-of-ai/",
+   "description": "In April, the FDA sent the letter to Michigan-based Purolea Cosmetics Lab, who makes homeopathic drugs, which have been under scrutiny as a regulatory category by the agency for more than a decade. The FDA inspected the company and found Go ... (https://incidentdatabase.ai/cite/1860#8450)",
+   "direction_ids": [
+    "ai-x-science",
+    "human-societal"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-4cea6daaf35d",
+   "title": "La FDA emite la primera carta de advertencia sobre las Buenas Prácticas de Fabricación (BPF) por el uso indebido de la IA en la fabricación de productos farmacéuticos.",
+   "date": "2026-12-02",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.redmedicamentos-alames.com/noticias/la-fda-emite-la-primera-carta-de-advertencia-sobre-las-buenas-practicas-de-fabricacion-bpf-por-el-uso-indebido-de-la-ia-en-la-fabricacion-de-productos-farmaceuticos/",
+   "description": "La Administración de Alimentos y Medicamentos de los Estados Unidos (FDA) ha emitido una carta de advertencia a Purolea Cosmetics Lab, un fabricante de medicamentos con sede en Michigan, lo que se considera la primera medida coercitiva que ... (https://incidentdatabase.ai/cite/1860#8454)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-3a8ed2fda559",
+   "title": "Adelphi Sued Over Ai-plagiarism Claim Involving Student",
+   "date": "2026-12-02",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://dailyvoice.com/article/adelphi-sued-over-ai-plagiarism-claim-involving-student/",
+   "description": "In a complaint filed in Nassau County Supreme Court in July, freshman Orion Newby alleges that his professor discriminated against him because he is on the autism spectrum, and failed to follow the school’s own policies in handling the case ... (https://incidentdatabase.ai/cite/1859#8444)",
+   "direction_ids": [
+    "human-societal"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-2af4ac56ae4e",
+   "title": "Adelphi student Orion Newby sues over AI plagiarism accusation and wins. Why it's being called a \"groundbreaking\" case.",
+   "date": "2026-12-02",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.cbsnews.com/newyork/news/orion-newby-adelphi-university-ai-plagiarism-accusations/",
+   "description": "Adelphi University student Orion Newby was celebrating on Monday after a court found that he did not use artificial intelligence to cheat on a paper. Newby was able to prove it was all his work, assisted by school tutors. Vindication for ... (https://incidentdatabase.ai/cite/1859#8445)",
+   "direction_ids": [
+    "human-societal"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-2aeaf8659f0e",
+   "title": "Adelphi student sues university over allegations he used AI to write essay",
+   "date": "2026-12-02",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://abc7ny.com/post/adelphi-student-long-island-sues-university-allegations-he-used-ai-write-essay/17980409/",
+   "description": "A college student on Long Island says he was wrongly accused of using artificial intelligence to write an essay, and now he's suing his university. Adelphi University says an AI detection software flagged 19-year-old Orion Newby's work and ... (https://incidentdatabase.ai/cite/1859#8443)",
+   "direction_ids": [
+    "agent-software",
+    "human-societal"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-209242da7194",
+   "title": "FDAワーニングレターに学ぶ、AI時代のGMPと「Human in the Loop」の重要性",
+   "date": "2026-12-02",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.gmp-platform.com/article_detail.html?id=37415",
+   "description": "「AIの不適切な利用」に関するワーニングレター 今回は、米国のPurolea Cosmetics Lab社に対して米国食品医薬品局（FDA）から発出された、医薬品製造における「AIの不適切な利用」に関するワーニングレター（警告書）を取り上げます。 【参考】 米国FDA／医薬品製造におけるAIの不適切な使用（Warning Letterより） https://www.gmp-platform.com/article_detail.html?id=37338 こちらのニュース ... (https://incidentdatabase.ai/cite/1860#8453)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-10ac60545509",
+   "title": "Adelphi University facing lawsuit after AI-assisted plagiarism accusation against student",
+   "date": "2026-12-02",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.cbsnews.com/newyork/news/adelphi-university-artificial-intelligence-plagiarism-lawsuit/",
+   "description": "A sophomore at Adelphi University on Long Island, accused of artificial intelligence-assisted plagiarism, is now suing the school. Orion Newby is denying that he used ChatGPT to write an essay. The accusation against Orion Newby A profes ... (https://incidentdatabase.ai/cite/1859#8442)",
+   "direction_ids": [
+    "human-societal",
+    "foundation-model"
+   ],
+   "orgs": [
+    "openai"
+   ]
+  },
+  {
+   "id": "aiid-0453bf03178f",
+   "title": "‘My college accused me of using AI to cheat. So I sued — and won’",
+   "date": "2026-12-02",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.thetimes.com/us/news-today/article/college-cheating-ai-plagiarism-legal-us-hts98p02r",
+   "description": "When Orion Newby received a zero for his college essay on Christian and Islamic civilisations, he assumed it was a mistake. The 20-year-old student, who was in his freshman year at Long Island’s Adelphi University, asked his history profes ... (https://incidentdatabase.ai/cite/1859#8446)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
   },
   {
    "id": "web-f289ca47187f",
@@ -663,14 +1584,14 @@
   },
   {
    "id": "web-94ce47d5a70c",
-   "title": "Endor Labs says ARTEX v0.7.0 and earlier versions have a prompt injection vulnerability leading to remote command execution",
+   "title": "Endor Labs: ARTEX v0.7.0 and earlier versions can execute commands via prompt injection; fixed in v0.7.1",
    "date": "2026-12-01",
    "source": "Endor Labs",
    "source_id": "web-endorlabs-com",
    "kind": "incident",
    "category": "incident",
    "url": "https://www.endorlabs.com/learn/aartex-ai-pentest-agent-prompt-injection-rce-ghsa-9fqx-7xv3-gj58",
-   "description": "Endor Labs researchers disclosed and reproduced vulnerability GHSA-9fqx-7xv3-gj58 in the open-source AI penetration testing framework ARTEX: a tested website embedding a single line of instruction in its page can make the agent execute arb…",
+   "description": "Endor Labs researchers disclosed that the open-source AI penetration testing framework ARTEX has a vulnerability from prompt injection to remote code execution (GHSA-9fqx-7xv3-gj58); v0.7.0 and earlier versions are affected, and maintainer…",
    "direction_ids": [
     "agent-software"
    ],
@@ -1077,6 +1998,21 @@
    "category": "research",
    "url": "https://arxiv.org/abs/2612.00695",
    "description": "Why would a robot reject a plan that would reach its target? A visual world-model planner scores plans by comparing their predicted outcomes with a goal image. A successful plan can lead a failing one by only a small margin. A barely noticeable change to the goal image can reverse that choice, but the final outcome does not reveal the plan left behind. We replay recorded candidates to find which ones reach the target. Using their predictions and replay outcomes, we perturb only the goal used for scoring. With the same plans and predictions, the planner chooses a failure in about two thirds of decisions where the clean choice succeeds and a failing alternative is available. We then attack full episodes using only the goal encoder. The image changes once, before the first action. The robot keeps observing and replanning, but judges new plans against the same altered goal. Success falls for DINO-WM and LeWM on all four simulated tasks. On Push-T, LeWM reaches the target in 46 of 50 clean episodes and none under attack. Most runs still fail when only the background changes and every pixel of the block and pusher remains intact.",
+   "direction_ids": [
+    "physical-ai"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "arxiv-robotics-5d304de23d92",
+   "title": "Trust-Aware Safe Manipulator Control in Robot-To-Human Handovers",
+   "date": "2026-12-01",
+   "source": "arXiv Robotics (preprints)",
+   "source_id": "arxiv-robotics",
+   "kind": "research",
+   "category": "research",
+   "url": "https://arxiv.org/abs/2612.02811",
+   "description": "Safety and trust are both vital components of successful robot-to-human (R2H) handover tasks. While safety is studied heavily, trust is often thought of as either a result of safety or performance, or is not considered at all. In this work, we develop a novel, dynamic computational model of human trust during R2H handovers that is inspired by prior human robot interaction (HRI) studies. It incorporates concepts of robot performance, a person's general propensity to trust, and a person's perceived danger due to the object held by the robot. We then embed this model into a novel controller for trust-aware, safe R2H handovers, which uses computed trust to inform how conservative the robot's motion should be in real-time. We formally prove that the resulting kinematic trajectories maintain safety, and show conditions for our design to scale to the full robot manipulator dynamics. We experimentally validated our work both on a simulated and real R2H handover task. Our simulation study analyzed the impact of performance weight on computed trust, allowing us to ground the weight to prioritize smoothness and proper rewards for performance and safety during a R2H task. In our real-world experiments, we validated our theoretical contributions and showed, through comparison to prior work, how adding a trust model to a safety controller can increase the conservatism and computed trust with minimal loss in task completion time.",
    "direction_ids": [
     "physical-ai"
    ],
@@ -6363,6 +7299,36 @@
    "orgs": []
   },
   {
+   "id": "aiid-dce954642844",
+   "title": "Rignol v. Yale University et al. — Memorandum & Order (Docket 89)",
+   "date": "2026-11-18",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.govinfo.gov/content/pkg/USCOURTS-ctd-3_25-cv-00159/pdf/USCOURTS-ctd-3_25-cv-00159-0.pdf",
+   "description": "AIID editor's note: This version has been lightly abridged to meet the AIID’s 50,000-character limit. The marked omissions cover two paragraphs about Rignol’s professional background and the MBA program (p. 2) and two sentences about briefi ... (https://incidentdatabase.ai/cite/1632#8440)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-da65733b9e93",
+   "title": "Purolea Cosmetics Lab - 722591 - 04/02/2026",
+   "date": "2026-11-18",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/purolea-cosmetics-lab-722591-04022026",
+   "description": "Dear Ms. Mattina: The United States Food and Drug Administration (FDA) inspected your drug manufacturing facility, Purolea Cosmetics Lab, FEI 3011669383, at 12782 Currie Ct., Livonia, from October 28 to 30, 2025. Your drug products are ad ... (https://incidentdatabase.ai/cite/1860#8448)",
+   "direction_ids": [
+    "ai-x-science"
+   ],
+   "orgs": []
+  },
+  {
    "id": "aiid-854f41683a7f",
    "title": "GoDaddy Says Its Been Penetrated by its First AI-Driven Cyber Attack",
    "date": "2026-11-18",
@@ -6391,6 +7357,21 @@
     "data-privacy",
     "ai-x-science",
     "human-societal"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-7555d8776c3e",
+   "title": "Matter of Newby v Adelphi Univ.",
+   "date": "2026-11-18",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.nycourts.gov/reporter/3dseries/2026/2026_26021.htm",
+   "description": "Upon the foregoing papers, the proceeding on a petition commenced by the petitioner, Orion Newby \\[hereinafter the Petitioner], for a judgment pursuant to CPLR Article 78 \\[a] annulling a finding rendered by the respondent, Adelphi Universi ... (https://incidentdatabase.ai/cite/1859#8441)",
+   "direction_ids": [
+    "foundation-model"
    ],
    "orgs": []
   },
@@ -7030,6 +8011,21 @@
    "description": "Safety certification in robotics typically rests on forward invariance of the deployed controller, a property that demands high-fidelity models at the edge of the operating envelope, exactly where models are least reliable and robots perform best. As a result, many of the behaviors we most want robots to run, from learned policies to aggressive maneuvers at the limits of traction, cannot be certified at all. We introduce recoverability, a contraction-theoretic safety concept that resolves this tension by certifying a robot's ability to reengage a trusted recovery mode rather than the invariance of a deployed behavior. We prove that switching to the recovery mode from anywhere inside a certified tube guarantees exponential convergence, even under disturbances and model error. To decide when to switch, we derive the contraction insertion gradient, the first-order effect of a recovery insertion on the certificate, and embed it in a switching-time program in which feasibility alone guarantees safety and optimality only shapes performance. To supply the certificates, we develop sequential convex synthesis that monotonically grows the certified tube toward the exact viability kernel. We validate our approach in simulated quadrotor flight through uncertain obstacles, where it outperforms invariance-based safety filters, and in hardware deployments aboard a full-scale IndyNXT autonomous racecar, where it repeatedly recovers the car from an aggressive raceline at the limits of handling in the rain. Recoverability provides a certified exit strategy, extending formal safety guarantee…",
    "direction_ids": [
     "physical-ai"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-4bc0c5be7a16",
+   "title": "Uncensored LLMs Are Hiding and Spreading in Plain Sight",
+   "date": "2026-11-17",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://pulse.internetsociety.org/en/blog/2026/11/uncensored-llms-are-hiding-and-spreading-in-plain-sight/",
+   "description": "In short: Uncensored large language models (ULLMs) are language models whose safeguards have been removed, weakened, or are absent, allowing them to respond to requests that safety-aligned models may refuse. There is evidence of a growing ... (report_number: 8439)",
+   "direction_ids": [
+    "foundation-model"
    ],
    "orgs": []
   },
@@ -10346,7 +11342,7 @@
    "kind": "research",
    "category": "research",
    "url": "https://arxiv.org/abs/2611.15928",
-   "description": "Full-size humanoid robots are being considered for hazardous industrial work such as disassembling electric-vehicle batteries. We describe the safety mechanisms of an open-source autonomy stack for the Unitree H1-2 humanoid and what deploying them taught us. All joint commands pass through a safety layer that runs separately from the control software. It enforces joint position, velocity, and torque limits, and it stops the robot when a state estimate becomes stale or when the hard-wired emergency stop (e-stop) is pressed or disconnected. We pushed the standing robot until it lost balance. With a model-predictive lower-body controller it never recovered, and the operator had to press the e-stop in every trial. Pressing it removes balance control, and the robot falls. The safety layer's own limits trigger the same stop, and limits chosen for manipulation were exceeded during normal walking. Near an operator or a battery pack, the fall can be more dangerous than the cause of the stop. Joint limits bound how much force a robot can apply, but not when applying it is appropriate. Drawing on research on responsibility and on child and adolescent development, we therefore make a case for granting robots force authority in stages, with a person or organization explicitly responsible for its use.",
+   "description": "Full-size humanoid robots are being considered for hazardous industrial work such as disassembling electric vehicle batteries. We describe the safety mechanisms of an open-source autonomy stack for the Unitree H1-2 humanoid and what deploying them taught us. All joint commands pass through a safety layer that runs separately from the control software. It enforces joint limits and stops the robot when a state estimate becomes stale or the emergency stop (e-stop) is pressed or disconnected. We pushed the standing robot until it lost balance. With a model-predictive lower-body controller it never recovered, and the operator had to press the e-stop in every trial. Pressing it removes balance control, and the robot falls. In simulation, a controlled descent before the stop cut the impact energy tenfold, but only while the robot was still balanced. The safety layer's own limits trigger the same stop, and limits chosen for manipulation were exceeded during normal walking. Near an operator or a battery pack, the fall can be more dangerous than the cause of the stop. Joint limits bound how much force a robot can apply, but not when applying it is appropriate. We therefore make a case for granting robots force authority in stages, with a person or organization explicitly responsible for its use, work it through for battery screw extraction, and relate it to how people are granted dangerous capabilities.",
    "direction_ids": [
     "physical-ai"
    ],
@@ -17058,24 +18054,6 @@
    "url": "https://openai.com/index/an-alien-mind",
    "description": "Jakub Pachocki reflects on increasingly capable AI and the challenge of keeping it aligned. He calls for stronger safeguards and international coordination.",
    "direction_ids": [
-    "foundation-model"
-   ],
-   "orgs": [
-    "openai"
-   ]
-  },
-  {
-   "id": "openai-2e155b11d809",
-   "title": "Safety overview: GPT-6 Astra",
-   "date": "2026-09-03",
-   "source": "OpenAI",
-   "source_id": "openai",
-   "kind": "official",
-   "category": "research",
-   "url": "https://openai.com/index/safety-overview-gpt-6-astra",
-   "description": "GPT-6 Astra is our most capable broadly deployed model and our first to reach the Critical level of cybersecurity capability under our Preparedness Framework.",
-   "direction_ids": [
-    "agent-software",
     "foundation-model"
    ],
    "orgs": [
