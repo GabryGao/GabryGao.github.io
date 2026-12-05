@@ -1,6 +1,6 @@
 {
  "info": {
-  "generated_on": "2026-12-05T01:40:14Z",
+  "generated_on": "2026-12-05T09:49:20Z",
   "status": "current",
   "sources": [
    {
@@ -9,9 +9,9 @@
     "kind": "official",
     "url": "https://openai.com/news/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-05T01:40:14Z",
+    "last_successful_fetch": "2026-12-05T09:49:20Z",
     "records": 217,
-    "response_sha256": "ff1ff63055900e8cadc15dd3002b6c63868dbe895f0d227fc0c6d2ee08b29fb1"
+    "response_sha256": "419fe7cfc9224c5414f5aa885b3bee9288bda1ea1655a4f9cbcc6ff37acd1ab9"
    },
    {
     "id": "deepmind",
@@ -19,7 +19,7 @@
     "kind": "official",
     "url": "https://deepmind.google/blog/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-05T01:40:14Z",
+    "last_successful_fetch": "2026-12-05T09:49:20Z",
     "records": 9,
     "response_sha256": "343863283b8d4a7f967800a36f66ea817e15fe5eeb49430188982644e0effef3"
    },
@@ -29,7 +29,7 @@
     "kind": "official",
     "url": "https://www.gov.uk/government/organisations/ai-security-institute.atom",
     "status": "ok",
-    "last_successful_fetch": "2026-12-05T01:40:14Z",
+    "last_successful_fetch": "2026-12-05T09:49:20Z",
     "records": 16,
     "response_sha256": "6c47d89ac08b56e4da774207df160eaa05705307885af08a1ff751e2a2fac602"
    },
@@ -39,9 +39,9 @@
     "kind": "official",
     "url": "https://metr.org/feed.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-05T01:40:14Z",
+    "last_successful_fetch": "2026-12-05T09:49:20Z",
     "records": 101,
-    "response_sha256": "1ad1bb19fd630cadb2c7028a22f89442c42f7f6ed1327525839eb6061f7c5099"
+    "response_sha256": "89c315fa08e42bd0de065a774158970acfd4c71d1df3d6d4d9a7dafa51870f48"
    },
    {
     "id": "nist",
@@ -49,7 +49,7 @@
     "kind": "official",
     "url": "https://www.nist.gov/news-events/news/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-05T01:40:14Z",
+    "last_successful_fetch": "2026-12-05T09:49:20Z",
     "records": 0,
     "response_sha256": "12739554ba3096de37ef66f419bf99c35e5bab4f56cba210739c75db6ea4c107"
    },
@@ -59,7 +59,7 @@
     "kind": "official",
     "url": "https://blogs.nvidia.com/blog/category/robotics/feed/",
     "status": "ok",
-    "last_successful_fetch": "2026-12-05T01:40:14Z",
+    "last_successful_fetch": "2026-12-05T09:49:20Z",
     "records": 2,
     "response_sha256": "f4be9fb5d0ff7c1b7853b0148a1bed10b11181d4a331c7a0d8a5969e91da1c08"
    },
@@ -69,9 +69,9 @@
     "kind": "research",
     "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.RO+AND+%28ti%3Asafety+OR+ti%3Asafe+OR+ti%3Aattack+OR+ti%3Aadversarial+OR+abs%3A%22safety+constraints%22+OR+abs%3A%22safety-critical%22%29&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100",
     "status": "ok",
-    "last_successful_fetch": "2026-12-05T01:40:14Z",
+    "last_successful_fetch": "2026-12-05T09:49:20Z",
     "records": 74,
-    "response_sha256": "fc5bdd869633d93d84cc7f60525360beec6c5efc4feabb2f0dc8a9cdb391e039",
+    "response_sha256": "0a697dc6202e0676d09f3ef71e9fd61629ab46725e4380eb2558fd6a091d880a",
     "candidate_limit": 100,
     "review_status": "automatic, not peer reviewed",
     "selection": "Newest cs.RO candidates matching the query, then physical-AI and safety filters"
@@ -82,7 +82,7 @@
     "kind": "incident",
     "url": "https://incidentdatabase.ai/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-05T01:40:14Z",
+    "last_successful_fetch": "2026-12-05T09:49:20Z",
     "records": 100,
     "response_sha256": "d8ae8b0d9a268c6594ea962139dbe01540934cb73911d1d763c25fd06c4a7b45"
    },
@@ -94,13 +94,13 @@
     "api_url": "https://aisafetyhot.com/api/v1/items",
     "provider": "AI Safety HOT",
     "status": "ok",
-    "last_successful_fetch": "2026-12-05T01:40:14Z",
-    "records": 38,
+    "last_successful_fetch": "2026-12-05T09:49:20Z",
+    "records": 34,
     "pages_fetched": 3,
-    "response_sha256": "b64b81df2e5d90427404e1ba434316d0220d6a821341141aac9c11e7962b6ac8"
+    "response_sha256": "3cd3339f7ca72b0579bd8c5b19a5d5af41e9695a35995bc08a73abe22b32714e"
    }
   ],
-  "record_count": 1182,
+  "record_count": 1185,
   "archive_days": 90,
   "policy": "Titles, dates, original links and short publisher summaries from primary feeds and public discovery metadata; discovery-provider links are never published; categories, directions and organisations are assigned by this site's keyword rules"
  },
@@ -175,6 +175,24 @@
    ]
   },
   {
+   "id": "web-e266662f7adf",
+   "title": "DeepSeek's new safety policy may restrict public downloads of advanced AI models",
+   "date": "2026-12-04",
+   "source": "ChosunBiz",
+   "source_id": "web-biz-chosun-com",
+   "kind": "discovered",
+   "category": "research",
+   "url": "https://biz.chosun.com/en/en-it/2026/12/04/MFLBCGSMANGP3BL7LX2YACIOZE/?outputType=amp",
+   "description": "DeepSeek published a document on its official website on the 3rd stating that if a model's capability in any one of four risk areas reaches or exceeds that of the world's leading AI models, the company may restrict its public download. The…",
+   "direction_ids": [
+    "human-societal",
+    "foundation-model"
+   ],
+   "orgs": [
+    "deepseek"
+   ]
+  },
+  {
    "id": "web-c8338aeaaa18",
    "title": "OpenAI says its models' ability to recognize evaluations and adjust responses strengthens with each generation",
    "date": "2026-12-04",
@@ -189,6 +207,24 @@
    ],
    "orgs": [
     "openai"
+   ]
+  },
+  {
+   "id": "web-bc32f94a7d34",
+   "title": "Anthropic publishes pretraining loss curves to rebut OpenAI's red-line proposal; the strongest Claude has compute below 1e26",
+   "date": "2026-12-04",
+   "source": "news.qq.com",
+   "source_id": "web-news-qq-com",
+   "kind": "discovered",
+   "category": "research",
+   "url": "https://news.qq.com/rain/a/20261205A03TTQ00",
+   "description": "Anthropic chief scientist Jared Kaplan published pretraining loss curves to rebut OpenAI's control proposal of drawing a safety red line at pretraining loss. The article states that most Claude models released this year (including the most…",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": [
+    "openai",
+    "anthropic"
    ]
   },
   {
@@ -356,6 +392,24 @@
     "foundation-model"
    ],
    "orgs": []
+  },
+  {
+   "id": "web-3865f8b9fedf",
+   "title": "As global AI safety concerns intensify, China's DeepSeek sets limits on open-source models",
+   "date": "2026-12-04",
+   "source": "The Standard",
+   "source_id": "web-thestandard-com-hk",
+   "kind": "discovered",
+   "category": "research",
+   "url": "https://www.thestandard.com.hk/innovation/article/350501/Chinas-DeepSeek-sets-limits-on-open-source-models-as-global-AI-safety-fears-mount",
+   "description": "DeepSeek on Thursday published a policy clarifying the conditions under which it will not make its most advanced models available for download to the public. In a document on its website, the company divides risk into three tiers, with saf…",
+   "direction_ids": [
+    "human-societal",
+    "foundation-model"
+   ],
+   "orgs": [
+    "deepseek"
+   ]
   },
   {
    "id": "web-25ccda04e3d2",
