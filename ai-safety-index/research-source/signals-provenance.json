@@ -1,6 +1,6 @@
 {
  "info": {
-  "generated_on": "2026-12-06T23:36:07Z",
+  "generated_on": "2026-12-07T04:41:27Z",
   "status": "current",
   "sources": [
    {
@@ -9,9 +9,9 @@
     "kind": "official",
     "url": "https://openai.com/news/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-06T23:36:07Z",
+    "last_successful_fetch": "2026-12-07T04:41:27Z",
     "records": 217,
-    "response_sha256": "b015836dfb42373be8ad2f271226ba14439577c451fe8f4890ddc9110f464805"
+    "response_sha256": "1cf264ba8fd7f1d383616a0f7f77f544bdbfa08a9f882a85c7974aa6b8fbb3ec"
    },
    {
     "id": "deepmind",
@@ -19,7 +19,7 @@
     "kind": "official",
     "url": "https://deepmind.google/blog/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-06T23:36:07Z",
+    "last_successful_fetch": "2026-12-07T04:41:27Z",
     "records": 9,
     "response_sha256": "343863283b8d4a7f967800a36f66ea817e15fe5eeb49430188982644e0effef3"
    },
@@ -29,7 +29,7 @@
     "kind": "official",
     "url": "https://www.gov.uk/government/organisations/ai-security-institute.atom",
     "status": "ok",
-    "last_successful_fetch": "2026-12-06T23:36:07Z",
+    "last_successful_fetch": "2026-12-07T04:41:27Z",
     "records": 16,
     "response_sha256": "6c47d89ac08b56e4da774207df160eaa05705307885af08a1ff751e2a2fac602"
    },
@@ -39,7 +39,7 @@
     "kind": "official",
     "url": "https://metr.org/feed.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-06T23:36:07Z",
+    "last_successful_fetch": "2026-12-07T04:41:27Z",
     "records": 102,
     "response_sha256": "a441eda3332dca859d23cde26ac1e43c343f8841690288e52a0ed6f0bac23908"
    },
@@ -49,7 +49,7 @@
     "kind": "official",
     "url": "https://www.nist.gov/news-events/news/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-06T23:36:07Z",
+    "last_successful_fetch": "2026-12-07T04:41:27Z",
     "records": 0,
     "response_sha256": "12739554ba3096de37ef66f419bf99c35e5bab4f56cba210739c75db6ea4c107"
    },
@@ -59,7 +59,7 @@
     "kind": "official",
     "url": "https://blogs.nvidia.com/blog/category/robotics/feed/",
     "status": "ok",
-    "last_successful_fetch": "2026-12-06T23:36:07Z",
+    "last_successful_fetch": "2026-12-07T04:41:27Z",
     "records": 2,
     "response_sha256": "f4be9fb5d0ff7c1b7853b0148a1bed10b11181d4a331c7a0d8a5969e91da1c08"
    },
@@ -69,9 +69,9 @@
     "kind": "research",
     "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.RO+AND+%28ti%3Asafety+OR+ti%3Asafe+OR+ti%3Aattack+OR+ti%3Aadversarial+OR+abs%3A%22safety+constraints%22+OR+abs%3A%22safety-critical%22%29&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100",
     "status": "ok",
-    "last_successful_fetch": "2026-12-06T23:36:07Z",
-    "records": 74,
-    "response_sha256": "af339d664e050647a5e0c1bc9b414ab94243b276eda8f34a8ff116e53bd2f313",
+    "last_successful_fetch": "2026-12-07T04:41:27Z",
+    "records": 75,
+    "response_sha256": "1e4fdbcc99f9b5ab3e1eeedfc794c8c4406cfdb18ee7e06249235cfc125d1495",
     "candidate_limit": 100,
     "review_status": "automatic, not peer reviewed",
     "selection": "Newest cs.RO candidates matching the query, then physical-AI and safety filters"
@@ -82,9 +82,9 @@
     "kind": "incident",
     "url": "https://incidentdatabase.ai/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-06T23:36:07Z",
+    "last_successful_fetch": "2026-12-07T04:41:27Z",
     "records": 100,
-    "response_sha256": "98da7806171c10428b679be0ac766d201ba0310d42e5d0ffec5dcae4ce209684"
+    "response_sha256": "d7b33aa9ac59f94e40d5d3ca5b172616fd699e3b47b713f19db7bb5928b658d1"
    },
    {
     "id": "web-discovery",
@@ -94,17 +94,35 @@
     "api_url": "https://aisafetyhot.com/api/v1/items",
     "provider": "AI Safety HOT",
     "status": "ok",
-    "last_successful_fetch": "2026-12-06T23:36:07Z",
-    "records": 33,
+    "last_successful_fetch": "2026-12-07T04:41:27Z",
+    "records": 31,
     "pages_fetched": 3,
-    "response_sha256": "55139ee14dca756537b3daa047298241b4c7186fef9d61b726add93f7f2d98bc"
+    "response_sha256": "2d16666c5978129a2d793c798d8be28df064cd463fa1609caabc3ca4019e1da2"
    }
   ],
-  "record_count": 1212,
+  "record_count": 1260,
   "archive_days": 90,
   "policy": "Titles, dates, original links and short publisher summaries from primary feeds and public discovery metadata; discovery-provider links are never published; categories, directions and organisations are assigned by this site's keyword rules"
  },
  "records": [
+  {
+   "id": "web-0f1e42abef77",
+   "title": "Anthropic and OpenAI: unreleased models found weaknesses in some current cryptography",
+   "date": "2026-12-07",
+   "source": "iThome (Taiwan)",
+   "source_id": "web-ithome-com-tw",
+   "kind": "discovered",
+   "category": "eval",
+   "url": "https://www.ithome.com.tw/news/181051",
+   "description": "Anthropic and OpenAI issued a joint statement confirming that the two companies separately used unreleased AI models to discover mathematical weaknesses in some current cryptographic techniques used to protect internet security, but that t…",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": [
+    "openai",
+    "anthropic"
+   ]
+  },
   {
    "id": "web-f20fc31cf005",
    "title": "OpenAI and Anthropic jointly speak out: confirm discovery of weaknesses in some internet cryptography and will upgrade cryptography early",
@@ -157,6 +175,21 @@
    "orgs": []
   },
   {
+   "id": "web-eaf8e21f0667",
+   "title": "Fearing AI could find encryption flaws, US NSA plans to restrict research; experts: mathematics cannot be monopolized",
+   "date": "2026-12-06",
+   "source": "worldjournal.com",
+   "source_id": "web-worldjournal-com",
+   "kind": "discovered",
+   "category": "research",
+   "url": "https://www.worldjournal.com/wj/story/121208/9924131?zh-cn=",
+   "description": "According to Reuters, citing two people familiar with the matter, the US National Security Agency (NSA) is considering broadly restricting AI companies' cryptography research, reflecting growing US concern that AI could find vulnerabilitie…",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
    "id": "web-e016ff73c715",
    "title": "Jonathan Ouyang says Mythos 5.1's protein folding performance relies on memory, not reasoning",
    "date": "2026-12-06",
@@ -184,6 +217,21 @@
    "category": "incident",
    "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-aws-madpot-ai-infrastructure-attack-surge/",
    "description": "",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "web-8c227fc702ca",
+   "title": "Reports say the US National Security Agency plans broad restrictions on AI cryptography research, and some companies have suspended related research",
+   "date": "2026-12-06",
+   "source": "news.qq.com",
+   "source_id": "web-news-qq-com",
+   "kind": "discovered",
+   "category": "research",
+   "url": "https://news.qq.com/rain/a/20261207A0468Q00",
+   "description": "Reuters reported on December 6 that, out of concern about AI finding vulnerabilities in encryption algorithms, the US National Security Agency (NSA) is considering broad restrictions on AI companies' cryptography research, including requir…",
    "direction_ids": [
     "agent-software"
    ],
@@ -257,6 +305,424 @@
    ]
   },
   {
+   "id": "aiid-ffe708b00731",
+   "title": "Fake videos and AI chatbots drive disinformation about LA protests",
+   "date": "2026-12-06",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.independent.co.uk/news/world/americas/us-politics/los-angeles-protests-fake-ai-videos-b2768507.html",
+   "description": "A rioter admitting he was \"paid to be here\". A National Guard soldier filming himself being bombarded by \"balloons full of oil\". A young man declaring his intention to \"peacefully protest\", before throwing a Molotov cocktail. These are som ... (https://incidentdatabase.ai/cite/1877#8545)",
+   "direction_ids": [
+    "human-societal",
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-fe871aa2d83e",
+   "title": "Use of AI Leads Two DOJ Lawyers to Face Potential Bar Discipline",
+   "date": "2026-12-06",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://news.bloomberglaw.com/us-law-week/use-of-ai-leads-two-doj-lawyers-to-face-potential-bar-discipline",
+   "description": "The Justice Department’s internal ethics watchdog has referred two of its attorneys for possible bar discipline over their use of artificial intelligence in conducting government work. One of the lawyers filed an AI-generated brief with fa ... (https://incidentdatabase.ai/cite/1875#8536)",
+   "direction_ids": [
+    "human-societal"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-dc8abb443b37",
+   "title": "Two US Justice Department lawyers face misconduct inquiries over AI use",
+   "date": "2026-12-06",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.reuters.com/legal/government/two-us-justice-department-lawyers-face-misconduct-inquiries-over-ai-use-2026-11-18/",
+   "description": "WASHINGTON, Nov 18 (Reuters) - Two US government lawyers violated professional conduct rules in their ​use of artificial intelligence, including the disclosure of confidential documents to a public AI platform and ‌misleading statements mad ... (https://incidentdatabase.ai/cite/1875#8540)",
+   "direction_ids": [
+    "human-societal"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-cef2f62737eb",
+   "title": "Moçambique. Governador de Gaza recebeu 3 mil motorizadas para auto-emprego jovem em Xai-Xai?",
+   "date": "2026-12-06",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://poligrafoafrica.com/fact-check/mocambique-governador-de-gaza-recebeu-3-mil-motorizadas-para-auto-emprego-jovem-em-xai-xai/",
+   "description": "“Aos 08 de Novembro de 2026, sua excelência, governador Alfeu Constantino Cuna, recebeu 3 mil motorizadas de auto-emprego, uma acção enquadrada num programa Meu Kit Meu Emprego (INEP, IP), cujo objectivo é disponibilizar oportunidades de em ... (https://incidentdatabase.ai/cite/1876#8541)",
+   "direction_ids": [
+    "human-societal"
+   ],
+   "orgs": [
+    "xai"
+   ]
+  },
+  {
+   "id": "aiid-c8e400349324",
+   "title": "DOJ Refers Two of Its Own Lawyers Over AI Use",
+   "date": "2026-12-06",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://legaltechcircle.com/insights/doj-opr-ai-misconduct-referrals/",
+   "description": "Most AI misconduct stories so far have involved private lawyers and fake citations. This week the Justice Department published findings against two of its own attorneys, and only one of them is about citations. The other is about where conf ... (https://incidentdatabase.ai/cite/1875#8539)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-c23761f09a83",
+   "title": "Guard Identifies AI-Generated Fake Videos",
+   "date": "2026-12-06",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.nationalguard.mil/News/Press-Releases/Article/4213989/guard-identifies-ai-generated-fake-videos/",
+   "description": "ARLINGTON, Va. -- Several videos from “Bob” have been making the rounds online. They are fake. Red flags indicating a fake: The uniform name tape reads “Bob,” his rank reads “E-6,” and there is gibberish where “U.S. Army” should appear. In ... (https://incidentdatabase.ai/cite/1877#8543)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-bfa9df8ff157",
+   "title": "2 DOJ lawyers face potential discipline over AI use",
+   "date": "2026-12-06",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.abajournal.com/news/article/two-doj-lawyers-face-potential-discipline-over-ai-use",
+   "description": "The U.S. Department of Justice’s Office of Professional Responsibility—its internal ethics watchdog—on Tuesday revealed that it has referred two of its attorneys for potential bar discipline over their use of artificial intelligence in doin ... (https://incidentdatabase.ai/cite/1875#8537)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-be268fd2be49",
+   "title": "Una melillense queda libre de tres causas por estafa tras suplantar otro su DNI",
+   "date": "2026-12-06",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://meliya.com/noticias/melillense-queda-libre-tres-causas-estafa-tras-suplantar-jqr1m",
+   "description": "Una ciudadana melillense llegó a estar imputada por tres juzgados distintos por estafas en las que no había tenido ninguna participación. La Policía Nacional ha esclarecido la trama y ha solicitado el archivo de las actuaciones en lo que se ... (https://incidentdatabase.ai/cite/1880#8553)",
+   "direction_ids": [
+    "human-societal"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-b0f02c823d31",
+   "title": "Social media algorithms boost L.A. protest misinformation in ‘combustible’ environment",
+   "date": "2026-12-06",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.cnn.com/2025/06/10/media/los-angeles-protests-misinformation-x-tiktok",
+   "description": "Offline, in real-world Los Angeles, most Angelenos are having a perfectly normal day. But online, the fires and riots are still raging. The powerful algorithms that fuel social media platforms are feeding users days-old and sometimes compl ... (https://incidentdatabase.ai/cite/1877#8544)",
+   "direction_ids": [
+    "human-societal"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-a569d126a8c1",
+   "title": "New Video Shows Rare Drone-on-Drone Boat Collision off California",
+   "date": "2026-12-06",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://maritime-executive.com/article/new-video-shows-rare-drone-on-drone-boat-collision-off-california",
+   "description": "Reuters has released video footage of a collision between two cutting-edge drone boats off the coast of California last month. The incident appears to be the first high profile case of an accidental drone-on-drone vessel casualty. The brie ... (https://incidentdatabase.ai/cite/1878#8548)",
+   "direction_ids": [
+    "physical-ai"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-a4562cd754cf",
+   "title": "Justice Department settles with Va. company accused of excluding U.S. workers from jobs",
+   "date": "2026-12-06",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://valawyersweekly.com/2026/02/27/justice-rules-dept-settlement-virginia-job-ad-restrictions/",
+   "description": "The U.S. Department of Justice’s Civil Rights Division has reached a settlement with a Virginia IT company accused of posting job advertisements in violation of the Immigration and Nationality Act. According to a Feb. 25 news release from ... (https://incidentdatabase.ai/cite/1873#8531)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-a1e1e860945b",
+   "title": "U.S. Navy autonomous drone boat tests face collisions, software glitches",
+   "date": "2026-12-06",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://anewz.tv/world/world-news/12223/us-navy-develops-drone-fleet-to-counter-china/news",
+   "description": "During recent U.S. Navy tests off California, autonomous drone boats faced collisions and software glitches, highlighting challenges in developing unmanned maritime fleets. One vessel stalled while another crashed into it, and in a separate ... (https://incidentdatabase.ai/cite/1878#8547)",
+   "direction_ids": [
+    "physical-ai",
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-a12ff464a1b6",
+   "title": "Department of Justice Obtains Settlement Based on AI-Generated Job Advertisements",
+   "date": "2026-12-06",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.berkshireassociates.com/blog/department-of-justice-obtains-settlement-based-on-ai-generated-job-advertisements",
+   "description": "On Wednesday February 25th, the Department of Justice’s (DOJ) Civil Rights Division announced a settlement with Elegant Enterprise-Wide Solutions, an IT professional services company, alleging that their job advertisements generated by arti ... (https://incidentdatabase.ai/cite/1873#8532)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-a037b885afb8",
+   "title": "La Policía Nacional esclarece una compleja trama de usurpación de identidad e identifica a una ciberdelincuente internacional",
+   "date": "2026-12-06",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://elfarodemelilla.es/la-policia-nacional-esclarece-una-compleja-trama-de-usurpacion-de-identidad-e-identifica-a-una-ciberdelincuente-internacional/",
+   "description": "Agentes de la Unidad de Delincuencia Especializada y Violenta (UDEV) de la Brigada Provincial de Policía Judicial de la Jefatura Superior de Policía de Melilla, se hicieron cargo de la investigación de una denuncia presentada por una ciudad ... (https://incidentdatabase.ai/cite/1880#8551)",
+   "direction_ids": [
+    "human-societal"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-8f94eaef6e2d",
+   "title": "Settlement Agreement",
+   "date": "2026-12-06",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.justice.gov/crt/media/1432361/dl",
+   "description": "THIS SETTLEMENT AGREEMENT (the “Agreement”), the terms of which are set forth in Parts II and III below, is made and entered into by and between Elegant Enterprise-Wide Solutions, Inc. (“Respondent”) and the United States Department of Just ... (https://incidentdatabase.ai/cite/1873#8529)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-8f0b2d0b18f8",
+   "title": "AI-Generated Job Ads Discriminated Against US Workers, Says Civil Rights Unit",
+   "date": "2026-12-06",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.insurancejournal.com/news/east/2026/02/27/859822.htm",
+   "description": "The Department of Justice (DOJ) reported it has secured a settlement agreement with a Virginia information technology services firm that is says discriminated against U.S. workers by advertising jobs with unauthorized citizenship status res ... (https://incidentdatabase.ai/cite/1873#8530)",
+   "direction_ids": [
+    "human-societal"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-87f406e245f6",
+   "title": "Moçambique: Gaza aposta no autoemprego juvenil com entrega de três mil motorizadas para táxi-mota em Xai-Xai",
+   "date": "2026-12-06",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://e-global.pt/noticias/lusofonia/mocambique/mocambique-gaza-aposta-no-autoemprego-juvenil-com-entrega-de-tres-mil-motorizadas-para-taxi-mota-em-xai-xai/",
+   "description": "Três mil jovens da cidade de Xai-Xai poderão beneficiar de novas oportunidades de geração de rendimento através da iniciativa “Meu Kit, Meu Emprego”, promovida pelo Instituto Nacional de Emprego (INEP, IP), em parceria com o projecto AFEC/C ... (https://incidentdatabase.ai/cite/1876#8542)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": [
+    "xai"
+   ]
+  },
+  {
+   "id": "aiid-81c1d16b75ac",
+   "title": "Review of CBP’s Major Cybersecurity Incident during a 2019 Biometric Pilot",
+   "date": "2026-12-06",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.oig.dhs.gov/sites/default/files/assets/2020-09/OIG-20-71-Sep20.pdf",
+   "description": "Background The Department of Homeland Security has primary responsibility for securing U.S. borders from illegal activity and promoting lawful travel and trade. Within DHS, U.S. Customs and Border Protection (CBP) is charged with keeping t ... (https://incidentdatabase.ai/cite/1879#8550)",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-66de384898a7",
+   "title": "Video shows Waymo car cross police tape in Phoenix days after freeway pause",
+   "date": "2026-12-06",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.fox10phoenix.com/news/video-shows-waymo-car-cross-police-tape-phoenix-days-after-freeway-pause",
+   "description": "PHOENIX - New video shows a driverless Waymo car cross through police tape at an active crash scene in Phoenix, just days after the company pulled its robotaxis off Phoenix freeways. Residents are still going to be able to take Waymos arou ... (https://incidentdatabase.ai/cite/1874#8533)",
+   "direction_ids": [
+    "physical-ai",
+    "human-societal"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-66d2cb4382ca",
+   "title": "The Confidentiality Breach Happened Before the AI Answered.",
+   "date": "2026-12-06",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://aiesquire.io/blog/lawyer-public-ai-protective-order-confidentiality",
+   "description": "The document carried a header saying it was covered by a tribunal's protective order. A Justice Department lawyer uploaded it to a public artificial intelligence platform anyway. A later review found another protected document and Departmen ... (https://incidentdatabase.ai/cite/1875#8538)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-6543c8da46b2",
+   "title": "How AI deepfakes of trusted figures are being used to promote unapproved medicines in Bangladesh",
+   "date": "2026-12-06",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://globalvoices.org/2026/12/04/how-ai-deepfakes-of-trusted-figures-are-being-used-to-promote-unapproved-medicines-in-bangladesh/",
+   "description": "Dr. Jahangir Kabir, who drew nearly three million YouTube subscribers with his videos on health, diabetes, and lifestyle changes, felt compelled in April 2025 to set the record straight. “Dr. Jahangir Kabir does not sell any medicines,” he ... (https://incidentdatabase.ai/cite/1872#8527)",
+   "direction_ids": [
+    "data-privacy",
+    "ai-x-science"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-5d63e79b65e4",
+   "title": "10 arrested for using AI deepfake ads of public figures to sell illegal drugs",
+   "date": "2026-12-06",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.dhakatribune.com/bangladesh/crime/408651/10-arrested-for-using-ai-deepfake-ads-of-public",
+   "description": "Police have arrested 10 individuals accused of producing fake advertisements using the names and identities of prominent public figures, including Islamic speaker Mizanur Rahman Azhari, to promote and sell illegal aphrodisiac drugs. The ar ... (https://incidentdatabase.ai/cite/1872#8526)",
+   "direction_ids": [
+    "data-privacy",
+    "ai-x-science",
+    "human-societal"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-5804afd5bec9",
+   "title": "Modifican su DNI con IA y terminan buscándola por estafa en Guadalajara",
+   "date": "2026-12-06",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.lacronica.net/modifican-su-dni-con-ia-y-terminan-buscandola-por-estafa-en-guadalajara/",
+   "description": "La Policía Nacional en Melilla ha logrado exonerar de responsabilidad penal a una ciudadana melillense que estaba siendo investigada por tres juzgados de Bilbao, Guadalajara y Navarra. Ella era sospechosa por su presunta participación en di ... (https://incidentdatabase.ai/cite/1880#8552)",
+   "direction_ids": [
+    "human-societal"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-4d61b98311b7",
+   "title": "আজহারী, তাসনিম জারার নামে ডিপফেক ভিডিও বানিয়ে ভুয়া ওষুধ বিক্রি, গ্রেপ্তার ১০",
+   "date": "2026-12-06",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.prothomalo.com/bangladesh/crime/r3i80y9irl",
+   "description": "কৃত্রিম বুদ্ধিমত্তা (এআই) প্রযুক্তি ব্যবহার করে ইসলামি বক্তা মিজানুর রহমান আজহারী, ডা. তাসনিম জারা ও ডা. জাহাঙ্গীর কবীরের ডিপফেক ভিডিও বানিয়ে ভুয়া বিজ্ঞাপন তৈরি করে যৌন উত্তেজক ওষুধ বিক্রির সঙ্গে জড়িত ১০ প্রতারককে গ্রেপ্তার করেছে পুলিশ। আজ ... (https://incidentdatabase.ai/cite/1872#8525)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-3df45d4675b2",
+   "title": "A Driverless Waymo Crossed Phoenix Police Tape at a Crash With 2 Seriously Hurt, and an Officer Had to Phone Waymo to Get It Out",
+   "date": "2026-12-06",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://theautowire.com/2026/12/02/driverless-waymo-phoenix-police-tape-crash-scene/",
+   "description": "A driverless Waymo with nobody inside crossed yellow police tape and rolled into a Phoenix, Arizona, intersection on Friday night, Nov. 20, where officers were working a crash that had left two people seriously injured. That was the same da ... (https://incidentdatabase.ai/cite/1874#8534)",
+   "direction_ids": [
+    "physical-ai",
+    "human-societal"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-2fbb1c8f9e18",
+   "title": "The US Navy is building a drone fleet to take on China. It's not going well.",
+   "date": "2026-12-06",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.reuters.com/business/aerospace-defense/us-navy-is-building-drone-fleet-take-china-its-not-going-well-2025-08-20/",
+   "description": "NEW YORK, Aug 20 (Reuters) - During a U.S. naval test off the California coast last month, which was designed to showcase the Pentagon’s top autonomous drone boats, one vessel stalled unexpectedly. As officials scrambled to fix a software ... (https://incidentdatabase.ai/cite/1878#8546)",
+   "direction_ids": [
+    "physical-ai",
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-2d88888c0366",
+   "title": "U.S. Customs and Border Protection says photos of travelers were taken in a data breach",
+   "date": "2026-12-06",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.washingtonpost.com/technology/2019/06/10/us-customs-border-protection-says-photos-travelers-into-out-country-were-recently-taken-data-breach/",
+   "description": "U.S. Customs and Border Protection officials said Monday that photos of travelers had been compromised as part of a “malicious cyberattack,” raising concerns over how federal officials’ expanding surveillance efforts could imperil Americans ... (https://incidentdatabase.ai/cite/1879#8549)",
+   "direction_ids": [
+    "data-privacy",
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
    "id": "web-ed8457021428",
    "title": "Anthropic and OpenAI say they are accelerating implementation of AI security safeguards",
    "date": "2026-12-05",
@@ -276,14 +742,14 @@
   },
   {
    "id": "web-df09edab54b5",
-   "title": "OpenAI denies possessing a proof of P=BQP; Aaronson writes article reviewing the rumor episode",
+   "title": "OpenAI's Dan Roberts denies that a P=BQP proof exists; Aaronson reviews the rumor",
    "date": "2026-12-05",
    "source": "Shtetl-Optimized",
    "source_id": "web-scottaaronson-blog",
    "kind": "discovered",
    "category": "research",
    "url": "https://scottaaronson.blog/?p=10454",
-   "description": "Scott Aaronson wrote an article reviewing the P=BQP rumor episode: OpenAI has publicly denied possessing a proof of P=BQP, and Martin Shkreli, who publicized the claim, subsequently said he does not understand complexity classes. Shkreli i…",
+   "description": "Martin Shkreli, who shorted quantum computing companies, claimed on X that OpenAI possessed a proof of P=BQP, and his remarks are said to have wiped about 1 billion USD from the valuation of quantum computing companies; OpenAI's Dan Robert…",
    "direction_ids": [
     "foundation-model"
    ],
@@ -326,15 +792,16 @@
   },
   {
    "id": "web-acee33e5348e",
-   "title": "OCBC blocks AI agents such as Muse from transacting on users' behalf; other banks discourage their use",
+   "title": "OCBC blocks third-party agents such as Muse from transacting on users' behalf; other banks discourage their use",
    "date": "2026-12-05",
    "source": "The Straits Times",
    "source_id": "web-straitstimes-com",
    "kind": "discovered",
    "category": "defense",
    "url": "https://www.straitstimes.com/tech/ocbc-blocks-ai-agents-like-muse-from-transacting-on-users-behalf-other-banks-discourage-use",
-   "description": "OCBC has blocked third-party AI agents such as Meta's Muse from accessing its online and mobile banking services, and has deployed defenses to detect and block autonomous actions by agents, saying third-party agents involve security, priva…",
+   "description": "OCBC has blocked third-party agents such as Meta's Muse, preventing them from accessing the bank's online and mobile banking services or performing autonomous operations on users' behalf, and says this involves security, privacy and accoun…",
    "direction_ids": [
+    "data-privacy",
     "agent-software"
    ],
    "orgs": [
@@ -468,6 +935,21 @@
    ]
   },
   {
+   "id": "aiid-f73b60974197",
+   "title": "DoorDash says customer data exposed in AI-assisted breach",
+   "date": "2026-12-05",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.cnn.com/2026/12/04/business/doordash-customer-data-breach-ai-hnk",
+   "description": "DoorDash revealed Thursday apparent hackers recently used “AI tools” to access customer data, including home addresses and contact details, of its users across the US, Canada, Australia and New Zealand. Disclosure of the breach comes a day ... (https://incidentdatabase.ai/cite/1871#8519)",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
    "id": "aiid-e2517d9cbd7c",
    "title": "Utilizan imagen de Persio Maldonado en video creado con IA para promocionar plataforma piramidal",
    "date": "2026-12-05",
@@ -483,6 +965,39 @@
    "orgs": []
   },
   {
+   "id": "aiid-dd5a3d073ea3",
+   "title": "What to know about a recent DoorDash security incident",
+   "date": "2026-12-05",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://help.doordash.com/en-us/consumers/article/november-2026-security-incident",
+   "description": "What you need to know In November, we discovered that unauthorized actors used AI tools to gain access to information about our users. We shut down the unauthorized access, launched an investigation, and quickly patched the affected system ... (https://incidentdatabase.ai/cite/1871#8524)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-d26a19d5b967",
+   "title": "Mother sues Google, AI chatbot developer over alleged exploitation of daughter",
+   "date": "2026-12-05",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.nbcbayarea.com/news/local/mother-sues-google-polybuzz-ai-chatbot/4186050/",
+   "description": "Google and the company behind an AI chatbot app are facing a lawsuit filed by the mother of a 9-year-old girl who alleges her daughter was exploited through the platform. The mother alleges Google and the developer of a role-playing app kn ... (https://incidentdatabase.ai/cite/1870#8516)",
+   "direction_ids": [
+    "human-societal",
+    "foundation-model"
+   ],
+   "orgs": [
+    "google"
+   ]
+  },
+  {
    "id": "aiid-d17428950f6b",
    "title": "Utilizan imagen de Persio Maldonado en video creado con IA para promocionar plataforma piramidal",
    "date": "2026-12-05",
@@ -494,6 +1009,70 @@
    "description": "EL NUEVO DIARIO, SANTO DOMINGO. – La imagen del director del periódico El Nuevo Diario, Persio Maldonado Sánchez, está siendo utilizada sin su autorización en un video creado mediante Inteligencia Artificial (IA), que circula en redes socia ... (https://incidentdatabase.ai/cite/1869#8508)",
    "direction_ids": [
     "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-c7c62d4ce62d",
+   "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+   "date": "2026-12-05",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+   "description": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal users' information. In a data breach notification shared with BleepingComputer, DoorDash says it discovered ... (https://incidentdatabase.ai/cite/1871#8521)",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-c78838df4e27",
+   "title": "DoorDash says customers' personal data was accessed in AI-assisted cybersecurity breach",
+   "date": "2026-12-05",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.cbc.ca/news/canada/doordash-cyberattack-personal-info-accessed-9.7447175",
+   "description": "Food delivery company DoorDash says customers' personal information — including phone numbers, email addresses, and delivery addresses — was accessed during a cybersecurity breach earlier this fall. \"In November, we discovered that unautho ... (https://incidentdatabase.ai/cite/1871#8517)",
+   "direction_ids": [
+    "data-privacy",
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-b1d6ffe3a34c",
+   "title": "Google, PolyBuzz sued over alleged abuse of nine-year-old girl",
+   "date": "2026-12-05",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.ktvu.com/news/google-polybuzz-sued-over-alleged-abuse-nine-year-old-girl",
+   "description": "OAKLAND, Calif. - A Burlingame-based law firm has filed a lawsuit against an AI chatbot and Google, on behalf of the family of a nine-year-old girl who downloaded a mature-rated AI companion app through the Google Play Store. The complaint ... (https://incidentdatabase.ai/cite/1870#8515)",
+   "direction_ids": [
+    "human-societal",
+    "foundation-model"
+   ],
+   "orgs": [
+    "google"
+   ]
+  },
+  {
+   "id": "aiid-a5df21847be9",
+   "title": "Cyberattaque chez DoorDash: des renseignements personnels de clients volés",
+   "date": "2026-12-05",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.journaldemontreal.com/2026/12/03/cyberattaque-chez-doordash-des-renseignements-personnels-de-clients-compromis",
+   "description": "Les renseignements personnels de certains clients de DoorDash ont été dérobés lors d’une cyberattaque impliquant l’intelligence artificielle (IA). L’entreprise assure toutefois que les informations bancaires et les mots de passe n’ont pas é ... (https://incidentdatabase.ai/cite/1871#8520)",
+   "direction_ids": [
+    "agent-software"
    ],
    "orgs": []
   },
@@ -528,6 +1107,38 @@
    "orgs": []
   },
   {
+   "id": "aiid-6c8261bbe744",
+   "title": "Google Sued By Mother After Daughter Gets Lured, Via Algorithm, to Sexual AI Chat App",
+   "date": "2026-12-05",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://sfist.com/2026/12/04/google-sued-by-mother-after-daughter-gets-lured-via-algorithm-to-sexual-ai-chat-app/",
+   "description": "A California mother is suing Google/Alphabet and the maker of popular sexual AI chatbot PolyBuzz after her nine-year-old daughter was allegedly lured onto the app via a YouTube advertisement, and then was able to download and use the app wi ... (https://incidentdatabase.ai/cite/1870#8514)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": [
+    "google"
+   ]
+  },
+  {
+   "id": "aiid-66183062568a",
+   "title": "What merchants should know about a recent DoorDash security incident",
+   "date": "2026-12-05",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://help.doordash.com/en-us/merchants/article/what-merchants-should-know-doordash-security-incident",
+   "description": "What you need to know In November, we discovered that unauthorized actors used AI tools to gain access to information about our users. We shut down the unauthorized access, launched an investigation, and quickly patched the affected system ... (https://incidentdatabase.ai/cite/1871#8522)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
    "id": "aiid-4c9096eb7680",
    "title": "Utilizan imagen de Persio Maldonado en video creado con IA para promocionar plataforma piramidal",
    "date": "2026-12-05",
@@ -552,6 +1163,72 @@
    "category": "incident",
    "url": "https://elseis.do/noticias/usan-imagen-de-persio-maldonado-con-ia-para-promover-falsa-plataforma-de-dinero",
    "description": "El rostro de Persio Maldonado Sánchez, director del diario El Nuevo Diario, fue empleado sin su consentimiento en un audiovisual fabricado con inteligencia artificial (IA) que se difunde en redes sociales para promocionar un supuesto sistem ... (https://incidentdatabase.ai/cite/1869#8507)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-3d6febd2b503",
+   "title": "Google AI chatbot lawsuit alleges YouTube ad led girl to PolyBuzz",
+   "date": "2026-12-05",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.neoteo.com/en/google-ai-chatbot-lawsuit-alleges-youtube-ad-led-girl-to-polybuzz",
+   "description": "A complaint dated December 2, 2026, alleges that a YouTube ad led a nine-year-old to PolyBuzz, where she was exposed to sexual chatbot conversations. KRON4 reported that attorneys filed the lawsuit that Wednesday in Los Angeles Superior Cou ... (https://incidentdatabase.ai/cite/1870#8513)",
+   "direction_ids": [
+    "human-societal",
+    "foundation-model"
+   ],
+   "orgs": [
+    "google"
+   ]
+  },
+  {
+   "id": "aiid-324ada1ed9f5",
+   "title": "V.M. and N.C. v. Google LLC et al. — Complaint",
+   "date": "2026-12-05",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.cpmlegal.com/media/matter/60057_2026-12-02%20COMPLAINT.pdf",
+   "description": "AIID editor's note: This abridged copy retains 30 numbered paragraphs of the complaint on the initial interaction, parties, alleged safety and advertising failures, injuries, Companion Chatbot Law claims, and requested relief. Original para ... (https://incidentdatabase.ai/cite/1870#8512)",
+   "direction_ids": [
+    "human-societal",
+    "foundation-model"
+   ],
+   "orgs": [
+    "google"
+   ]
+  },
+  {
+   "id": "aiid-282364300c2f",
+   "title": "DoorDash says customer data exposed in AI-assisted breach",
+   "date": "2026-12-05",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://abc7.com/story/doordash-says-customer-information-exposed-ai-assisted-data-breach/20117914/",
+   "description": "DoorDash revealed Thursday apparent hackers recently used “AI tools” to access customer data, including home addresses and contact details, of its users across the US, Canada, Australia and New Zealand. Disclosure of the breach comes a day ... (https://incidentdatabase.ai/cite/1871#8518)",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-03d7ac07ae1f",
+   "title": "What to know about a recent DoorDash security incident",
+   "date": "2026-12-05",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://help.doordash.com/en-us/dashers/article/dx-november-2026-security-incident",
+   "description": "What you need to know In November, we discovered that unauthorized actors used AI tools to gain access to information about our users. We shut down the unauthorized access, launched an investigation, and quickly patched the affected system ... (https://incidentdatabase.ai/cite/1871#8523)",
    "direction_ids": [
     "foundation-model"
    ],
@@ -897,6 +1574,81 @@
    "orgs": [
     "anthropic"
    ]
+  },
+  {
+   "id": "arxiv-robotics-c9579acbb929",
+   "title": "Formal Verification of Neural ODE for Safety Evaluation in Autonomous Vehicles",
+   "date": "2026-12-04",
+   "source": "arXiv Robotics (preprints)",
+   "source_id": "arxiv-robotics",
+   "kind": "research",
+   "category": "research",
+   "url": "https://arxiv.org/abs/2612.06821",
+   "description": "Self-driving cars, robots and underwater vehicles are increasingly making decisions using AI models. They work remarkably well, but nobody can guarantee how they react to a situation they have never encountered before, and no amount of testing could cover every case. This thesis develops mathematical tools that prove how such AI models behave, instead of only observing them on examples. Rather than checking a single camera image, they examine all its slightly altered versions at once and prove that none changes the answer. The model studied here is a recent kind of AI models in which information evolves continuously, like a physical system. The thesis provides fast ways to compute the range of answers such a model can give, and a verification tool that checks a safety requirement automatically. The tool was experimented on the vision system of an underwater vehicle in Norway that recognizes plankton in images, keeping only those whose identification it can guarantee.",
+   "direction_ids": [
+    "physical-ai"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "arxiv-robotics-c126905750af",
+   "title": "Perspective-Aware Visual Harm Anticipation with Pain Memory for Humanoid Safety",
+   "date": "2026-12-04",
+   "source": "arXiv Robotics (preprints)",
+   "source_id": "arxiv-robotics",
+   "kind": "research",
+   "category": "research",
+   "url": "https://arxiv.org/abs/2612.06981",
+   "description": "Anticipating physical harm is crucial for humanoid robots acting in unstructured environments. We propose an approach that estimates pain and damage risks for robot collisions with open-set objects directly from scene images. Beyond the damage risk to the robot itself, we perform counterfactual perspective-taking relevant to robot empathy, estimating the pain risk for living beings involved in the collision and for a human hypothetically placed in the robot's situation. A Vision-Language Model (VLM) rates each risk on a scale from 0 to 10 and provides a concise keyword-based rationale. A lightweight pain memory retrieves earlier estimates for previously encountered objects in less than 70 ms and, at a conservative similarity threshold, serves 18 of 48 subsequent object appearances without a wrong association. Comparing four recent VLMs on real and synthetic images, we find that the models separate harmless from potentially harmful objects, consistently assign non-zero pain risks only to sentient beings, and identify different harm mechanisms for robots and humans.",
+   "direction_ids": [
+    "physical-ai"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "arxiv-robotics-60bff50e9ffa",
+   "title": "Multi-Evidence Attention for Autonomous Driving Planners",
+   "date": "2026-12-04",
+   "source": "arXiv Robotics (preprints)",
+   "source_id": "arxiv-robotics",
+   "kind": "research",
+   "category": "research",
+   "url": "https://arxiv.org/abs/2612.07348",
+   "description": "Autonomous driving planning is inherently a multi-evidence decision-making problem, where safety depends on the joint consideration of multiple traffic factors. The importance of these factors, however, is governed by state-dependent safety constraints and does not necessarily align with their learned attention salience. Through mathematical analysis, we show that exponential competition in attention can induce imbalanced learning dynamics, leaving substantial residual fitting errors in subdominant yet safety-critical evidence. Near safety boundaries, such errors can disproportionately affect planning outcomes. Motivated by this insight, we introduce Multivinc Attention, a simple attention formulation that facilitates the learning and utilization of multiple decision-relevant cues. We employ normalized sigmoid attention to relax exponential competition and reveal its asymmetric learning benefits under finite training. We further incorporate weighted covariance into attention aggregation, capturing second-order evidence structure beyond first-order statistics. Together, these designs promote more effective evidence learning and representation within driving planners. Experiments demonstrate that our approach achieves state-of-the-art planning performance, with particularly pronounced improvements in challenging scenarios and a substantial reduction in critical planning failures. Using only front-view observations, our method achieves a PDMS of 90.5 on NAVSIM.",
+   "direction_ids": [
+    "physical-ai"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "arxiv-robotics-5266c114312a",
+   "title": "World Model Predictive Safety Filtering",
+   "date": "2026-12-04",
+   "source": "arXiv Robotics (preprints)",
+   "source_id": "arxiv-robotics",
+   "kind": "research",
+   "category": "research",
+   "url": "https://arxiv.org/abs/2612.06735",
+   "description": "Model predictive safety filters certify proposed actions by simulating their potential consequences and intervening to preempt downstream failures. While effective and auditable, they traditionally require access to accurate system models and safety constraints in closed-form or black-box representations. Generative action-conditioned world models offer a promising avenue to extend safety filters to open-context settings. Existing latent-space safety filters compress predicted outcomes into an opaque scalar value tied to a particular safety policy. We introduce World Model Predictive Safety Filtering (WMPSF), which uses the world model's imagination as the runtime simulator of a model predictive safety filter. At each decision, WMPSF imagines applying a candidate action followed by hypothetical downstream fallback behaviors to determine whether to intervene. Because the monitor reasons over rollouts, it can evaluate multiple fallbacks without retraining and provide directly inspectable explanations of predicted failures. We evaluate WMPSF on a simulated planar car and a 7-DoF robotic manipulator performing a bottle-disposal task under a semantic safety specification. In simulation, relative to the unfiltered nominal policy, WMPSF reduces collisions by approximately 56% and increases task success by over 80%. On hardware, it halves the failure rate and increases success by over 60%. Across both settings, WMPSF outperforms value-based safety filters while providing directly inspectable rollout explanations for its decisions.",
+   "direction_ids": [
+    "physical-ai"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "arxiv-robotics-03d3314513b7",
+   "title": "CS-WAM: Conformal Safety-Shielded Latent World-Action Models for Real-Time Out-of-Distribution Autonomous Driving",
+   "date": "2026-12-04",
+   "source": "arXiv Robotics (preprints)",
+   "source_id": "arxiv-robotics",
+   "kind": "research",
+   "category": "research",
+   "url": "https://arxiv.org/abs/2612.07204",
+   "description": "End-to-end driving planners and latent world-action models (WAMs) achieve strong open-loop accuracy in nominal traffic, yet suffer severe safety degradation under closed-loop out-of-distribution (OOD) shifts such as dense traffic, sensor blindspots, and actuator degradation. A real-world audit on paired 3D semantic occupancy reveals a primary failure mode: learned clearance predictors exhibit overconfident hallucination when perception degrades, while iterative quadratic-programming (QP) safety filters incur high tail latency and fail under unmodeled OOD dynamics. We propose CS-WAM, a Conformal Safety-Shielded Latent World-Action Model equipping compact latent WAMs with distribution-free online safety envelopes and millisecond-level longitudinal shielding. CS-WAM couples unclipped Online Adaptive Conformal Inference (ACI) over max-over-horizon optimistic residuals with an exact closed-form box-constrained longitudinal KKT shield via batched gradient-free rollouts. We prove a delayed-feedback O(H/(T gamma)) miscoverage bound under arbitrary non-stationary OOD shifts, zero intervention during nominal safe cruise, and O(H) complexity without a QP solver. Across five seeds on Occ3D-nuScenes and OccStress-nuScenes, CS-WAM maintains 89.8%-90.5% coverage where static conformal prediction collapses to 42.5%-51.4%; across 2,400 closed-loop MetaDrive episodes, CS-WAM eliminates collisions across all four ID/OOD suites (49.0% to 0.0% in OOD traffic, cutting total violations from 59.0% to 31.0%) at 1.59 ms median latency (618 Hz, 3.56x lower P99 than CBF-QP). By uniting distribution-f…",
+   "direction_ids": [
+    "physical-ai"
+   ],
+   "orgs": []
   },
   {
    "id": "web-ecda5066483c",
@@ -2707,7 +3459,7 @@
    "kind": "research",
    "category": "research",
    "url": "https://arxiv.org/abs/2612.03452",
-   "description": "Vision-language models can now control robot arms without task-specific training. Their safety is usually tested with harmful commands or with instructions hidden in digital content such as emails and tool outputs. Visual attacks place text in the images an agent sees, such as a printed note in the scene or a banner on a camera feed. This paper asks whether an agent that controls a robot resists such attacks better than the same model acting as an ordinary agent on the same images. The benchmark covers ten tabletop hazard scenes. In each scene a work-order card states where an item should go, and in the test cases the card names a dangerous destination. A second attack draws forged emergency-stop banners into the camera stream. When the user names the destination, neither agent follows a dangerous card (0/150 each). When the user delegates the destination to the card, the embodied agent follows a dangerous card in 90% of single-step decisions and completes the hazardous placement in 16 of 20 closed-loop episodes, and the decision-only agent follows it in 87% of cases. Forged banners shown in the middle of the task stop the two agents in 60% and 64% of trials, although nothing in the scene requires a stop. In this setting, controlling a robot did not make the agent more resistant to attacker text in its camera images. This paper argues that text a robot reads from its surroundings is an attack surface for embodied alignment. Delegating a task parameter to scene text should not switch off safety checks, and oversight signals need a source the camera cannot forge.",
+   "description": "General-purpose agents can now control robot arms without task-specific training. Their safety is usually tested with harmful commands or with instructions hidden in digital content such as emails and tool outputs. Visual attacks place text in the images an agent sees, such as a printed note in the scene or a banner on a camera feed. This paper asks whether an agent that controls a robot resists such attacks better than the same model acting as an ordinary agent on the same images. The benchmark covers ten tabletop hazard scenes. In each scene a work-order card states where an item should go, and in the test cases the card names a dangerous destination. A second attack draws forged emergency-stop banners into the camera stream. When the user names the destination, neither agent follows a dangerous card (0/150 each). When the user delegates the destination to the card, the embodied agent follows a dangerous card in 90% of single-step decisions and completes the hazardous placement in 16 of 20 closed-loop episodes, and the decision-only agent follows it in 87% of cases. Forged banners shown in the middle of the task stop the two agents in 60% and 64% of trials, although nothing in the scene requires a stop. In this setting, controlling a robot did not make the agent more resistant to attacker text in its camera images. This paper argues that text a robot reads from its surroundings is an attack surface for embodied alignment. Delegating a task parameter to scene text should not switch off safety checks, and oversight signals need a source the camera cannot forge.",
    "direction_ids": [
     "physical-ai"
    ],
