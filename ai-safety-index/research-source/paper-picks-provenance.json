@@ -1,11 +1,11 @@
 {
  "info": {
-  "generated_on": "2026-12-06T20:31:40Z",
+  "generated_on": "2026-12-07T02:33:42Z",
   "status": "current",
-  "last_successful_fetch": "2026-12-06T20:31:40Z",
+  "last_successful_fetch": "2026-12-07T02:33:42Z",
   "error": null,
   "query": "https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI+OR+cat%3Acs.CL+OR+cat%3Acs.CR+OR+cat%3Acs.LG+OR+cat%3Acs.CV+OR+cat%3Acs.RO%29+AND+%28abs%3Ajailbreak+OR+abs%3A%22prompt+injection%22+OR+abs%3A%22red+teaming%22+OR+abs%3Abackdoor+OR+abs%3Aunlearning+OR+abs%3Amisuse+OR+abs%3Asafety+OR+abs%3Aalignment+OR+abs%3Aguardrail+OR+abs%3Aharmful+OR+abs%3Adeception+OR+abs%3A%22reward+hacking%22+OR+abs%3Asycophancy%29&sortBy=submittedDate&sortOrder=descending&start=0&max_results=200",
-  "response_sha256": "703524e00525e17713434a2b0a7ab7bf679aae5ff92ffc3ce14d5dcbb23ce4fb",
+  "response_sha256": "148997f72a47a2468afb57ffff056306b55ff64f4d9e980d6a887254e0f3402f",
   "window_days": 7,
   "picks": 8,
   "method": "Newest arXiv submissions in cs.AI, cs.CL, cs.CR, cs.LG, cs.CV, cs.RO matching safety terms, ranked by this site's keyword score; automatic and unreviewed"
@@ -62,6 +62,24 @@
    ],
    "score": 14,
    "abstract": "Safety fine-tuning teaches language models to refuse harmful requests, but a model that refuses may still be internally willing to comply. Studies look for this hidden willingness by training simple classifiers (probes) on a model's internal states, but rarely check whether a probe detects willingness or the request itself. We test whether such measurements survive basic controls in English and Romanized Hindi (Hindi in Latin script). We build three checkpoints of Qwen3-8B (the original, one fine-tuned to comply with harmful requests, and one safety fine-tuned to refuse them) and read them with probes and an independent activation oracle. Both probe results fail their controls: a probe separating versions fires just as strongly on harmless requests, and a probe predicting a model's decisions works almost as well using another model's internal states (AUC 0.918 vs. 0.916 in English, similar in Hindi). The oracle places the safety-trained model at or below the original in English but fails a sanity check in Hindi. Hindi compliance falls from 7.7\\% after English-only safety training to 0.3\\% after Hindi training (10.6\\% and 1.0\\% under a second judge). Activation-based safety audits need such controls before concluding that safety training only hides harmful behaviour."
+  },
+  {
+   "arxiv_id": "2612.06638",
+   "title": "Too Many Paths to Forget: Adaptive Layer Skipping Defeats Unlearning in Vision-Language Models",
+   "date": "2026-12-03",
+   "authors": [
+    "Nima Naderloui",
+    "Shenao Yan",
+    "Binghui Wang"
+   ],
+   "more_authors": true,
+   "category": "cs.CR",
+   "direction_ids": [
+    "data-privacy",
+    "foundation-model"
+   ],
+   "score": 12,
+   "abstract": "Machine unlearning aims to remove harmful capabilities or sensitive information from trained models, with robustness typically evaluated by testing whether adversarial prompts can recover the erased content. We show that this evaluation overlooks an inference-time threat specific to open-weight Vision-Language Models (VLMs): an attacker with control over inference-time computation can keep the input fixed while adaptively changing how the model processes it, making content that appears inaccessible under standard decoding recoverable again. We introduce ALaSkA (Adversarial Layer Skipping with Adaptive Search), a novel per-sample attack that adaptively searches over skipping LLM backbone submodules and skipping the conventional visual entry without modifying the prompt. ALaSkA elicits unlearned harmful content and recovers memorized secrets at rates that substantially exceed those of direct decoding across unlearning methods considered robust in prior evaluations. Its effectiveness also extends beyond unlearning: ALaSkA recovers harmful behavior from a separately safety-aligned VLM, suggesting that the underlying vulnerability is not specific to unlearning. These results expose a broader blind spot in current VLM safety evaluation: robustness to adversarial inputs under a fixed forward pass does not imply robustness when inference-time computation itself becomes an adaptive attack surface."
   },
   {
    "arxiv_id": "2612.05190",
@@ -132,23 +150,6 @@
    ],
    "score": 11,
    "abstract": "Runtime defenses for LLM agents, commonly called guardrails, are usually surveyed by the threat they name. That framing obscures what each mechanism actually inspects and leaves real-world failures outside the comparison. We systematize both guardrails and incidents on a shared grid derived from law: the duties an agent owes its principals under agency law, together with non-waivable interests protected in others under tort, privacy, and computer-misuse law. Because the grid is generated from explicit rules and written exceptions rather than assembled ad hoc, missing cells can be identified systematically and individual vocabulary choices can be disputed at the rule level. A second layer enforces traceability: every assertion links a mechanism or incident to a grid proposition, attaches a verbatim quote from the primary source, and carries a signature distinguishing human adjudication from a named model release. Placing mechanisms (what they decide) and incidents (what they breach) on the same coordinates turns coverage into a direct set difference: any proposition breached by an incident but decided by no runtime mechanism is a traceable coverage gap. On an initial model-pre-labeled corpus of 25 research releases and 28 first-party incident disclosures (328 assertions across 68 coded mechanisms, materials, and incidents), runtime mechanisms decide 27 propositions while incidents breach 52, leaving 39 coverage gaps concentrated in final-reply truthfulness, disclosure, task fulfillment, and third-party or user legal interests such as property, personal data, unauthorized access, and deception."
-  },
-  {
-   "arxiv_id": "2612.05336",
-   "title": "SLAE: Sparse Locality-Aware Editing for Safety-Aligned MLLMs",
-   "date": "2026-12-03",
-   "authors": [
-    "Jiaqing Li",
-    "Shide Zhou",
-    "Tianlong Yu"
-   ],
-   "more_authors": true,
-   "category": "cs.CR",
-   "direction_ids": [
-    "foundation-model"
-   ],
-   "score": 10,
-   "abstract": "Multimodal large language models (MLLMs) gain powerful visual perception, but the additional modality also expands their attack surface. Recent studies reveal a particularly severe failure: a model that rejects an explicitly harmful request may comply when a benign query is paired with harmful visual content. This discrepancy suggests that text-centered safeguards do not reliably transfer to visually grounded harm. However, its internal cause remains poorly understood, and existing defenses provide limited targeted control. We trace this failure to sparse MLP neurons and find that the neurons responsible for visually grounded safety overlap only weakly with those supporting text-triggered refusal. Motivated by this observation, we propose Sparse Locality-Aware Editing for Safety-Aligned MLLMs (SLAE), a neuron-to-column editing method that strengthens visual safety while preserving benign capabilities. For each attack case, SLAE contrasts neuron contributions to unsafe compliance and safe refusal, retains the top-k neurons, and identifies cross-case importance by recurrence frequency rather than absolute attribution magnitude. Neurons repeatedly important for benign visual grounding are excluded from editing. SLAE then learns sparse offsets for the down-projection columns corresponding to the retained neurons and merges them into the original weights. Experiments on representative MLLMs show that SLAE substantially improves resistance to visually concealed harmful requests while maintaining benign question answering and general utility."
   }
  ]
 }
