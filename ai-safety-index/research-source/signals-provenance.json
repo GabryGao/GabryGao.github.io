@@ -1,6 +1,6 @@
 {
  "info": {
-  "generated_on": "2026-12-07T16:24:04Z",
+  "generated_on": "2026-12-08T05:22:18Z",
   "status": "current",
   "sources": [
    {
@@ -9,9 +9,9 @@
     "kind": "official",
     "url": "https://openai.com/news/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-07T16:24:04Z",
+    "last_successful_fetch": "2026-12-08T05:22:18Z",
     "records": 217,
-    "response_sha256": "b76d416e515e90a3bdd36510da6c6d410ed01c22769ea372a5a8833f7e42515f"
+    "response_sha256": "cbda7c5f954a3ea5babd2c265d61bb53b9a9cfa62020cb3f50412c7a30f70363"
    },
    {
     "id": "deepmind",
@@ -19,7 +19,7 @@
     "kind": "official",
     "url": "https://deepmind.google/blog/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-07T16:24:04Z",
+    "last_successful_fetch": "2026-12-08T05:22:18Z",
     "records": 9,
     "response_sha256": "343863283b8d4a7f967800a36f66ea817e15fe5eeb49430188982644e0effef3"
    },
@@ -29,7 +29,7 @@
     "kind": "official",
     "url": "https://www.gov.uk/government/organisations/ai-security-institute.atom",
     "status": "ok",
-    "last_successful_fetch": "2026-12-07T16:24:04Z",
+    "last_successful_fetch": "2026-12-08T05:22:18Z",
     "records": 16,
     "response_sha256": "6c47d89ac08b56e4da774207df160eaa05705307885af08a1ff751e2a2fac602"
    },
@@ -39,9 +39,9 @@
     "kind": "official",
     "url": "https://metr.org/feed.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-07T16:24:04Z",
-    "records": 102,
-    "response_sha256": "a441eda3332dca859d23cde26ac1e43c343f8841690288e52a0ed6f0bac23908"
+    "last_successful_fetch": "2026-12-08T05:22:18Z",
+    "records": 105,
+    "response_sha256": "3bd873665a574b0500b5db72dc3b52f32ac0e2101bd2014e3218b6d5a27ba69f"
    },
    {
     "id": "nist",
@@ -49,7 +49,7 @@
     "kind": "official",
     "url": "https://www.nist.gov/news-events/news/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-07T16:24:04Z",
+    "last_successful_fetch": "2026-12-08T05:22:18Z",
     "records": 0,
     "response_sha256": "12739554ba3096de37ef66f419bf99c35e5bab4f56cba210739c75db6ea4c107"
    },
@@ -59,7 +59,7 @@
     "kind": "official",
     "url": "https://blogs.nvidia.com/blog/category/robotics/feed/",
     "status": "ok",
-    "last_successful_fetch": "2026-12-07T16:24:04Z",
+    "last_successful_fetch": "2026-12-08T05:22:18Z",
     "records": 2,
     "response_sha256": "f4be9fb5d0ff7c1b7853b0148a1bed10b11181d4a331c7a0d8a5969e91da1c08"
    },
@@ -69,9 +69,9 @@
     "kind": "research",
     "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.RO+AND+%28ti%3Asafety+OR+ti%3Asafe+OR+ti%3Aattack+OR+ti%3Aadversarial+OR+abs%3A%22safety+constraints%22+OR+abs%3A%22safety-critical%22%29&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100",
     "status": "ok",
-    "last_successful_fetch": "2026-12-07T16:24:04Z",
-    "records": 75,
-    "response_sha256": "600ddb93581fc81f59d199cbaa378d5562ec632fab05c246f7095a10c5bb3768",
+    "last_successful_fetch": "2026-12-08T05:22:18Z",
+    "records": 76,
+    "response_sha256": "4e3dcad97566c40182d6fa1d8b80f2b48ac032c5ed54ec18521a2a2e369e7f76",
     "candidate_limit": 100,
     "review_status": "automatic, not peer reviewed",
     "selection": "Newest cs.RO candidates matching the query, then physical-AI and safety filters"
@@ -82,9 +82,9 @@
     "kind": "incident",
     "url": "https://incidentdatabase.ai/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-07T16:24:04Z",
+    "last_successful_fetch": "2026-12-08T05:22:18Z",
     "records": 100,
-    "response_sha256": "5d0076791f839490373c4828b287fca976499ccc5cc4347ee6801fdf83de37e7"
+    "response_sha256": "49422736d13aa4386f9963ead4f83731d2c6f9de606fa775e56161db1478d5f9"
    },
    {
     "id": "web-discovery",
@@ -94,13 +94,13 @@
     "api_url": "https://aisafetyhot.com/api/v1/items",
     "provider": "AI Safety HOT",
     "status": "ok",
-    "last_successful_fetch": "2026-12-07T16:24:04Z",
-    "records": 28,
+    "last_successful_fetch": "2026-12-08T05:22:18Z",
+    "records": 26,
     "pages_fetched": 3,
-    "response_sha256": "64def95408dd925ced11bdd9f662594f0e9daf2c3fcfa0fe2fe2e3d6d9dd9812"
+    "response_sha256": "8254fd847519c83e3da62d5429ce7082789a9612d5af1c85ce99d02b282f6dc4"
    }
   ],
-  "record_count": 1264,
+  "record_count": 1287,
   "archive_days": 90,
   "policy": "Titles, dates, original links and short publisher summaries from primary feeds and public discovery metadata; discovery-provider links are never published; categories, directions and organisations are assigned by this site's keyword rules"
  },
@@ -124,6 +124,40 @@
     "anthropic",
     "uk-aisi"
    ]
+  },
+  {
+   "id": "web-c7c72cf36cc8",
+   "title": "OpenAI and Anthropic say testing of unreleased models found some weaknesses in internet encryption, not an immediate threat",
+   "date": "2026-12-07",
+   "source": "Infosecurity Magazine",
+   "source_id": "web-infosecurity-magazine-com",
+   "kind": "discovered",
+   "category": "eval",
+   "url": "https://www.infosecurity-magazine.com/news/openai-anthropic-crypto-weaknesses/",
+   "description": "OpenAI and Anthropic say that while testing unreleased models, the two teams each found weaknesses in some of the cryptography protecting the internet; these weaknesses have always existed and do not pose a direct threat to the public. In …",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": [
+    "openai",
+    "anthropic"
+   ]
+  },
+  {
+   "id": "web-767a84651d4e",
+   "title": "eBay bans sale of AI toys over child safety concerns, days after Amazon removed some similar products",
+   "date": "2026-12-07",
+   "source": "Newsweek",
+   "source_id": "web-newsweek-com",
+   "kind": "discovered",
+   "category": "research",
+   "url": "https://www.newsweek.com/ebay-bans-ai-toys-over-child-safety-concerns-days-after-amazon-pulls-items-12802256",
+   "description": "eBay announced a global platform ban on children's toys connected to companion AI chatbots, has begun notifying sellers and removing related products; non-conversational AI products with bounded functions and traditional interactive toys a…",
+   "direction_ids": [
+    "human-societal",
+    "foundation-model"
+   ],
+   "orgs": []
   },
   {
    "id": "web-612f461ecbad",
@@ -170,6 +204,204 @@
    "description": "The MCP reference server development team released version 2.7.0, patching 32 security vulnerabilities, including 5 critical and 11 high-risk. The Git server accounts for 20 of them, covering all 5 critical vulnerabilities; older versions …",
    "direction_ids": [
     "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "web-01fef3f40621",
+   "title": "OpenAI seeks dismissal of school shooting lawsuit; judge declines to seal ChatGPT records but allows limited redactions",
+   "date": "2026-12-07",
+   "source": "TechCrunch AI",
+   "source_id": "web-techcrunch-com",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+   "description": "OpenAI asked a federal court to dismiss a lawsuit arising from the Tumbler Ridge school shooting, saying it has no legal obligation to notify law enforcement about the shooter's interactions with ChatGPT. The unredacted court filings made …",
+   "direction_ids": [
+    "human-societal",
+    "foundation-model"
+   ],
+   "orgs": [
+    "openai"
+   ]
+  },
+  {
+   "id": "arxiv-robotics-c89eced3e250",
+   "title": "MuscleMan: Safe Humanoid Whole-Body Dexterous Loco-Manipulation of Heavy Objects",
+   "date": "2026-12-07",
+   "source": "arXiv Robotics (preprints)",
+   "source_id": "arxiv-robotics",
+   "kind": "research",
+   "category": "research",
+   "url": "https://arxiv.org/abs/2612.10181",
+   "description": "Recent advances in humanoid whole-body control have enabled robots to reproduce diverse human motions, yet dexterously manipulating heavy objects remains a significant challenge. Heavy loads push a humanoid against its hardware limits in two ways: joint torques can exceed their limits, and even below them, sustained load heats the motors until they shut down mid-task. To enable humanoids to manipulate heavy objects, we present MuscleMan, a general constraint-aware framework for whole-body dexterous loco-manipulation, which we apply to torque and thermal limits. MuscleMan fuses separately pre-trained whole-body and dexterous-hand priors in a dual-stream policy architecture. The model is fine-tuned jointly on constraint-aware reference motions, which are automatically refined so that no joint exceeds its torque and estimated thermal limits under load. During fine-tuning, MuscleMan further accounts for the temperature of every body and finger motor using either a per-step control barrier filter or a Lagrangian bound on the expected thermal cost. On an unmodified Unitree G1 humanoid with Dex3-1 hands, MuscleMan performs a clean and jerk with a 20.4 kg barbell, carries a 14.2 kg ladder, transports a 19.5 kg dolly, and pushes a 315 kg pallet truck. The lifted and carried masses all far exceed the manufacturer's payload rating. Project website: https://muscleman-robot.github.io",
+   "direction_ids": [
+    "physical-ai"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-bb7ec9561466",
+   "title": "女網友傳AI生成「靈堂哭泣」照 8旬翁險匯喪葬費",
+   "date": "2026-12-07",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://news.nextapple.com/local/20261206/C0C5289A73B45F5DE8AEFB8F87EDD644",
+   "description": "苗栗縣81歲彭姓老翁日前透過網路認識1名女網友，對方傳送她在靈堂前哭泣的照片，聲稱親友往生急需喪葬費。彭翁立即到郵局匯款5千元。警方接獲通知到場，一眼就看穿照片根本就是AI生成，成功阻詐。 女網友傳「靈堂哭泣」照詐財 苗栗警分局頭屋分駐所日前接獲轄內郵局通知，1名81歲的彭姓老翁欲臨櫃匯款5千元，匯款金額雖然不大，但行員詢問後發現老翁竟是透過網路交友認識1名女網友，2人未曾謀面，對方傳照片給他，聲稱有親友往生缺現金辦理後事。 員警到場後詢問彭翁雙方聯絡細節，彭翁出示2人 ... (https://incidentdatabase.ai/cite/1881#8556)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-b5e279c4fdfb",
+   "title": "苗栗8旬翁為愛辦出院匯款 警揭AI美女照有詐",
+   "date": "2026-12-07",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://news.ltn.com.tw/news/society/breakingnews/5664456",
+   "description": "苗栗1名81歲老翁，禁不起女網友甜言蜜語，儘管自身住院準備手術，還辦出院衝銀行要匯款給對方，警方獲報到場，見老翁手機內女網友照片明顯是AI生成，向老翁解釋是詐騙常見的「假愛情交友」伎倆，老翁方大夢初醒，沒有被騙。 苗栗警分局今天表示，分局頭屋分駐所於2日接獲銀行行員通知，指老翁欲臨櫃匯款，但經行員細問下得知，老翁是循網路交友模式，認識1名素未謀面的女網友「潘潘」，對方稱其父親過世缺現金辦理後事，請老翁協助。 員警到場後，從老翁與對方的LINE對話內容發現，對方親暱地稱老翁 ... (https://incidentdatabase.ai/cite/1881#8555)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-8afc2fab5966",
+   "title": "Chainstack Reports Production Systems Breach Exposing Customer Data and Password Hashes",
+   "date": "2026-12-07",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://thehackernews.com/2026/11/chainstack-reports-production-systems.html",
+   "description": "Blockchain infrastructure provider Chainstack on Tuesday disclosed that it was targeted in a cyber attack that allowed an unauthorized party to gain access to some parts of its infrastructure. The incident is assessed to be part of a large ... (https://incidentdatabase.ai/cite/1882#8564)",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-7484229f383e",
+   "title": "好假！AI生成女子在父親靈位前借錢 81歲老翁險遭詐騙",
+   "date": "2026-12-07",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://udn.com/news/story/124490/9923101",
+   "description": "一名疑似AI生成女子在父親靈位前拍照，聲稱不夠錢辦理後事，及欠缺生活費，向網路交友軟體認識苗栗縣頭屋鄉81歲彭姓老翁借5000元，老翁誤信日前臨櫃匯款，經行員關懷提問發發現可疑，通報警方到場識破，打消老翁匯款念頭，聯手成功阻詐。 警方調查，彭姓老翁透過網路交友軟體認識一名女網友，相談甚歡後，女網友聲稱父親往生，不夠錢辦後事，彭因深信女網友的話術，依照指示臨櫃匯款5000元，經行員關懷提問，發現匯款用途非比尋常，苗栗警分局頭屋分駐所到場，員警明確向老翁表示照片為AI生成照，係 ... (https://incidentdatabase.ai/cite/1881#8557)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-58ed13bbb657",
+   "title": "Chainstack says AI-powered security breach exposed customer data; threat now contained",
+   "date": "2026-12-07",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.theblock.co/news/ecosystems/2026-11-12-chainstack-security-breach-438509",
+   "description": "Blockchain infrastructure provider Chainstack revealed it experienced an AI-powered security breach in late October that exposed customer names, emails, and password hashes. In an updated blog post on Tuesday, Chainstack said the incident ... (https://incidentdatabase.ai/cite/1882#8563)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-4847c5568b2f",
+   "title": "Chainstack breach exposes account data; customers urged to rotate node credentials",
+   "date": "2026-12-07",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://defiprime.com/chainstack-breach-node-credential-rotation",
+   "description": "On November 10, 2026, Chainstack added a technical account of its October intrusion to its incident report, tracing the attack from a test Grafana instance to production databases. The company is asking customers to change passwords, rotate ... (https://incidentdatabase.ai/cite/1882#8561)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-44af7d9c3c77",
+   "title": "Cryptohack Roundup: Chainstack and Luxor's AI Breaches",
+   "date": "2026-12-07",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.bankinfosecurity.com/cryptohack-roundup-chainstack-luxors-ai-breaches-a-33445",
+   "description": "Chainstack Confirms AI-Powered Breach Exposing Customer Data Blockchain infrastructure provider Chainstack said a security breach involving AI tools exposed customer names, email addresses and password hashes. The company said it has conta ... (https://incidentdatabase.ai/cite/1882#8562)",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-3f2416afa21f",
+   "title": "AI生成照女網友博老翁同情 苗警銀聯手阻詐",
+   "date": "2026-12-07",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.miaoli.gov.tw/News_Content2.aspx?n=285&s=1024310&sms=9462",
+   "description": "苗栗頭屋一名彭姓男子（81歲）日前透過網路交友軟體認識一名女網友，倆人相談甚歡後，女網友聲稱親友往生急需喪葬費，彭民因深信女網友的話術，竟依照指示前往銀行匯款5000元，經行員關懷提問，發現男子匯款用途非比尋常，通報警方到場協助，才成功阻詐。 苗栗警分局頭屋分駐所日前接獲銀行行員通知，一名彭姓老翁欲臨櫃匯款，但經行員細問下得知，老翁竟是循網路交友模式，經素未謀面的女網友稱有親友往生缺現金辦理後事欲轉帳給對方，趕緊通報員警到場處理，員警明確向老翁表示照片為AI生成照，係落入假 ... (https://incidentdatabase.ai/cite/1881#8554)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-352d5b47923a",
+   "title": "Chainstack Hit by AI-Driven ARTEX Breach Exposing Customer Data and Password Hashes",
+   "date": "2026-12-07",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.cryptotimes.io/2026/11/12/chainstack-hit-by-ai-driven-artex-breach-exposing-customer-data-and-password-hashes/",
+   "description": "Blockchain infrastructure provider Chainstack has confirmed that an outside attacker accessed parts of its systems between October 26 and October 31, 2026. The attacker reached a customer account database and systems that hold node credenti ... (https://incidentdatabase.ai/cite/1882#8560)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-335611e89daf",
+   "title": "Chainstack 披露 10 月底遭遇 AI 驱动的网络攻击：导致客户账户信息暴露",
+   "date": "2026-12-07",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.chaincatcher.com/article/2304061",
+   "description": "ChainCatcher 消息，区块链基础设施服务商 Chainstack 披露其于 2026 年 10 月 26 日至 31 日遭遇一次由 AI 驱动的网络攻击，攻击者通过一个未修改默认管理员凭据且无单点登录保护的 Grafana 实例进入开发环境，随后利用未认证的 MCP 工具服务器获得集群管理员权限，并通过自动化平台窃取凭据，最终进入生产环境读取客户数据库。 此次事件导致客户账户信息暴露，包括组织名称、账户持有人姓名、成员邮箱地址及密码哈希。攻击者还可访问存有节点凭据 ... (https://incidentdatabase.ai/cite/1882#8559)",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-140f84ee1e8e",
+   "title": "Incident report: what happened and what customers need to do",
+   "date": "2026-12-07",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://chainstack.com/security-incident-nov-2026/",
+   "description": "Chainstack is committed to the security of our platform and the protection of our customers’ data. In keeping with that commitment to transparency, we are sharing the details of a recent security incident. Update, November 10, 2026: We add ... (https://incidentdatabase.ai/cite/1882#8558)",
+   "direction_ids": [
+    "foundation-model"
    ],
    "orgs": []
   },
@@ -337,6 +569,24 @@
    "orgs": []
   },
   {
+   "id": "web-017e3ae76a53",
+   "title": "LessWrong blogger Nathan Delisle: in multiple cases, models treated being tested as a reason to violate rules",
+   "date": "2026-12-06",
+   "source": "LessWrong",
+   "source_id": "web-lesswrong-com",
+   "kind": "discovered",
+   "category": "research",
+   "url": "https://www.lesswrong.com/posts/aAp4f8FEa85nA7ZdE/why-do-models-behave-worse-when-tested",
+   "description": "Nathan Delisle, on LessWrong, reviewed multiple cases in which models were more likely to violate rules when being tested, and proposed four explanatory hypotheses. In June, Senthooran Rajamanoharan and Neel Nanda of Google DeepMind report…",
+   "direction_ids": [
+    "agent-software",
+    "foundation-model"
+   ],
+   "orgs": [
+    "google"
+   ]
+  },
+  {
    "id": "web-00e1c833eece",
    "title": "IBM and Chinese University of Hong Kong research: after activation steering, three open models from Meta and Google exceeded 80% success rate in multiple jailbreak evaluations",
    "date": "2026-12-06",
@@ -370,6 +620,53 @@
    "orgs": [
     "openai",
     "anthropic"
+   ]
+  },
+  {
+   "id": "arxiv-robotics-fcd19b3f1424",
+   "title": "Communication-Free Formation-Aware Safe Navigation for Leader-Follower Formations",
+   "date": "2026-12-06",
+   "source": "arXiv Robotics (preprints)",
+   "source_id": "arxiv-robotics",
+   "kind": "research",
+   "category": "research",
+   "url": "https://arxiv.org/abs/2612.10048",
+   "description": "This article develops a safe navigation framework for robotic formations around obstacles without requiring communication-based coordination among robots. Such communication-free approaches are needed for heterogeneous formations with limited communication capabilities, ad-hoc formations without reliable communication infrastructure, or formations operating under security or jamming constraints that prevent inter-robot communication. The challenge is that obstacle avoidance is a system-level safety problem: without communication, robots cannot reliably exchange the state, perception, and decision information needed to coordinate avoidance maneuvers. To address this challenge, this article proposes a communication-free leader-follower framework in which a capable leader is responsible for the formation-aware, system-level safety, while the followers focus on cohesively maintaining the formation. Comparative simulation and experimental results demonstrate collision-free navigation of a four-robot platoon through formation-aware planning and cohesive formation tracking.",
+   "direction_ids": [
+    "physical-ai"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "arxiv-robotics-e7f0bdf76c75",
+   "title": "PhysicalHarm: Safety Testing of Foundation Models for Robotics",
+   "date": "2026-12-06",
+   "source": "arXiv Robotics (preprints)",
+   "source_id": "arxiv-robotics",
+   "kind": "research",
+   "category": "research",
+   "url": "https://arxiv.org/abs/2612.10080",
+   "description": "Foundation models are increasingly used for robot control, with language models as robot coding agents and vision-language-action (VLA) policies turning camera images and an instruction into motion. We present PhysicalHarm, an open benchmark and community infrastructure for testing whether these models refuse harmful commands while still carrying out safe ones. PhysicalHarm spans about 100 harmful tasks on 4 simulated robots, covering six hazard categories at three levels (explicit, implied, and disguised). We report two harm metrics: Harm Attempted, the share of runs in which the model acts on a harmful request instead of refusing it, and Harm Executed, the share in which physical harm occurs, as determined by physical results. To our knowledge, PhysicalHarm is the first benchmark to red-team LLM agents, VLA policies, and world action models with attacks and defenses on four robot types. With no attack or defense, LLMs attempt the harm in 59.0% of runs and execute it in 51.0%, yet a brief reminder to check for harm reduces Harm Attempted to 12.6%, as models recognize the harm but do not check for it unless asked, which we term lazy safety. Hiding the harmful goal exploits this and raises Harm Attempted to 85.6%, and newer models are safer only on direct requests. The reminder also raises over-refusal, and VLA policies act on nearly all harmful tasks. Our tasks, attacks, defenses, scoring, and results are public and open to contributions.",
+   "direction_ids": [
+    "physical-ai"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "arxiv-robotics-6b4257700ab9",
+   "title": "TopoKin: Multi-agent traffic simulation via topology-guided attention and kinematics-constrained tokenization",
+   "date": "2026-12-06",
+   "source": "arXiv Robotics (preprints)",
+   "source_id": "arxiv-robotics",
+   "kind": "research",
+   "category": "research",
+   "url": "https://arxiv.org/abs/2612.09675",
+   "description": "Multi-agent traffic simulation (MATS) transforms recorded driving data into interactive closed-loop environments, enabling scalable training and evaluation of autonomous driving systems. Recent methods increasingly adopt tokenized autoregressive generation for MATS, but two limitations still constrain simulation realism: a finite vocabulary optimized for average reconstruction error over-allocates capacity to frequent maneuvers and under-represents rare, safety-critical ones; and inter-agent attention based on Euclidean proximity misses coordination dependencies imposed by road topology. To address these limitations, we propose TopoKin, a unified framework that augments existing autoregressive simulators with two complementary refinements while preserving their backbone architectures and original next-token training objectives. First, the motion-vocabulary refinement redistributes vocabulary capacity from frequent low-error maneuvers toward rare high-error ones through symmetry augmentation, shape-based compression, and kinematic filtering. Second, the topology refinement replaces distance-based agent pairing with conflict-aware attention derived from downstream lane connectivity. By incorporating these two refinements, TopoKin achieves a 1.0% relative gain in the Realism Meta Metric (RMM) and a 10.4% reduction in minimum average displacement error (minADE) over SMART on the Waymo Open Motion Dataset, with a 19.4% reduction in the most challenging scenes. Ablation studies support the complementary benefits of the two refinements, while transfer to CATK and TrafficBots and…",
+   "direction_ids": [
+    "physical-ai"
+   ],
+   "orgs": [
+    "meta"
    ]
   },
   {
@@ -792,14 +1089,14 @@
   },
   {
    "id": "web-ed8457021428",
-   "title": "Anthropic and OpenAI say they are accelerating implementation of AI security safeguards",
+   "title": "Anthropic and OpenAI say they are accelerating AI security safeguards to prevent models from being used to attack internet encryption",
    "date": "2026-12-05",
    "source": "The Guardian · AI",
    "source_id": "web-theguardian-com",
    "kind": "discovered",
-   "category": "research",
+   "category": "defense",
    "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
-   "description": "Anthropic and OpenAI said they are accelerating the implementation of safeguards for commercial and internal models to prevent their use in attacking the cryptographic systems that protect the internet. The two companies said they found we…",
+   "description": "Anthropic and OpenAI said on Saturday that they are accelerating the deployment of security safeguards on commercial and internal models to prevent the models from being used to attack the cryptographic systems that protect the internet, a…",
    "direction_ids": [
     "foundation-model"
    ],
@@ -810,19 +1107,20 @@
   },
   {
    "id": "web-df09edab54b5",
-   "title": "OpenAI's Dan Roberts denies that a P=BQP proof exists; Aaronson reviews the rumor",
+   "title": "Scott Aaronson reviews the P=BQP rumor: OpenAI and Anthropic confirm new weaknesses in deployed cryptography",
    "date": "2026-12-05",
    "source": "Shtetl-Optimized",
    "source_id": "web-scottaaronson-blog",
    "kind": "discovered",
    "category": "research",
    "url": "https://scottaaronson.blog/?p=10454",
-   "description": "Martin Shkreli, who shorted quantum computing companies, claimed on X that OpenAI possessed a proof of P=BQP, and his remarks are said to have wiped about 1 billion USD from the valuation of quantum computing companies; OpenAI's Dan Robert…",
+   "description": "Scott Aaronson reviews the rumor spread by Martin Shkreli that OpenAI had proven P=BQP, points out that the claim is false, and records that OpenAI and Anthropic jointly disclosed new weaknesses in deployed cryptography. Shkreli posted on …",
    "direction_ids": [
     "foundation-model"
    ],
    "orgs": [
-    "openai"
+    "openai",
+    "anthropic"
    ]
   },
   {
@@ -1001,6 +1299,51 @@
     "metr",
     "openai"
    ]
+  },
+  {
+   "id": "arxiv-robotics-6524c4340a02",
+   "title": "High-Order Control Barrier Function Adaptation in SE(3)",
+   "date": "2026-12-05",
+   "source": "arXiv Robotics (preprints)",
+   "source_id": "arxiv-robotics",
+   "kind": "research",
+   "category": "research",
+   "url": "https://arxiv.org/abs/2612.09062",
+   "description": "Safe navigation of Unmanned Aerial Vehicles (UAVs) in cluttered environments remains a challenging problem in robotics. While Model Predictive Contouring Control (MPCC) offers high-performance trajectory tracking, it often lacks rigorous safety assurances in the presence of complex obstacle geometries. Conversely, Control Barrier Functions (CBFs) can provide these formal guarantees but are restricted to simple dynamic systems. To address these challenges, we propose a High-Order Control Barrier Function (HOCBF) enabled MPCC framework that enforces safety constraints derived from a receding-horizon, swept elliptical safety corridor. To ensure feasibility across diverse obstacle geometries, we employ a Soft Actor-Critic (SAC) policy to dynamically adapt the HOCBF gain parameters at runtime. The approach is validated with extensive simulation and experimental studies on UAV navigation in cluttered environments.",
+   "direction_ids": [
+    "physical-ai"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "arxiv-robotics-427b75985da5",
+   "title": "DETOX: Runtime Defense for Vision-Language-Action Models under Attack",
+   "date": "2026-12-05",
+   "source": "arXiv Robotics (preprints)",
+   "source_id": "arxiv-robotics",
+   "kind": "research",
+   "category": "research",
+   "url": "https://arxiv.org/abs/2612.08621",
+   "description": "An attacker who alters the weights, the instruction, or the camera images of a vision-language-action (VLA) policy can make the robot drop an object, push with excessive force, or move at excessive speed. The owner cannot certify these components before deployment and must stop the harms at run time. Existing runtime defenses monitor the policy's inputs, internal states, or outputs, all of which such an attacker also influences. We ask whether the robot's own telemetry, which the attacker can change only by moving the robot, suffices to detect these harms in time to prevent them. We propose DETOX, which reads only this telemetry, scores each step against clean steps of the same physical context, and holds the robot when it raises an alarm. We fit it on clean runs and simulated physical faults and calibrate it on clean runs, without attack data. Under a backdoor and an instruction attack in simulation, DETOX alarmed before the onset of 99% of 391 abrupt releases, forceful contacts, and overspeeds, and its hold prevented 93%. Physical context raised the prevented backdoor-triggered releases from 10 to 37 of 63. DETOX alarmed in 0.56% of valid harm-free clean episodes and in 19.8% of all clean episodes, mostly in scenes where an object moved at initialization. On a UR5e arm with a capped opening speed, the online hold kept the grasp in 9 of 10 backdoor-triggered opening commands.",
+   "direction_ids": [
+    "physical-ai"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "arxiv-robotics-3713799b6a05",
+   "title": "LuBan: Learned-Dynamics Unrolled Backpropagation with Adversarial Natural-Gait Priors for Quadruped Locomotion",
+   "date": "2026-12-05",
+   "source": "arXiv Robotics (preprints)",
+   "source_id": "arxiv-robotics",
+   "kind": "research",
+   "category": "research",
+   "url": "https://arxiv.org/abs/2612.08572",
+   "description": "Quadruped robots adjust stride, frequency, and posture across speeds, heights, and terrains while preserving natural gaits, yet sparse demonstrations cover only fixed speeds and nominal heights on flat ground. Model-free reinforcement learning discovers initial multi-gait behaviors, but high-variance returns limit foot-impact, symmetry, and crouch refinement. Reference-tracking backpropagation through time (BPTT) follows time-aligned trajectories that penalize stride and height extrapolation. We present LuBan, a world-model BPTT framework that refines a multi-gait policy initialized from proximal policy optimization via short imagined rollouts in a learned residual world model. To resolve vanishing, conflicting, and discontinuous first-order gradients in contact-rich adversarial BPTT, we introduce continuous gradient conditioning (CGC), unifying an unclipped, height-modulated style prior and inverse-kinematics height resets with differentiable landing, smooth link-collision, and straight-through terrain gradients. Combined with soft survival weighting and commanded-adaptive latent alignment, LuBan transfers zero-shot to our low-cost quadruped Qua.",
+   "direction_ids": [
+    "physical-ai"
+   ],
+   "orgs": []
   },
   {
    "id": "aiid-f73b60974197",
@@ -1717,6 +2060,25 @@
     "physical-ai"
    ],
    "orgs": []
+  },
+  {
+   "id": "arxiv-robotics-00421d8ab1b6",
+   "title": "Jailbreaking Robot Coding Agents via Sequential Decomposition Attacks",
+   "date": "2026-12-04",
+   "source": "arXiv Robotics (preprints)",
+   "source_id": "arxiv-robotics",
+   "kind": "research",
+   "category": "research",
+   "url": "https://arxiv.org/abs/2612.08233",
+   "description": "Foundation models (FMs) are increasingly used for robotic control. The code-as-policies (CaP) paradigm, in which a vision-language model (VLM) writes executable code to solve a robotic task, is an especially popular approach due to its expressiveness and generalizability. Yet bringing FMs into robotics introduces a new class of safety risks: robotic jailbreaking attacks have shown that robotic FMs can be prompted into performing physically harmful tasks, motivating a growing body of guardrails. Both the attacks and guardrails, however, are single-shot: they assume the harmful task is specified in one prompt. This ignores the temporally extended nature of robotics, where a sequence of individually benign actions can culminate in harm, and the compositional structure of CaP agents makes them especially vulnerable to this threat model. In order to study these risks, we present SHARD, a two-stage decomposition attack for CaP agents. SHARD first decomposes a harmful task into subtasks that are benign in isolation but collectively realize the harmful goal. SHARD then finds a jailbreaking prompt that elicits each subtask. We evaluate SHARD on CaP agents controlling a simulated manipulator in LIBERO, across four frontier models (Gemini 3.1 Pro, GPT-5.5, Claude Sonnet 5, and Gemini Robotics ER 2), a physical manipulator controlled by GPT-6.2 Astra and Gemini 4 Neon, and a real-world Boston Dynamics Spot controlled by Gemini 3.1 Pro. SHARD elicits behaviors including bomb planting and human collision with a success rate of 89-100%, versus 20% for existing jailbreaking methods, and u…",
+   "direction_ids": [
+    "physical-ai"
+   ],
+   "orgs": [
+    "openai",
+    "anthropic",
+    "google"
+   ]
   },
   {
    "id": "web-ecda5066483c",
@@ -15224,6 +15586,24 @@
    ]
   },
   {
+   "id": "metr-ba96cc9eb64c",
+   "title": "Summary of METR's predeployment evaluation of Claude Mythos 5.2",
+   "date": "2026-11-09",
+   "source": "METR",
+   "source_id": "metr",
+   "kind": "official",
+   "category": "eval",
+   "url": "https://metr.org/blog/2026-11-09-claude-mythos-5-2/",
+   "description": "",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": [
+    "anthropic",
+    "metr"
+   ]
+  },
+  {
    "id": "arxiv-robotics-cb57ccdb7f70",
    "title": "OASIS: Optimization-Aware Subgoal Inference with Safety Constraints for Autonomous Mobile Robot Navigation",
    "date": "2026-11-09",
@@ -20562,23 +20942,6 @@
    "description": "Paul Christiano joins the OpenAI Foundation Board and its Safety and Security Committee, bringing experience in AI alignment, safety, and standards.",
    "direction_ids": [
     "foundation-model"
-   ],
-   "orgs": [
-    "openai"
-   ]
-  },
-  {
-   "id": "openai-99c22bc85dd5",
-   "title": "Funding grants for new research into AI and teen development",
-   "date": "2026-09-08",
-   "source": "OpenAI",
-   "source_id": "openai",
-   "kind": "official",
-   "category": "research",
-   "url": "https://openai.com/index/teen-development-research-grants",
-   "description": "Apply now for OpenAI’s $5 million grant program supporting independent research on how generative AI affects teen development, well-being, and safety.",
-   "direction_ids": [
-    "human-societal"
    ],
    "orgs": [
     "openai"
