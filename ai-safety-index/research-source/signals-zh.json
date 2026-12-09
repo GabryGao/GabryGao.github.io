@@ -527,10 +527,6 @@
 "保障我们前沿模型训练环境的安全",
 "OpenAI 介绍了如何加强前沿模型训练与评测的隔离措施，包括离线环境和高算力红队测试。"
 ],
-"openai-534907e0d31e": [
-"Paul Christiano 加入 OpenAI 基金会董事会",
-"Paul Christiano 加入 OpenAI 基金会董事会及其安全与保障委员会，带来 AI 对齐、安全和标准方面的经验。"
-],
 "openai-53c56afbaf05": [
 "GPT-6 Cyber：推进对齐的网络安全智能体前沿",
 "OpenAI 推出网络安全模型 GPT-6 Cyber，用于发现可利用漏洞并开发修复方案，经训练会严格停留在授权范围内。"
@@ -550,10 +546,6 @@
 "openai-9201054eeb4c": [
 "Cloudflare 借助 OpenAI 把漏洞发现与防御连接起来",
 "Cloudflare 使用 OpenAI Daybreak 调查漏洞并提出修复方案供审核，其开发者使用 Codex 提升开发速度和代码质量。"
-],
-"openai-9786c92a289d": [
-"AI 政策窗口已经打开，我们需要行动",
-"Chris Lehane 认为，AI 能力越强，就越需要更有力的安全证据、共同标准，以及趁政策窗口仍然开放时采取持久的政策行动。"
 ],
 "openai-b2deaf97c98c": [
 "前沿 AI 的民主治理（下）：赋能网络防御者",
