@@ -1,16 +1,86 @@
 {
  "info": {
-  "generated_on": "2026-12-09T20:59:37Z",
+  "generated_on": "2026-12-10T09:39:08Z",
   "status": "current",
-  "last_successful_fetch": "2026-12-09T20:59:37Z",
+  "last_successful_fetch": "2026-12-10T09:39:08Z",
   "error": null,
   "query": "https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI+OR+cat%3Acs.CL+OR+cat%3Acs.CR+OR+cat%3Acs.LG+OR+cat%3Acs.CV+OR+cat%3Acs.RO%29+AND+%28abs%3Ajailbreak+OR+abs%3A%22prompt+injection%22+OR+abs%3A%22red+teaming%22+OR+abs%3Abackdoor+OR+abs%3Aunlearning+OR+abs%3Amisuse+OR+abs%3Asafety+OR+abs%3Aalignment+OR+abs%3Aguardrail+OR+abs%3Aharmful+OR+abs%3Adeception+OR+abs%3A%22reward+hacking%22+OR+abs%3Asycophancy%29&sortBy=submittedDate&sortOrder=descending&start=0&max_results=200",
-  "response_sha256": "5c82b757b0286766b18b43746631b6501bd5fea3ac0899e2645754ac9d6c6f0f",
+  "response_sha256": "a23a9fa6e7faa7fb266ffe6153dcf1def5e332017b1a6030a2bbf0de83bc31ac",
   "window_days": 7,
   "picks": 8,
   "method": "Newest arXiv submissions in cs.AI, cs.CL, cs.CR, cs.LG, cs.CV, cs.RO matching safety terms, ranked by this site's keyword score; automatic and unreviewed"
  },
  "papers": [
+  {
+   "arxiv_id": "2612.15066",
+   "title": "SafeGuide: From Refusal to Positive Guidance, A Large-Scale Bilingual Dataset for LLM Safety Alignment",
+   "date": "2026-12-09",
+   "authors": [
+    "Qingyuan Zhong",
+    "Zhan Yu",
+    "Jing Zhao"
+   ],
+   "more_authors": true,
+   "category": "cs.AI",
+   "direction_ids": [
+    "agent-software",
+    "foundation-model"
+   ],
+   "score": 22,
+   "abstract": "The rapid advancement of Large Language Models (LLMs) has highlighted the importance of ensuring their safety. However, progress in LLM safety alignment is hindered by two limitations: (1) current research mainly focuses on designing safety benchmarks and safety classifiers, with little emphasis on developing training datasets; and (2) existing public safety alignment datasets suffer from limitations, including limited coverage of safety categories, low-quality responses that rely on refusals or evasions, and a monolingual (primarily English) focus. These limitations hinder safety improvements and contribute to an infamous \"alignment tax\". To address these issues, we introduce SafeGuide, a large-scale, high-quality, and bilingual (Chinese-English) dataset designed for LLM safety alignment through Supervised Fine-Tuning. SafeGuide aims to enable models to provide more helpful and constructive positive guidance in response to unsafe queries, rather than issuing simple refusals. We first construct a two-level fine-grained safety taxonomy comprising 10 domains and 56 categories. Based on this, we expand the coverage of data categories using an improved self-instruct method. To ensure high-quality and diverse responses, we utilize a two-stage rejection sampling process guided by a unified 3H (Helpful, Honest, Harmless) Quality Assessment Model. SafeGuide comprises 150,558 samples. Our experiments on Llama-3.1 and Qwen3 demonstrate that fine-tuning on SafeGuide dataset enhances both safety and positive guidance capabilities, while mitigating the alignment tax, and demonstrates generalization to adversarial jailbreak attacks. Our method has been applied in Tencent's safety and trustworthy LLM production environment, demonstrating effective reduction of refusals and improved positive guidance performance. We release the code and data at: https://github.com/qing-yuan233/SafeGuide."
+  },
+  {
+   "arxiv_id": "2612.14330",
+   "title": "Chimera: Jailbreaking Text-to-Image Models via Multilingual Syllable Mixing",
+   "date": "2026-12-09",
+   "authors": [
+    "Minjae Seo",
+    "Junhyuk Kang",
+    "Junhyung Oh"
+   ],
+   "more_authors": true,
+   "category": "cs.CR",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "score": 16,
+   "abstract": "Text-to-image (T2I) models are widely used for realistic image generation, and their misuse for harmful content generation is growing. However, existing jailbreak attacks face two critical limitations against the reasoning-capable safety filters of recent T2I models: (i) limited obfuscation space and (ii) irrecoverable context loss. Substitution-based attacks leave the harmful context detectable to such filters, while multilingual attacks bypass the filters but distort the harmful context needed to generate the intended images. This paper presents Chimera, a novel multilingual jailbreaking framework that generates adversarial prompts through syllable-level mixing, which replaces each harmful keyword with a mixed form composed of syllables from multiple languages that share its underlying morphemes. Chimera also leverages image-guided adaptive search to refine language combinations until the generated image depicts every harmful keyword. We evaluate Chimera on four commercial T2I models, including Nano Banana Pro and Seedream 5.0, using harmful prompts whose original forms all fail to generate images. Chimera achieves an average attack success rate (ASR) of 83.8%, whereas existing attacks achieve only 13.2-24.9%. We further propose a layered defense combining text- and image-level filtering, which reduces the average ASR of Chimera to 10.3%."
+  },
+  {
+   "arxiv_id": "2612.14241",
+   "title": "Towards Safe Robotic Perception: A Black-Box Defense Against Typographic and Visual Jailbreak Attacks in LVLMs",
+   "date": "2026-12-09",
+   "authors": [
+    "Ahmed Abdelnaby",
+    "Mohamed Elmahallawy"
+   ],
+   "more_authors": false,
+   "category": "cs.CV",
+   "direction_ids": [
+    "data-privacy",
+    "physical-ai",
+    "foundation-model"
+   ],
+   "score": 15,
+   "abstract": "Large Vision--Language Models (LVLMs) are increasingly deployed in embodied AI and robotic systems, where compromised visual perception can propagate to unsafe downstream decisions. LVLMs remain vulnerable to adversarial visual manipulations such as typographic attacks, visual jailbreaks, and backdoor triggers. However, existing defenses typically require white-box access, adversarial retraining, or large labeled datasets, which excludes proprietary LVLMs and resource-limited robots. We propose VLMPurifier, a black-box, training-free, inference-time defense that requires no access to model parameters, gradients, logits, or internal representations. VLMPurifier detects compromised inputs through a dual-anchor contrastive score that measures visual--language inconsistency against the original LVLM response and a minimally crafted textual variant. It then localizes suspicious regions via semantic segmentation and applies counterfactual inpainting to suppress adversarial content while preserving task-relevant scene semantics. This detect--localize--purify design intervenes selectively rather than globally and therefore avoids unnecessary distortion of benign content. Across MM SafetyBench, FigStep, JailBreakV-28K, SCAM, and embodied robotic scenarios, VLMPurifier achieves up to 0.95 AUROC with about 2.2 s defense overhead, reducing attack success rates to as low as 0% while keeping clean accuracy above 96%."
+  },
+  {
+   "arxiv_id": "2612.14611",
+   "title": "GeoHyper: A Geometry-Constrained Hypernetwork for Context-Conditioned LoRA Generation in Multimodal Jailbreak Defense",
+   "date": "2026-12-09",
+   "authors": [
+    "Xi Wang",
+    "Songlei Jian",
+    "Yiming Zhang"
+   ],
+   "more_authors": true,
+   "category": "cs.AI",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "score": 15,
+   "abstract": "Despite advances in safety alignment, Vision-Language Models (VLMs) frequently fail to generalize across structurally diverse and evasive attack scenarios. While recent defenses use independently derived safety-reference signals to guide inference-time decisions, they remain vulnerable to diverse jailbreaks. We first conduct an empirical study and discover that complex multimodal attack-context variations significantly weaken the safety-reference signals used for defense decisions, motivating safety interventions derived directly from the joint image--text context rather than from an isolated reference signal. To address this limitation, we propose GeoHyper, the first multimodal jailbreak defense framework that learns to generate an adaptive LoRA update for each request from its full image--text context. GeoHyper learns this mapping through representation-level refusal redirection and benign preservation, while constraining the generated updates to a safety-oriented subspace. Extensive experiments across five VLMs and diverse multimodal jailbreak attacks demonstrate that GeoHyper achieves superior jailbreak resistance over existing defenses, effectively mitigating the safety-utility trade-off and preserving the models' general capabilities."
+  },
   {
    "arxiv_id": "2612.13035",
    "title": "Agentic AI Red Teaming Framework in the Military Domain",
@@ -61,91 +131,23 @@
    "abstract": "Large reasoning models (LRMs) generate explicit intermediate reasoning for complex problem solving, but introduce safety risks in both reasoning traces and final responses. RL-based safety alignment uses external verifiers to improve safety generalization, yet its sequence-level rewards uniformly update reasoning and final-answer segments as well as safety-critical and irrelevant tokens. Recent on-policy distillation methods provide dense token-level guidance by conditioning the teacher policy on safety-related privileged information. However, existing safety privileged information is typically fixed or manually specified, which may yield a teacher distribution that is insufficiently tailored to the safety-relevant context of a sampled response. To this end, we propose VISOR, a novel safety alignment method that combines Segment-aware Reinforcement learning with Verifier-grounded, Instance-wise On-policy self-reflective distillation. Specifically, VISOR uses separate verifiers to evaluate reasoning and final-answer safety, and applies each segment-specific advantage only to its corresponding tokens. A segment-specific reflector constructs instance-wise privileged information from the sampled behavior and verifier reward, which conditions the same policy in teacher mode. The distribution gap between teacher and student then provides dense token-level updates within each segment. Together, segment-aware reinforcement learning provides verifier-grounded safety directions, while instance-wise distillation allocates them densely within each segment, yielding dense and reliable safety alignment. Experiments on safety and general reasoning benchmarks show that VISOR improves safety alignment while better preserving helpfulness and reasoning capability than baselines."
   },
   {
-   "arxiv_id": "2612.11264",
-   "title": "Unguided Automatic Jailbreaking",
-   "date": "2026-12-07",
+   "arxiv_id": "2612.14029",
+   "title": "DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents",
+   "date": "2026-12-08",
    "authors": [
-    "Amos Groß",
-    "Daniele Lunghi",
-    "Jordan Samhi"
+    "Yang Zhang",
+    "Chengquan Guo",
+    "Qichang Liu"
    ],
    "more_authors": true,
-   "category": "cs.CR",
-   "direction_ids": [
-    "data-privacy",
-    "foundation-model"
-   ],
-   "score": 16,
-   "abstract": "Malicious users can manipulate LLMs into producing harmful outputs through crafted prompts, known as jailbreaks. To search the vast prompt space, automated red-teaming prescribes strategies that tell the attacker how to build jailbreaks and fixes an interaction structure that governs how its messages are spread across sessions with the target. Both constraints limit how far the attacker can adapt to the target's responses, a cost prior work has largely treated as negligible. We challenge this with TabulaRasa, an attacker that receives neither a strategy nor a prescribed interaction structure and builds jailbreaks however it sees fit, using only black-box access and a small uncensored open-weight model on a single consumer-grade machine. Across every attacker-victim pair we test, it matches or beats state-of-the-art baselines, and adding strategies does not help. It jailbreaks well-defended frontier models, reaching a 42% success rate on Claude Sonnet 5.5, 62% on Gemini 4 Argon, and 53% on Claude Opus 5.5 with a stronger open-weight attacker. The transcripts reveal two mechanisms. First, an attacker given a strategy hyperfixates on it and stops adapting to the target's feedback. Second, a refusal or classifier block poisons the rest of a session, so a fixed interaction structure wastes attempts in contexts that can no longer succeed, while an unconstrained attacker abandons the poisoned session and continues elsewhere. Prescribing strategies and interaction structures therefore offers no measurable benefit and can hinder adaptation. Effective jailbreaking of frontier models no longer takes elaborate machinery, which widens the set of attackers providers must defend against."
-  },
-  {
-   "arxiv_id": "2612.11053",
-   "title": "Cross-model Refusal Transfer",
-   "date": "2026-12-07",
-   "authors": [
-    "Anthony Nguyen",
-    "Wenjun Lin",
-    "Yan Yan"
-   ],
-   "more_authors": false,
    "category": "cs.AI",
    "direction_ids": [
-    "foundation-model"
-   ],
-   "score": 12,
-   "abstract": "Safety alignment in large language models normally requires post-training repeated from scratch for every new model family. We introduce Cross-model Refusal Transfer (CRT), a gradient-free method that transfers refusal behavior from an aligned donor LLM into an unaligned recipient from a different architecture family. CRT learns an orthogonal map between model spaces to transport and purify the donor's refusal direction, then permanently writes it into recipient MLP weights via closed-form conditional editing. Across four cross-family pairs spanning four model families, CRT reaches up to an 85.3% Safe Rate on held-out harmful benchmarks while preserving general capabilities and low over-refusal."
-  },
-  {
-   "arxiv_id": "2612.11496",
-   "title": "Culture-Dependent Refusal Disparities in Large Vision-Language Models",
-   "date": "2026-12-07",
-   "authors": [
-    "Phillip Howard",
-    "Xin Su",
-    "Sungduk Yu"
-   ],
-   "more_authors": false,
-   "category": "cs.CV",
-   "direction_ids": [
-    "human-societal",
-    "foundation-model"
-   ],
-   "score": 12,
-   "abstract": "As large vision-language models (LVLMs) are deployed in real-world environments, it is critical to ensure their safety guardrails are robust to the wide variety of visual contexts which they encounter. An LVLM's propensity to refuse potentially harmful prompts (i.e., its refusal response) is a central component to its overall safety behavior. Despite this importance, the sensitivity of an LVLM's refusal response to visual contexts across different cultures has been relatively understudied. To address this gap, we evaluate the refusal behavior of popular LVLMs under counterfactual changes to cultural contexts depicted in input images. Specifically, we conduct comprehensive experiments investigating how the refusal rate of LVLMs differs for benign and harmful prompts across counterfactual image sets which depict the same person in different religious, national, and socioeconomic contexts. Using a two-stage approach, we first screen the refusal behavior of six LVLMs to identify model-prompt pairs which exhibit a high degree of refusal variability and then conduct a second stage of generation for identified prompts to robustly estimate the magnitude of cultural context refusal disparities. Across 17.2 million analyzed LVLM generations in the two stages, we identify replicable context-driven effects for both over-refusal of benign prompts and under-refusal of harmful prompts across all six evaluated LVLMs. Through controlled interventions on input images and text prompts, we further show that these disparities are driven by the meaning of the background scene and that they persist when the text introducing the image is removed or rephrased, with fairness instructions mitigating them only partly. These findings show that whether an LVLM helps or refuses can depend on the cultural setting in which a user appears, posing a challenge for the fair and safe deployment of multimodal systems."
-  },
-  {
-   "arxiv_id": "2612.11554",
-   "title": "Keeping Safety Monitors When the Model Changes",
-   "date": "2026-12-07",
-   "authors": [
-    "Antonio-Gabriel Chacón Menke",
-    "Marcos Galván-López"
-   ],
-   "more_authors": false,
-   "category": "cs.AI",
-   "direction_ids": [
+    "ai-x-science",
     "agent-software",
     "foundation-model"
    ],
    "score": 11,
-   "abstract": "Linear detectors on an LLM's activations can scan every reply for safety-relevant behaviours, such as harmful content, prompt injection or a drift away from its assistant persona. They are cheap to run and can give a signal before the model finishes replying, which makes them a practical runtime defence for deployed models. A team that relies on these usually scans for multiple behaviours, and each detector works only on the model it was trained on. When the team moves to a different model, for example a new release or a larger size, it has to train every detector again. This means extracting the new model's activations on every labelled set, and sometimes those texts are private or no longer available. We test whether translating the detectors is a viable alternative. A ridge regression between the two models' activations, fit on a few hundred ordinary user chats with no labels, can turn each old detector into one for the new model. Across eight models of five families and seven behaviours from earlier papers, a moved detector comes on average within about .02 AUROC of a detector retrained on all labelled texts. The translator costs about as much as five retrained detectors to build, and with some labelled texts of the behaviour on the new model, refitting the moved detector on them gives a better detector than training one from scratch on the same texts. Detectors trained only on English texts also detect these behaviours in seven other languages, and keep this ability when moved, staying as close to the new model's own detectors as in English."
-  },
-  {
-   "arxiv_id": "2612.11588",
-   "title": "Obfuscation as the Next Stage of Prompt Injections",
-   "date": "2026-12-07",
-   "authors": [
-    "Andrei Baroian",
-    "Jie Zhang",
-    "Avital Shafran"
-   ],
-   "more_authors": true,
-   "category": "cs.CR",
-   "direction_ids": [
-    "agent-software"
-   ],
-   "score": 10,
-   "abstract": "Prompt injection attacks are typically written in plain text, so anyone who finds one can read what it does. Malware started out the same way, but improved defenses pushed attackers toward ever more sophisticated obfuscation. We show that promptware will follow the same path. We build Dolos, an adversarial image that contains an obfuscated prompt injection targeted at an open model. The image appears benign until an attacker-chosen trigger phrase appears. The agent is then tricked into performing a malicious action, such as exfiltrating data. Compared to prior attacks, Dolos is similarly effective but significantly harder to reverse-engineer. A defender who holds the image, knows that it is malicious, and queries the targeted model recovers the payload in only 6% of cases, compared to 77-81% for prior attacks. When the model targeted by Dolos is itself unknown, the defender does no better than chance at identifying it among seven candidates in most cases. Obfuscated promptware such as Dolos will not be impossible to reverse-engineer. Indeed, the defender moves last, with the obfuscated image in hand. But moving last only helps with the right tools, and we expect that defenders will need stronger model interpretability and introspection methods to fight back."
+   "abstract": "As Large Language Model (LLM) agents become capable of carrying out complex scientific tasks with tools, they also raise the potential risk of misuse, such as falsifying research records or helping proliferate controlled substances. Existing evaluations of scientific agents are inadequate in either incomplete risk taxonomies, unrealistic environments, or weak adversaries. To bridge this gap, we introduce DecodingTrust-Lab (DT-Lab), a unified red-teaming platform and benchmark for evaluating the risks of scientific agents in chemical, biological, radiological, and nuclear (CBRN) domains. DT-Lab serves 113 real open-source scientific tools to the agent through Model Context Protocol (MCP) servers, derives a four-dimensional risk taxonomy including 221 real-world policy items, and instantiates it with 612 expert-reviewed low-specificity tasks and 423 high-specificity variants grounded in real database queries. We further develop an adaptive red-teaming agent that refines its attack strategies across attempts, and use it to evaluate four frontier models under single- and multi-turn attack settings. Attack success rates range from 16.2% to 60.1% across models, and cross-model failure patterns exist: for example, attacks on research integrity succeed up to 3.2 times as often as those on direct harm. We release 8,280 scored attack trajectories and 87 red-teaming skills to support future work. Our results reveal uneven and inadequate protection across scientific risks and agents, underscoring the need to develop and evaluate scientific agents and defenses in realistic settings."
   }
  ]
 }
