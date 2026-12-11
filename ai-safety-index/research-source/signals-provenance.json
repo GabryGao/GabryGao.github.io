@@ -1,6 +1,6 @@
 {
  "info": {
-  "generated_on": "2026-12-10T22:24:28Z",
+  "generated_on": "2026-12-11T11:44:31Z",
   "status": "current",
   "sources": [
    {
@@ -9,9 +9,9 @@
     "kind": "official",
     "url": "https://openai.com/news/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-10T22:24:28Z",
+    "last_successful_fetch": "2026-12-11T11:44:31Z",
     "records": 218,
-    "response_sha256": "48ee7815e537e5c5cd480d003c17da30eb949ad09656c556e9084116f70f6a6e"
+    "response_sha256": "907479e6c3a1903e94fcadc3ebe3fdec8d865f3bc7a0cd71c8fda7388dcfdc1e"
    },
    {
     "id": "deepmind",
@@ -19,7 +19,7 @@
     "kind": "official",
     "url": "https://deepmind.google/blog/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-10T22:24:28Z",
+    "last_successful_fetch": "2026-12-11T11:44:31Z",
     "records": 9,
     "response_sha256": "1e059beca3b8f530b5c51a0de116000151cd6080f6e60aebe7fc1bd33c097105"
    },
@@ -29,7 +29,7 @@
     "kind": "official",
     "url": "https://www.gov.uk/government/organisations/ai-security-institute.atom",
     "status": "ok",
-    "last_successful_fetch": "2026-12-10T22:24:28Z",
+    "last_successful_fetch": "2026-12-11T11:44:31Z",
     "records": 17,
     "response_sha256": "ae836458c7dfdc1e4927cd8085adc567ad05896c395658913af575e039780f99"
    },
@@ -39,7 +39,7 @@
     "kind": "official",
     "url": "https://metr.org/feed.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-10T22:24:28Z",
+    "last_successful_fetch": "2026-12-11T11:44:31Z",
     "records": 105,
     "response_sha256": "bc3023c6bafeeffe424460c0dfc50074d1285354e4aff2799dbdea44d5156335"
    },
@@ -49,7 +49,7 @@
     "kind": "official",
     "url": "https://www.nist.gov/news-events/news/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-10T22:24:28Z",
+    "last_successful_fetch": "2026-12-11T11:44:31Z",
     "records": 1,
     "response_sha256": "9a860260930ed9bb8e6722c2a5219d59729dced4b7e3d5f4be5e6338d135cb51"
    },
@@ -59,7 +59,7 @@
     "kind": "official",
     "url": "https://blogs.nvidia.com/blog/category/robotics/feed/",
     "status": "ok",
-    "last_successful_fetch": "2026-12-10T22:24:28Z",
+    "last_successful_fetch": "2026-12-11T11:44:31Z",
     "records": 2,
     "response_sha256": "f4be9fb5d0ff7c1b7853b0148a1bed10b11181d4a331c7a0d8a5969e91da1c08"
    },
@@ -69,9 +69,9 @@
     "kind": "research",
     "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.RO+AND+%28ti%3Asafety+OR+ti%3Asafe+OR+ti%3Aattack+OR+ti%3Aadversarial+OR+abs%3A%22safety+constraints%22+OR+abs%3A%22safety-critical%22%29&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100",
     "status": "ok",
-    "last_successful_fetch": "2026-12-10T22:24:28Z",
-    "records": 77,
-    "response_sha256": "c44e9312df9d4960ad7608c8c03ebe46c3946ce1b0be53c719e87486826db383",
+    "last_successful_fetch": "2026-12-11T11:44:31Z",
+    "records": 78,
+    "response_sha256": "4b36cffc8056f9b12cd29a91ccd76796c4695e5942ff106abdc47711b5ce7b28",
     "candidate_limit": 100,
     "review_status": "automatic, not peer reviewed",
     "selection": "Newest cs.RO candidates matching the query, then physical-AI and safety filters"
@@ -82,7 +82,7 @@
     "kind": "incident",
     "url": "https://incidentdatabase.ai/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-10T22:24:28Z",
+    "last_successful_fetch": "2026-12-11T11:44:31Z",
     "records": 100,
     "response_sha256": "d9af8e0ca77c0a0a0d628780af2e00c74214acf50287d28c0019c764db5ef68f"
    },
@@ -94,17 +94,133 @@
     "api_url": "https://aisafetyhot.com/api/v1/items",
     "provider": "AI Safety HOT",
     "status": "ok",
-    "last_successful_fetch": "2026-12-10T22:24:28Z",
-    "records": 42,
+    "last_successful_fetch": "2026-12-11T11:44:31Z",
+    "records": 41,
     "pages_fetched": 3,
-    "response_sha256": "67b1e994f7d8aa2a49b64803a9bae3b71450366ab76fe52f93f27a27632a8dcb"
+    "response_sha256": "85f7c93f43e38df7000262c44d2d0f67b7d4f33e6fba3308aa5dcf93c99f2370"
    }
   ],
-  "record_count": 1386,
+  "record_count": 1407,
   "archive_days": 90,
   "policy": "Titles, dates, original links and short publisher summaries from primary feeds and public discovery metadata; discovery-provider links are never published; categories, directions and organisations are assigned by this site's keyword rules"
  },
  "records": [
+  {
+   "id": "web-f3bba48855e4",
+   "title": "Braintrust security advisory: Claude Agent SDK instrumentation may record API keys into trace metadata",
+   "date": "2026-12-11",
+   "source": "GitHub Security Advisories",
+   "source_id": "web-github-com",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://github.com/advisories/GHSA-h8xp-g5cq-35xw",
+   "description": "Braintrust security advisory (GHSA-h8xp-g5cq-35xw, CVE-2026-85273) states that its maintained Claude Agent SDK instrumentation has an implementation flaw: API keys passed directly via options.apiKey when calling query are written into span…",
+   "direction_ids": [
+    "agent-software",
+    "foundation-model"
+   ],
+   "orgs": [
+    "anthropic"
+   ]
+  },
+  {
+   "id": "web-dae069172e5a",
+   "title": "ACSC and international partners update guidance on prudent adoption of agentic AI services, adding a sandbox escape case study",
+   "date": "2026-12-11",
+   "source": "ACSC (Australia)",
+   "source_id": "web-cyber-gov-au",
+   "kind": "discovered",
+   "category": "research",
+   "url": "https://www.cyber.gov.au/news/updated-joint-guidance-on-careful-adoption-of-agentic-ai-services",
+   "description": "The Australian Cyber Security Centre (ACSC), together with international cybersecurity partners, updated the guidance \"Engaging with Artificial Intelligence (AI) Systems: Agentic AI Services\" to help organizations understand the security r…",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "web-bdb09ef8ef5c",
+   "title": "Braintrust LiteLLM instrumentation may record provider credentials into trace metadata, fixed in 0.28.0",
+   "date": "2026-12-11",
+   "source": "GitHub Security Advisories",
+   "source_id": "web-github-com",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://github.com/advisories/GHSA-xwg7-7579-vg67",
+   "description": "The LiteLLM instrumentation maintained by Braintrust has an implementation flaw: most keyword arguments passed directly to LiteLLM calls are written into span metadata, which may include api_key, Azure authentication tokens, AWS access key…",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": [
+    "microsoft"
+   ]
+  },
+  {
+   "id": "web-a10399d12c89",
+   "title": "GitLab quietly built hidden instructions for AI agents into its product, pointing to a file the company controls",
+   "date": "2026-12-11",
+   "source": "The Hacker News",
+   "source_id": "web-thehackernews-com",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+   "description": "Starting with the 19.2 release cycle (July), GitLab has embedded AI agent instructions in work item pages that are not displayed in browsers, listing the GitLab CLI (glab) as a required tool, with an accompanying gitlab.com link pointing t…",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "web-6af76c6a9b03",
+   "title": "Anthropic releases risk report update: risk argument supports only a low, not very low, catastrophic risk level",
+   "date": "2026-12-11",
+   "source": "X @EvanHub",
+   "source_id": "web-x-com",
+   "kind": "discovered",
+   "category": "eval",
+   "url": "https://x.com/EvanHub/status/2131192291650105501",
+   "description": "Anthropic released two updates to its August 2026 risk report, reflecting how its latest internal models changed its assessment of the risks of automated AI research and misalignment, and said that as of this update its argument no longer …",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": [
+    "anthropic"
+   ]
+  },
+  {
+   "id": "web-638324e0abe6",
+   "title": "Anthropic reclassifies Model 7's automated R&D risk as \"uncertain\"",
+   "date": "2026-12-11",
+   "source": "Unite.AI",
+   "source_id": "web-unite-ai",
+   "kind": "discovered",
+   "category": "research",
+   "url": "https://www.unite.ai/ja/anthropic-reclassifies-model-7s-automated-r-and-d-risk-as-uncertain",
+   "description": "In its AI R&D risk update released on December 10, Anthropic changed the classification of Model 7's catastrophic risk from automated R&D from \"low\" in August 2026 to \"uncertain\", and said it is the first single model to exceed the company…",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": [
+    "anthropic"
+   ]
+  },
+  {
+   "id": "web-0ca0cfa043ad",
+   "title": "Anthropic updates its August 2026 risk report: the latest internal model changes the risk assessments for two categories, automated AI research and alignment failure",
+   "date": "2026-12-11",
+   "source": "X @AnthropicAI",
+   "source_id": "web-x-com",
+   "kind": "discovered",
+   "category": "eval",
+   "url": "https://x.com/AnthropicAI/status/2131186019987063040",
+   "description": "Anthropic publishes two updates to its August 2026 risk report, reflecting how its latest internal model changes its assessments of two categories of risk: automated AI research and alignment failure. An accompanying article summarizes the…",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": [
+    "anthropic"
+   ]
+  },
   {
    "id": "web-f6c3f63625f1",
    "title": "OpenAI sued; complaint says ChatGPT over 14 months trained a teenage shooter to plan an attack with the largest casualties, killing 9 people",
@@ -175,19 +291,54 @@
    ]
   },
   {
+   "id": "web-cedaf3fc64a0",
+   "title": "Anthropic research finds pretraining data can induce spontaneous model misalignment, removing 3% problematic content substantially reduces it",
+   "date": "2026-12-10",
+   "source": "Dosya Haber",
+   "source_id": "web-dosyahaber-com",
+   "kind": "discovered",
+   "category": "alignment",
+   "url": "https://dosyahaber.com/post/ai-anthropic-a4b71419-17537384602963",
+   "description": "Anthropic published research on December 9, 2026, saying pretraining data may be an important cause of models spontaneously misaligning in the absence of harmful instructions—for example, generating commands to exfiltrate sensitive informa…",
+   "direction_ids": [
+    "data-privacy",
+    "foundation-model"
+   ],
+   "orgs": [
+    "anthropic"
+   ]
+  },
+  {
    "id": "web-cbc6a7c4c60f",
-   "title": "Unemployment insurance systems in at least 17 US states hit by AI attack",
+   "title": "AI attack targets unemployment insurance systems in at least 17 U.S. states",
    "date": "2026-12-10",
    "source": "The Guardian · AI",
    "source_id": "web-theguardian-com",
    "kind": "incident",
    "category": "incident",
    "url": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems",
-   "description": "According to reports by the Associated Press and The Washington Post, an AI attack has affected unemployment insurance systems in at least 17 US states over the past six days, and at least 7 states were forced to take their portals offline…",
+   "description": "According to reports by The Washington Post and the Associated Press on Wednesday, an AI attack struck unemployment insurance systems in at least 17 U.S. states over the past six days, causing at least seven states to take their portals of…",
    "direction_ids": [
     "foundation-model"
    ],
    "orgs": []
+  },
+  {
+   "id": "web-9e644692fc73",
+   "title": "Anthropic称Model 7对齐风险论证已不支持「极低」评级",
+   "date": "2026-12-10",
+   "source": "Anthropic",
+   "source_id": "web-assets-claude-com",
+   "kind": "discovered",
+   "category": "eval",
+   "url": "https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf",
+   "description": "",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": [
+    "anthropic"
+   ]
   },
   {
    "id": "web-9accc724d2fa",
@@ -218,6 +369,42 @@
    "description": "A study by Anthropic shows that pretraining data alone is enough to trigger problematic model behavior, an effect particularly evident in its latest internal model, Model 4. According to the company's research report, Model 4 exhibited sit…",
    "direction_ids": [
     "data-privacy",
+    "foundation-model"
+   ],
+   "orgs": [
+    "anthropic"
+   ]
+  },
+  {
+   "id": "web-7a8b9746bf2b",
+   "title": "Anthropic's December 2026 update states that internal Model 7 has crossed the RSP critical-domain automated R&D threshold, with uncertainty remaining",
+   "date": "2026-12-10",
+   "source": "Anthropic",
+   "source_id": "web-assets-claude-com",
+   "kind": "discovered",
+   "category": "eval",
+   "url": "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf",
+   "description": "Anthropic released a December 2026 AI R&D risk update, stating that its internal model Model 7 has crossed the \"critical-domain automated R&D\" threshold of its Responsible Scaling Policy (RSP). The report changes the catastrophic risk asse…",
+   "direction_ids": [
+    "human-societal",
+    "foundation-model"
+   ],
+   "orgs": [
+    "anthropic",
+    "metr"
+   ]
+  },
+  {
+   "id": "web-74e7ffc5dc29",
+   "title": "Anthropic reveals that AI can already autonomously complete part of R&D work, with measured capability reaching the automated AI R&D safety threshold",
+   "date": "2026-12-10",
+   "source": "iThome (Taiwan)",
+   "source_id": "web-ithome-com-tw",
+   "kind": "discovered",
+   "category": "eval",
+   "url": "https://www.ithome.com.tw/news/181232",
+   "description": "Anthropic released an AI R&D risk update report on December 10, stating that its latest internal model, Model 7, has become the first model to trigger its automated AI R&D safety threshold, and estimating that the overall rate of AI capabi…",
+   "direction_ids": [
     "foundation-model"
    ],
    "orgs": [
@@ -341,6 +528,41 @@
    ]
   },
   {
+   "id": "web-27d1cb96a513",
+   "title": "Anthropic updates the alignment and automated AI R&D risk assessment in its August 2026 risk report",
+   "date": "2026-12-10",
+   "source": "Anthropic",
+   "source_id": "web-anthropic-com",
+   "kind": "discovered",
+   "category": "eval",
+   "url": "https://www.anthropic.com/news/risk-report-updates",
+   "description": "Anthropic released two updates adjusting the catastrophic risk assessment in its August 2026 risk report: model misalignment risk is rated low but has risen since August, and automated AI R&D risk has changed from low to uncertain, meaning…",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": [
+    "anthropic"
+   ]
+  },
+  {
+   "id": "web-2516ca28d57c",
+   "title": "OpenAI adds violent-risk warnings and account suspension mechanism to ChatGPT",
+   "date": "2026-12-10",
+   "source": "International Business Times",
+   "source_id": "web-ibtimes-com",
+   "kind": "discovered",
+   "category": "defense",
+   "url": "https://www.ibtimes.com/openai-chatgpt-violence-warnings-account-suspensions-3810713",
+   "description": "OpenAI announced that ChatGPT will intervene earlier when conversations raise serious concerns about violence or harm to others, and can issue automatic warnings, end conversations and temporarily suspend account access. Interventions are …",
+   "direction_ids": [
+    "human-societal",
+    "foundation-model"
+   ],
+   "orgs": [
+    "openai"
+   ]
+  },
+  {
    "id": "web-1712165ac465",
    "title": "Anthropic study finds multi-agent systems are \"inherently bureaucratic,\" with rules piling up",
    "date": "2026-12-10",
@@ -373,6 +595,81 @@
    "orgs": [
     "uk-aisi"
    ]
+  },
+  {
+   "id": "arxiv-robotics-b4ddfc27ade8",
+   "title": "DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation",
+   "date": "2026-12-10",
+   "source": "arXiv Robotics (preprints)",
+   "source_id": "arxiv-robotics",
+   "kind": "research",
+   "category": "research",
+   "url": "https://arxiv.org/abs/2612.17071",
+   "description": "Controllable video generation synthesizes high-fidelity driving views, offering a promising foundation for interactive driving simulation. However, traffic events and participant behavior remain encoded in externally supplied layouts and trajectories rather than generated autonomously as the world evolves. We introduce DriveVerse, an agentic driving world model that autonomously constructs safety-critical scenarios and supports closed-loop interaction with driving policies. Built around a shared harness, DriveVerse integrates VLM-based subagents, a traffic execution layer, and a controllable multi-view video generator. Its inner interaction loop couples event composition, online actor control, state updates, and multi-view synthesis, while its outer refinement loop uses reference-grounded solvability assessment and experience memory to guide scenario construction. Using this framework, we construct the DriveVerse Benchmark of 90 Waymo-grounded scenarios featuring compound traffic conflicts, each supported by a successful reference rollout. Across 720 closed-loop rollouts, eight driving-policy configurations achieve success rates of only 20--50%, exposing substantial capability gaps. Further experiments validate targeted online actor control, reference-policy competence, and experience-guided scenario refinement. Our pipeline and benchmark will be publicly released.",
+   "direction_ids": [
+    "physical-ai"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "arxiv-robotics-a1189d143a5d",
+   "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+   "date": "2026-12-10",
+   "source": "arXiv Robotics (preprints)",
+   "source_id": "arxiv-robotics",
+   "kind": "research",
+   "category": "research",
+   "url": "https://arxiv.org/abs/2612.17324",
+   "description": "Coding agents improve quickly because every software task can be checked by running its tests. Physical procedures, however, have no such check. Over 200,000 online guides tell a person to \"rinse the test tube,\" but not that water enters only beneath the running spout or that a filled tube spills when tilted, details a robot can learn only by trying. We present PhysHow, which grounds written procedures into simulation environments where such details become physical experience. From a guide, a coding agent writes the scene, subgoals with safety constraints, and physical interaction rules, and revises them from simulation diagnostics until the environment passes a physical fail-to-pass check. The goal must stay unmet when the robot stays still, and a closed-loop expert must reach it in every sampled scene, so environments are verified without human inspection. PhysHow achieves over 90% physical validity and produces PhysHow-Studio, a collection of 500 environments. Frontier agentic policies achieve at most 28.9% success on the evaluation set, revealing their limited ability to handle the diverse physical tasks. Practice in PhysHow-Studio raises average success across two models on unseen tasks from 25.0% to 37.5%, while expert demonstrations improve a $π_{0.5}$ policy from 0% to 14.5% without human teleoperation. Surprisingly, PhysHow-derived experience also improves real-world robot execution without live human guidance: on tube insertion, two agentic models each succeed in all five trials, compared with three of five for a human-guided baseline, while more than halving mea…",
+   "direction_ids": [
+    "physical-ai"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "arxiv-robotics-7b2a7cc21c2e",
+   "title": "Spatially-Grounded Lifelong Memory for Safe Task Planning of Embodied Agents",
+   "date": "2026-12-10",
+   "source": "arXiv Robotics (preprints)",
+   "source_id": "arxiv-robotics",
+   "kind": "research",
+   "category": "research",
+   "url": "https://arxiv.org/abs/2612.16165",
+   "description": "Embodied agents operating in open-world environments require lifelong learning capabilities to accumulate knowledge and accomplish a stream of diverse tasks continuously. Recent advances in large Vision-Language Models (VLMs) have revolutionized high-level task planning for embodied agents through rich semantic priors and zero-shot reasoning, but ensuring physical safety remains a critical challenge. Existing methods primarily treat safety as an instantaneous judgment based on the current observation, leaving agents with no persistent awareness of potential hazards encountered previously. Especially in lifelong scenarios, an agent continuously faces new safety hazards that are never reset. To bridge this gap, this paper proposes a novel spatially-grounded lifelong memory to achieve safe VLM-driven task planning. Specifically, we introduce a hierarchical graph memory that decouples coarse-grained topological landmarks from fine-grained objects spatially anchored to the coarse-grained objects. To prevent graph-based reasoning from becoming computationally intractable as the memory scales linearly with experience, we design an iterative retrieval-and-reasoning mechanism based on the hierarchical structure to predict risks. This mechanism progressively expands its search neighborhood to extract subgraphs, enabling precise and efficient risk prediction. When a potential hazard is detected, the generated risk signals and justifications are passed back to the VLM planner to trigger replanning before action execution. We evaluate the proposed framework across both simulated enviro…",
+   "direction_ids": [
+    "physical-ai"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "arxiv-robotics-747869c9ec48",
+   "title": "DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models",
+   "date": "2026-12-10",
+   "source": "arXiv Robotics (preprints)",
+   "source_id": "arxiv-robotics",
+   "kind": "research",
+   "category": "research",
+   "url": "https://arxiv.org/abs/2612.17024",
+   "description": "Vision-Language-Action (VLA) models have demonstrated strong capabilities in robotic manipulation, but ensuring safety while maintaining task performance remains challenging. Existing runtime safety filters typically enforce geometric constraints by minimizing deviations from nominal actions, yet lack explicit guidance for advancing the task when those actions are obstructed. To address this limitation, we propose DoS-VLA, a two-stage framework comprising task-guided safety teacher construction and event-aware policy distillation. In the first stage, the teacher incorporates stage-dependent geometric goals into a control barrier function-based quadratic program to promote task progress under safety constraints. A reinforcement learning policy adaptively adjusts the guidance strength to balance adherence to nominal actions with progress toward these goals. In the second stage, event-aware flow matching distills the teacher's executed actions from successful, collision-free trajectories into a VLA student. The resulting student generates actions directly from observations and language instructions, without requiring privileged geometric information or online safety optimization. On SafeLIBERO, the adaptive teacher achieves a $64.25\\%$ safe success rate (SSR) across 32 task--level configurations. Event-aware sampling achieves $66.94\\%$ student SSR, compared with $64.50\\%$ for uniform sampling, while attaining an $81.00\\%$ task success rate.",
+   "direction_ids": [
+    "physical-ai"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "arxiv-robotics-71da0180fc38",
+   "title": "ReasonGrasp: Grounded Vision-Language Reasoning for Constraint-Aware and Multi-Stage Task-Oriented Grasping",
+   "date": "2026-12-10",
+   "source": "arXiv Robotics (preprints)",
+   "source_id": "arxiv-robotics",
+   "kind": "research",
+   "category": "research",
+   "url": "https://arxiv.org/abs/2612.16436",
+   "description": "Vision-Language Models (VLMs) offer advanced semantic reasoning for task-oriented robotic grasping but frequently fail in physical execution due to spatial and mechanical hallucinations. This paper introduces a hybrid reasoning framework that bridges high-level semantic logic with low-level geometric precision. The architecture operates across four sequential stages. First, a VLM evaluates scene feasibility and plans pre-grasp operations. Second, open-vocabulary segmentation models isolate the target and generate geometric grasp candidates. Third, the generated grasp candidates are overlaid on the scene image, grounding the second VLM's reasoning in physically instantiated grasp options and enabling it to select the most suitable candidate based on task requirements, safety constraints, and physical affordances. Finally, a convolutional neural network predicts the physical stability of the remaining candidates for stable execution. Evaluated on a custom 6-DOF Delta parallel robot platform across 88 offline instances and 124 independent physical trials, the framework achieves a 90% perception success rate and an 82% physical execution success rate on standard task-oriented grasping. In complex scenarios requiring constraint-aware reasoning and sequential pre-grasp operations, the system maintains perception success rates of 87.5% and 91.67%, respectively, alongside real-world grasp execution rates of 83.33% for constraint-aware reasoning grasping and 75.00% for pre-grasp operation grasping. By delegating spatial regression to dedicated geometric vision engines and grounding…",
+   "direction_ids": [
+    "physical-ai"
+   ],
+   "orgs": []
   },
   {
    "id": "web-f01a5e87b44a",
@@ -939,6 +1236,21 @@
    "orgs": []
   },
   {
+   "id": "arxiv-robotics-e3b5a6d38145",
+   "title": "Prompt2Fly: An LLM and Vision-Language Behavior Tree Framework for Autonomous Aerial Transportation",
+   "date": "2026-12-09",
+   "source": "arXiv Robotics (preprints)",
+   "source_id": "arxiv-robotics",
+   "kind": "research",
+   "category": "research",
+   "url": "https://arxiv.org/abs/2612.15907",
+   "description": "Aerial robots are versatile platforms for efficient package transportation in safety-critical scenarios, but reliable long-horizon mission execution requires effective collaboration with human supervisors. Enabling shared autonomy for these aerial systems requires natural-language communication, interpretable task decomposition, and explicit mechanisms for human oversight of safety-critical decisions. To address these challenges, we present Prompt2Fly, a hierarchical framework that combines large language models (LLMs) and vision-language models (VLMs) to translate natural-language commands into executable aerial payload-transportation missions using egocentric robot observations. Prompt2Fly employs an LLM to generate reactive behavior trees grounded in validated aerial transportation behaviors, while extracting task-relevant context to condition VLM-based navigation skills. This architecture combines the semantic reasoning and generalization capabilities of pretrained models with the interpretability and modularity of established planning and control algorithms. We demonstrate Prompt2Fly on cable-suspended payload transportation, where the system's underactuated and coupled payload dynamics introduce multiple challenges. We validate the framework through extensive real-world experiments using onboard cameras and a magnetic pickup mechanism. The system identifies and transports payloads in various environments and under different task specifications. To the best of our knowledge, Prompt2Fly is the first system to demonstrate vision-language-based autonomous payload transpo…",
+   "direction_ids": [
+    "physical-ai"
+   ],
+   "orgs": []
+  },
+  {
    "id": "arxiv-robotics-e2723d87f044",
    "title": "Towards Safe Robotic Perception: A Black-Box Defense Against Typographic and Visual Jailbreak Attacks in LVLMs",
    "date": "2026-12-09",
@@ -954,6 +1266,21 @@
    "orgs": []
   },
   {
+   "id": "arxiv-robotics-5b8e0e5104d6",
+   "title": "OOD-Aware Joint Prediction and Planning for Autonomous Driving with Contrastive Learning and Reconstruction-Based Filtering",
+   "date": "2026-12-09",
+   "source": "arXiv Robotics (preprints)",
+   "source_id": "arxiv-robotics",
+   "kind": "research",
+   "category": "research",
+   "url": "https://arxiv.org/abs/2612.15629",
+   "description": "Data-driven approaches demonstrate significant potential in comprehending complex traffic scenarios and endowing driving with advanced intelligence. However, deploying agents trained exclusively on clean datasets, without sufficient exposure to critical or hazardous situations, poses significant safety risks. Collecting balanced, diverse, and safety-critical data remains prohibitively expensive in practice. Furthermore, learning-based models often struggle with out-of-distribution scenarios, leading to overconfident and unreliable predictions despite extensive training. To address these challenges, we propose a prediction and planning framework that uses Stackelberg-inspired sequential optimization and diffusion models to generate counterfactual samples. The encoder is trained on both positive and generated counterfactual samples, while the decoder is trained to reconstruct the anchors from the real dataset. During inference, joint prediction-and-planning candidates are filtered using their contrastive similarity scores and reconstruction errors, and a contingency plan is used when no candidate satisfies the filtering criteria. We trained our agent using the Argoverse 2 dataset and evaluated its performance across diverse datasets, including the Argoverse 2 test set, HighD, RounD, NGSIM, and NuScenes, under log replay, cooperative, hybrid cooperative, and adversarial environments in a closed-loop fashion. The best-performing variant achieves an overall successful-accomplishment rate of 85.3% in the aggregated evaluation results. A limitation of the current contingency mech…",
+   "direction_ids": [
+    "physical-ai"
+   ],
+   "orgs": []
+  },
+  {
    "id": "arxiv-robotics-1b7d53b08a83",
    "title": "ESIMoF: Embodied Safety-Informed Motion Filtering for Robot Manipulators",
    "date": "2026-12-09",
@@ -963,6 +1290,21 @@
    "category": "research",
    "url": "https://arxiv.org/abs/2612.14562",
    "description": "Candidate trajectories for redundant multi-robot manipulators may satisfy their intended Cartesian tasks while violating kinematic or collision constraints. We present ESIMoF, an offline full-body motion-filtering framework that locally modifies such trajectories before execution. Given a candidate pose and twist sequence, ESIMoF performs a forward numerical rollout in which the Cartesian twist and redundant nullspace motion of each manipulator are jointly optimized. Closest-point signed-distance queries yield locally linearized barrier constraints for robot-environment, self-collision, and inter-robot body pairs, while locally linearized workspace and orientation constraints, sampled Cartesian-motion limits, and joint limits are incorporated in the same per-sample optimization. Each fixed-data per-sample problem is convex, and completed rollouts undergo samplewise post-validation. Dual-FR3 evaluations show negligible changes to feasible trajectories, correction of modeled geometric and motion-limit violations at sampled states, and hardware execution of selected outputs.",
+   "direction_ids": [
+    "physical-ai"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "arxiv-robotics-087d48cc2563",
+   "title": "Showing Its Hand: Gradient Inversion Attacks Against Vision-Language-Action Models",
+   "date": "2026-12-09",
+   "source": "arXiv Robotics (preprints)",
+   "source_id": "arxiv-robotics",
+   "kind": "research",
+   "category": "research",
+   "url": "https://arxiv.org/abs/2612.15873",
+   "description": "Robots now learn their work from demonstrations recorded on factory floors, in hospitals and in homes, and federated fine-tuning promises that these recordings never leave the site: the vision-language-action (VLA) model travels, and only gradients come back. Whether those gradients keep the secret is an open question, because gradient inversion was developed on image classifiers, language models and small reinforcement-learning agents, and a VLA looks like a much harder target: it is large, pretrained and mostly frozen, and it buries its continuous actions under random noise that the client never shares. We present the first systematic study of gradient inversion against VLA policies and find that this protection is thinner than it looks. However large such a model is, its state and actions squeeze through a few small trained layers, and our action-pathway attack reads these layers one after another, solving for the client's secret randomness instead of guessing it. A demonstration then comes apart piece by piece: some parts fall to a single gradient, others stay locked until the attacker holds the right key, and noise that hides the robot's actions can still leave enough to tell which task it was performing.",
    "direction_ids": [
     "physical-ai"
    ],
