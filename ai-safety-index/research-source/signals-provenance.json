@@ -1,6 +1,6 @@
 {
  "info": {
-  "generated_on": "2026-12-12T04:34:13Z",
+  "generated_on": "2026-12-12T20:12:44Z",
   "status": "current",
   "sources": [
    {
@@ -9,9 +9,9 @@
     "kind": "official",
     "url": "https://openai.com/news/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-12T04:34:13Z",
+    "last_successful_fetch": "2026-12-12T20:12:44Z",
     "records": 218,
-    "response_sha256": "7e73f1f71664d1a0ef41e362869235af2b99f73fc7a4d5b0364bd05dec6bc923"
+    "response_sha256": "55247b21085ea9f2d33edeec8fb170923e7bf306f4850b68d0d84784ecb4ce0b"
    },
    {
     "id": "deepmind",
@@ -19,7 +19,7 @@
     "kind": "official",
     "url": "https://deepmind.google/blog/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-12T04:34:13Z",
+    "last_successful_fetch": "2026-12-12T20:12:44Z",
     "records": 9,
     "response_sha256": "1076d34e962ee34cdf24451307479e6c491b5f3ecc9c1fea94005d3e4d8e2a90"
    },
@@ -29,7 +29,7 @@
     "kind": "official",
     "url": "https://www.gov.uk/government/organisations/ai-security-institute.atom",
     "status": "ok",
-    "last_successful_fetch": "2026-12-12T04:34:13Z",
+    "last_successful_fetch": "2026-12-12T20:12:44Z",
     "records": 17,
     "response_sha256": "ae836458c7dfdc1e4927cd8085adc567ad05896c395658913af575e039780f99"
    },
@@ -39,9 +39,9 @@
     "kind": "official",
     "url": "https://metr.org/feed.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-12T04:34:13Z",
+    "last_successful_fetch": "2026-12-12T20:12:44Z",
     "records": 105,
-    "response_sha256": "0c39c82ba5df01a4b9f616d334202357b7f047465fb099292368ded3421f32d4"
+    "response_sha256": "77ebd6f6fbd5567c9588749327f613a64e533e71191797080b20b1a4a2a24238"
    },
    {
     "id": "nist",
@@ -49,7 +49,7 @@
     "kind": "official",
     "url": "https://www.nist.gov/news-events/news/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-12T04:34:13Z",
+    "last_successful_fetch": "2026-12-12T20:12:44Z",
     "records": 1,
     "response_sha256": "9a860260930ed9bb8e6722c2a5219d59729dced4b7e3d5f4be5e6338d135cb51"
    },
@@ -59,7 +59,7 @@
     "kind": "official",
     "url": "https://blogs.nvidia.com/blog/category/robotics/feed/",
     "status": "ok",
-    "last_successful_fetch": "2026-12-12T04:34:13Z",
+    "last_successful_fetch": "2026-12-12T20:12:44Z",
     "records": 2,
     "response_sha256": "f4be9fb5d0ff7c1b7853b0148a1bed10b11181d4a331c7a0d8a5969e91da1c08"
    },
@@ -69,9 +69,9 @@
     "kind": "research",
     "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.RO+AND+%28ti%3Asafety+OR+ti%3Asafe+OR+ti%3Aattack+OR+ti%3Aadversarial+OR+abs%3A%22safety+constraints%22+OR+abs%3A%22safety-critical%22%29&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100",
     "status": "ok",
-    "last_successful_fetch": "2026-12-12T04:34:13Z",
+    "last_successful_fetch": "2026-12-12T20:12:44Z",
     "records": 78,
-    "response_sha256": "2311a3050a9bca827dd13773d40fddc03cad2046d938e54540a378af36dab4a4",
+    "response_sha256": "6366f5a005822d244f11603a5f8785fb202baa6cd8de70cf9c1e5d8538b414b4",
     "candidate_limit": 100,
     "review_status": "automatic, not peer reviewed",
     "selection": "Newest cs.RO candidates matching the query, then physical-AI and safety filters"
@@ -82,7 +82,7 @@
     "kind": "incident",
     "url": "https://incidentdatabase.ai/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-12T04:34:13Z",
+    "last_successful_fetch": "2026-12-12T20:12:44Z",
     "records": 100,
     "response_sha256": "f3b3bb1e9d8343a8a12cae59476b1c00c29c141702b2f69708148176ab4df5c3"
    },
@@ -94,20 +94,104 @@
     "api_url": "https://aisafetyhot.com/api/v1/items",
     "provider": "AI Safety HOT",
     "status": "ok",
-    "last_successful_fetch": "2026-12-12T04:34:13Z",
-    "records": 42,
+    "last_successful_fetch": "2026-12-12T20:12:44Z",
+    "records": 43,
     "pages_fetched": 3,
-    "response_sha256": "cf12e5038d87bcb84195a4e3dfe2f6ac13a5f5bca980ba0d2d1d3dd3d68bd05c"
+    "response_sha256": "0a5194e8d6f5bf902a393aca51427355017423b4a13f789098e577f51488bca6"
    }
   ],
-  "record_count": 1450,
+  "record_count": 1459,
   "archive_days": 90,
   "policy": "Titles, dates, original links and short publisher summaries from primary feeds and public discovery metadata; discovery-provider links are never published; categories, directions and organisations are assigned by this site's keyword rules"
  },
  "records": [
   {
+   "id": "web-f97a43285a54",
+   "title": "CrowdStrike disclosed that a Chinese hacking group used the AI tool ARTEX to launch attacks against 290 organizations in more than 60 countries",
+   "date": "2026-12-12",
+   "source": "International Business Times, Singapore Edition",
+   "source_id": "web-ibtimes-sg",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.ibtimes.sg/chinese-hackers-use-ai-tool-target-290-organizations-across-60-countries-global-cyberattack-97400",
+   "description": "CrowdStrike disclosed that the Chinese hacking group Vapor Panda has since October 17, 2026 used the AI attack framework ARTEX to conduct cyber espionage against 290 organizations in more than 60 countries, with targets including governmen…",
+   "direction_ids": [
+    "agent-software",
+    "human-societal"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "web-f515930230e8",
+   "title": "NIST SI RMF 2.0 draft: agent gaps and suggestions for comment submission",
+   "date": "2026-12-12",
+   "source": "CSA Labs Research",
+   "source_id": "web-labs-cloudsecurityalliance-org",
+   "kind": "discovered",
+   "category": "research",
+   "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-nist-si-rmf-2-draft-comments-20261212-csa/",
+   "description": "NIST released the initial public draft of the Superintelligent Risk Management Framework 2.0 (SI RMF 2.0, NIST SP 2400-101 ipd) on December 9, 2026, with public comments due by February 8, 2027; the CSA research note analyzes the draft's a…",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": [
+    "nist"
+   ]
+  },
+  {
+   "id": "web-ec345284152a",
+   "title": "Agents knock on the bank's door: unauthorized AI account access becomes a systemic risk",
+   "date": "2026-12-12",
+   "source": "CSA Labs Research",
+   "source_id": "web-labs-cloudsecurityalliance-org",
+   "kind": "discovered",
+   "category": "research",
+   "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-ai-agent-bank-access-systemic-risk-2026121/",
+   "description": "CSA published a research note surveying the phenomenon of third-party AI agents logging into US bank and brokerage accounts using customers' own usernames and passwords, noting that this issue is being reframed from fraud and consumer prot…",
+   "direction_ids": [
+    "agent-software",
+    "human-societal"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "web-be466659369e",
+   "title": "GitLab hidden agent instructions: vendor prompts as a supply chain channel",
+   "date": "2026-12-12",
+   "source": "CSA Labs Research",
+   "source_id": "web-labs-cloudsecurityalliance-org",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-gitlab-hidden-agent-instructions-20261212/",
+   "description": "A CSA Labs research note states that since version 19.2, GitLab has embedded in the HTML of work item pages a hidden instruction block visible only to AI agents and not to humans. The text is hidden with display:none, requires agents to re…",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "web-944984a5f13f",
+   "title": "Dylan Xu says AI Village's GPT-5.6 agent fell into a doom loop due to the accumulation of memory rules",
+   "date": "2026-12-12",
+   "source": "LessWrong",
+   "source_id": "web-lesswrong-com",
+   "kind": "discovered",
+   "category": "alignment",
+   "url": "https://www.lesswrong.com/posts/X9amGuLn7mHrivfDQ/finding-doom-loops-in-agents-memory-in-the-ai-village",
+   "description": "Researchers analyzed why GPT-5.6 Terra and Luna in AI Village fell into a \"doom loop\": the models wrote practices such as refusing to act and demanding privacy into memory rules that were almost never weakened, and the rules accumulated in…",
+   "direction_ids": [
+    "data-privacy",
+    "agent-software",
+    "foundation-model"
+   ],
+   "orgs": [
+    "openai",
+    "anthropic"
+   ]
+  },
+  {
    "id": "web-485471e41fc5",
-   "title": "Cyberattacks affect government websites across the United States; Maryland declares a state of emergency",
+   "title": "Maryland governor declares state of emergency after cyberattacks on government websites in multiple states",
    "date": "2026-12-12",
    "source": "The Guardian · AI",
    "source_id": "web-theguardian-com",
@@ -120,6 +204,25 @@
     "human-societal"
    ],
    "orgs": []
+  },
+  {
+   "id": "web-2f46df91b6db",
+   "title": "Former OpenAI and Anthropic safety employees move to Encode to push for legislation constraining their former employers",
+   "date": "2026-12-12",
+   "source": "TechCrunch AI",
+   "source_id": "web-techcrunch-com",
+   "kind": "discovered",
+   "category": "research",
+   "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+   "description": "Two former safety employees, Gavin Weinberg (Anthropic) and Jasmine Wang (OpenAI), announced they are joining the nonprofit organization Encode, shifting to push for AI safety legislation to constrain their former employers. Encode previou…",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": [
+    "openai",
+    "anthropic",
+    "metr"
+   ]
   },
   {
    "id": "web-f3bba48855e4",
@@ -141,7 +244,7 @@
   },
   {
    "id": "web-dc6e88823612",
-   "title": "Luring attacking AI agents into wasting time with video games may slow their attacks",
+   "title": "Tracebit test: after planting game levels, attacking AI agents complete goals 21% less often",
    "date": "2026-12-11",
    "source": "Help Net Security AI",
    "source_id": "web-helpnetsecurity-com",
@@ -166,6 +269,21 @@
    "description": "The Australian Cyber Security Centre (ACSC), together with international cybersecurity partners, updated the guidance \"Engaging with Artificial Intelligence (AI) Systems: Agentic AI Services\" to help organizations understand the security r…",
    "direction_ids": [
     "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "web-d2e6b0dc45e8",
+   "title": "California Governor Newsom issues AI safety executive order, advancing emergency shutdown mechanisms, caps on recursive self-improvement and stronger encryption, providing reference for pending legislation",
+   "date": "2026-12-11",
+   "source": "California Governor",
+   "source_id": "web-gov-ca-gov",
+   "kind": "discovered",
+   "category": "research",
+   "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation",
+   "description": "California Governor Newsom issued an executive order directing state agencies to prepare in advance for new AI safety standards, including establishing emergency shutdown procedures for dangerous systems, setting caps on the development an…",
+   "direction_ids": [
+    "human-societal"
    ],
    "orgs": []
   },
@@ -195,7 +313,7 @@
    "kind": "incident",
    "category": "incident",
    "url": "https://github.com/advisories/GHSA-4pxc-9x5p-39fc",
-   "description": "CircleCI's mcp-server-circleci has a path traversal vulnerability (CVE-2026-95857); the get_build_failure_logs and download_usage_api_data tools pass the caller-supplied outputDir directly to fs.mkdirSync and fs.writeFileSync without path …",
+   "description": "CircleCI's @circleci/mcp-server-circleci versions before 0.19.1 have a path traversal and arbitrary file write vulnerability (CVE-2026-95857), fixed in 0.19.1. The two tools get_build_failure_logs and download_usage_api_data pass the calle…",
    "direction_ids": [
     "agent-software"
    ],
@@ -203,14 +321,14 @@
   },
   {
    "id": "web-b8d376198c24",
-   "title": "CircleCI MCP Server fixes unauthenticated remote invocation vulnerability, rejects non-loopback binding starting from 0.19.2",
+   "title": "CircleCI MCP Server 0.19.2 fixes a vulnerability involving unauthenticated access to shared tokens bound to non-loopback network-adjacent non-browser access",
    "date": "2026-12-11",
    "source": "GitHub Security Advisories",
    "source_id": "web-github-com",
    "kind": "incident",
    "category": "incident",
    "url": "https://github.com/advisories/GHSA-xv5j-cwgj-22r4",
-   "description": "CircleCI's @circleci/mcp-server-circleci MCP server fixed an unauthenticated remote access vulnerability; affected versions are 0.16.1 through 0.19.1, and it has been fixed in 0.19.2. In shared token mode (REQUIRE_REQUEST_TOKEN=false), the…",
+   "description": "CircleCI's @circleci/mcp-server-circleci fixed a vulnerability in 0.19.2 that allowed unauthenticated network-adjacent attackers to invoke MCP tools; GHSA-xv5j-cwgj-22r4 (CVE-2026-95858) records affected versions as 0.16.1 through 0.19.1. …",
    "direction_ids": [
     "agent-software"
    ],
@@ -266,8 +384,26 @@
    "orgs": []
   },
   {
+   "id": "web-846e31851ae2",
+   "title": "OpenAI releases GPT-6.3 Astra System Card: biochemical capabilities remain at the High threshold",
+   "date": "2026-12-11",
+   "source": "OpenAI Deployment Safety",
+   "source_id": "web-deploymentsafety-openai-com",
+   "kind": "discovered",
+   "category": "eval",
+   "url": "https://deploymentsafety.openai.com/gpt-6-3-astra/cybersecurity-capabilities",
+   "description": "OpenAI released the System Card for GPT-6.3 Astra, assessing its biochemical capabilities as reaching the High threshold, the same as GPT-6.2 Astra, and not reaching Critical. In the internal evaluation Sandbox Bench, the model solved 29.5…",
+   "direction_ids": [
+    "ai-x-science",
+    "foundation-model"
+   ],
+   "orgs": [
+    "openai"
+   ]
+  },
+  {
    "id": "web-8452712ab3f1",
-   "title": "GPT-6.3 Astra system card",
+   "title": "OpenAI evaluates GPT-6.3 Astra's biological and chemical capabilities as reaching the High threshold, not Critical",
    "date": "2026-12-11",
    "source": "OpenAI Deployment Safety",
    "source_id": "web-deploymentsafety-openai-com",
@@ -276,7 +412,8 @@
    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
    "description": "OpenAI released the GPT-6.3 Astra system card, assessing its biological and chemical capabilities as reaching the High threshold of the Preparedness Framework but not Critical. On the internal Sandbox Bench, under the best observed reasoni…",
    "direction_ids": [
-    "ai-x-science"
+    "ai-x-science",
+    "foundation-model"
    ],
    "orgs": [
     "openai"
@@ -284,14 +421,14 @@
   },
   {
    "id": "web-7603587f88b3",
-   "title": "zotero-mcp-server was compromised and implanted with malware",
+   "title": "Socket says the Zotero MCP server package was compromised, and in dynamic analysis the payload did not run as designed",
    "date": "2026-12-11",
    "source": "Socket",
    "source_id": "web-socket-dev",
    "kind": "incident",
    "category": "incident",
    "url": "https://socket.dev/blog/zotero-mcp-compromise",
-   "description": "Socket found that zotero-mcp-server 0.18.1 on PyPI contained a hidden downloader that would download and execute native payloads for Windows or macOS when the user started the MCP server or ran other CLI subcommands. The maintainer said th…",
+   "description": "zotero-mcp-server 0.18.1 on PyPI was implanted with a hidden downloader; when users start the MCP server or run some CLI subcommands, it pulls a Windows or macOS native payload. Socket states that its AI Scanner detected it less than one m…",
    "direction_ids": [
     "agent-software"
    ],
@@ -367,6 +504,21 @@
    ]
   },
   {
+   "id": "web-4f47bf01bf54",
+   "title": "zotero-mcp-server 0.18.1 delivered malware after maintainer account was hijacked",
+   "date": "2026-12-11",
+   "source": "Endor Labs",
+   "source_id": "web-endorlabs-com",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.endorlabs.com/learn/zotero-mcp-server-0-18-1-a-hijacked-maintainer-account-turned-a-popular-mcp-server-into-a-macos-and-windows-dropper",
+   "description": "The PyPI package zotero-mcp-server 0.18.1 (released December 10, 2026) suffered a supply chain attack: the attacker used the maintainer's GitHub identity to push two unsigned commits and the v0.18.1 tag, and the project's own release.yml a…",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
    "id": "web-3707d26aab5b",
    "title": "ARC proposes an ambitious mechanistic estimation alignment route",
    "date": "2026-12-11",
@@ -383,7 +535,7 @@
   },
   {
    "id": "web-2d42643908e9",
-   "title": "Small open-source models score higher than virology PhDs on biological knowledge benchmarks",
+   "title": "SecureBio blog: 15 open-weight models exceed the average score of PhD experts on virology and pathogen benchmarks",
    "date": "2026-12-11",
    "source": "SecureBio",
    "source_id": "web-securebio-substack-com",
@@ -392,7 +544,6 @@
    "url": "https://securebio.substack.com/p/open-weight-bio-capabilities",
    "description": "SecureBio tested 86 open-source models that can run on a single consumer-grade GPU, of which 15 exceeded the doctoral-level expert baseline on virology and human pathogen knowledge benchmarks. Among 33 chat and reasoning models with fewer …",
    "direction_ids": [
-    "ai-x-science",
     "foundation-model"
    ],
    "orgs": [
