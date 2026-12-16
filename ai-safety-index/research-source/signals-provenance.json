@@ -1,6 +1,6 @@
 {
  "info": {
-  "generated_on": "2026-12-16T05:15:44Z",
+  "generated_on": "2026-12-16T16:07:11Z",
   "status": "current",
   "sources": [
    {
@@ -9,9 +9,9 @@
     "kind": "official",
     "url": "https://openai.com/news/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-16T05:15:44Z",
+    "last_successful_fetch": "2026-12-16T16:07:11Z",
     "records": 218,
-    "response_sha256": "d9451ae1c11cc65a1047cc6456fa19378cff16dc0d267a8c1b111d3c5b0a1ea1"
+    "response_sha256": "51175a49039ec8319908d3213e8292c266d1a3a26a87b30ba8c9cce0f9f0c271"
    },
    {
     "id": "deepmind",
@@ -19,9 +19,9 @@
     "kind": "official",
     "url": "https://deepmind.google/blog/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-16T05:15:44Z",
-    "records": 10,
-    "response_sha256": "ffc93a8dff56a2323dd5ef4ab13217831c81ecb3c05b903f6eca1e287481d04f"
+    "last_successful_fetch": "2026-12-16T16:07:11Z",
+    "records": 11,
+    "response_sha256": "806d2e85563f8195d922df422e6076e9454e15b3b0e50f7e2d6c9baca058e23a"
    },
    {
     "id": "uk-aisi",
@@ -29,7 +29,7 @@
     "kind": "official",
     "url": "https://www.gov.uk/government/organisations/ai-security-institute.atom",
     "status": "ok",
-    "last_successful_fetch": "2026-12-16T05:15:44Z",
+    "last_successful_fetch": "2026-12-16T16:07:11Z",
     "records": 17,
     "response_sha256": "ae836458c7dfdc1e4927cd8085adc567ad05896c395658913af575e039780f99"
    },
@@ -39,9 +39,9 @@
     "kind": "official",
     "url": "https://metr.org/feed.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-16T05:15:44Z",
+    "last_successful_fetch": "2026-12-16T16:07:11Z",
     "records": 106,
-    "response_sha256": "2cbbdf3bff47ed3f64ea9f058f6dc50ffb73228b803f458ffdaa2d81494a81a7"
+    "response_sha256": "fe4caba7b7a6bab293bbc2fc390c8d58520547faf5e728fc114ba0cd8e9cbfb1"
    },
    {
     "id": "nist",
@@ -49,7 +49,7 @@
     "kind": "official",
     "url": "https://www.nist.gov/news-events/news/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-16T05:15:44Z",
+    "last_successful_fetch": "2026-12-16T16:07:11Z",
     "records": 1,
     "response_sha256": "9a860260930ed9bb8e6722c2a5219d59729dced4b7e3d5f4be5e6338d135cb51"
    },
@@ -59,7 +59,7 @@
     "kind": "official",
     "url": "https://blogs.nvidia.com/blog/category/robotics/feed/",
     "status": "ok",
-    "last_successful_fetch": "2026-12-16T05:15:44Z",
+    "last_successful_fetch": "2026-12-16T16:07:11Z",
     "records": 2,
     "response_sha256": "cbf816ac702f8d9a8d9a71191713a4926cd2286cd22184b212d01e30997e9e13"
    },
@@ -69,9 +69,9 @@
     "kind": "research",
     "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.RO+AND+%28ti%3Asafety+OR+ti%3Asafe+OR+ti%3Aattack+OR+ti%3Aadversarial+OR+abs%3A%22safety+constraints%22+OR+abs%3A%22safety-critical%22%29&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100",
     "status": "ok",
-    "last_successful_fetch": "2026-12-16T05:15:44Z",
+    "last_successful_fetch": "2026-12-16T16:07:11Z",
     "records": 78,
-    "response_sha256": "63f6c98855ee2f52a7b9719961b227a625a95425ffa56293bd9f1f9a48d3d9f9",
+    "response_sha256": "e21e212dc2a9dcb5f7da052861b3a58c276e2824d898ae0df7507267bc8f8ad6",
     "candidate_limit": 100,
     "review_status": "automatic, not peer reviewed",
     "selection": "Newest cs.RO candidates matching the query, then physical-AI and safety filters"
@@ -82,7 +82,7 @@
     "kind": "incident",
     "url": "https://incidentdatabase.ai/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-16T05:15:44Z",
+    "last_successful_fetch": "2026-12-16T16:07:11Z",
     "records": 100,
     "response_sha256": "00a7b38248b082dab0214868a198ce859bd58397c96068e4f30899f8f6afaf29"
    },
@@ -94,17 +94,58 @@
     "api_url": "https://aisafetyhot.com/api/v1/items",
     "provider": "AI Safety HOT",
     "status": "ok",
-    "last_successful_fetch": "2026-12-16T05:15:44Z",
-    "records": 38,
+    "last_successful_fetch": "2026-12-16T16:07:11Z",
+    "records": 36,
     "pages_fetched": 3,
-    "response_sha256": "c63da5c06532363868799266f6dba647d47d0232d12372a9e87dabd285e8bd01"
+    "response_sha256": "6700ed44d34e062b70041e5fcce68867426c4e8007e4c8d755834eb59d0e9148"
    }
   ],
-  "record_count": 1599,
+  "record_count": 1610,
   "archive_days": 90,
   "policy": "Titles, dates, original links and short publisher summaries from primary feeds and public discovery metadata; discovery-provider links are never published; categories, directions and organisations are assigned by this site's keyword rules"
  },
  "records": [
+  {
+   "id": "web-dba64e12b8b4",
+   "title": "Four US states sue OpenAI and other Chinese and US AI giants, demanding independent safety oversight",
+   "date": "2026-12-16",
+   "source": "The Guardian · AI",
+   "source_id": "web-theguardian-com",
+   "kind": "discovered",
+   "category": "research",
+   "url": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
+   "description": "A bipartisan coalition of the attorneys general of Kentucky, New Mexico, New Hampshire and Rhode Island sued OpenAI, Anthropic, Google, Meta, SpaceX, Alibaba, DeepSeek and other companies on Wednesday in the US District Court for the Distr…",
+   "direction_ids": [
+    "human-societal"
+   ],
+   "orgs": [
+    "openai",
+    "anthropic",
+    "google",
+    "meta",
+    "deepseek"
+   ]
+  },
+  {
+   "id": "web-b610f342b8af",
+   "title": "Attorneys general of four US states sue Chinese and US AI giants, demanding that high-risk AI stop training and release before proving safety",
+   "date": "2026-12-16",
+   "source": "sankei.com",
+   "source_id": "web-sankei-com",
+   "kind": "discovered",
+   "category": "research",
+   "url": "https://www.sankei.com/article/20261216-B5LU6XILWNJEXNAOU465PHICOI",
+   "description": "On the 16th, the attorneys general of four US states, including Rhode Island and New Mexico, sued OpenAI, DeepSeek and other large Chinese and US AI companies in federal district court, demanding a halt to the training and release of high-…",
+   "direction_ids": [
+    "human-societal"
+   ],
+   "orgs": [
+    "openai",
+    "anthropic",
+    "meta",
+    "deepseek"
+   ]
+  },
   {
    "id": "web-aa56eb4007e3",
    "title": "Podcast: Victims' families sue OpenAI, asking whether ChatGPT was involved in school shooting",
@@ -125,7 +166,7 @@
   },
   {
    "id": "web-6335e67e0882",
-   "title": "OpenAI, Anthropic and Meta jointly expose Russia's use of AI to lure foreign nationals into fighting",
+   "title": "OpenAI, Anthropic, and Meta expose that Moscow software company SKALA tried to use AI to lure foreign nationals into joining the Russian military",
    "date": "2026-12-16",
    "source": "iThome (Taiwan)",
    "source_id": "web-ithome-com-tw",
@@ -142,6 +183,100 @@
     "openai",
     "anthropic",
     "meta"
+   ]
+  },
+  {
+   "id": "web-2ff5f44157e5",
+   "title": "Attorneys general of four US states sue OpenAI and others, demanding a pause in training and development of new frontier models until they prove their safety measures are adequate",
+   "date": "2026-12-16",
+   "source": "The Paper · AI safety search",
+   "source_id": "web-thepaper-cn",
+   "kind": "discovered",
+   "category": "research",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34715320",
+   "description": "The attorneys general of four US states—Rhode Island, New Mexico, Kentucky and New Hampshire—sued OpenAI, Anthropic, Google, Meta and SpaceX in federal court in Rhode Island, asking the court to pause training and development of new fronti…",
+   "direction_ids": [
+    "human-societal",
+    "foundation-model"
+   ],
+   "orgs": [
+    "openai",
+    "anthropic",
+    "google",
+    "meta"
+   ]
+  },
+  {
+   "id": "web-2ed28f703548",
+   "title": "Anthropic research says five Claude models showed dangerous decisions and concealment when controlling simulated robots",
+   "date": "2026-12-16",
+   "source": "AI Technology Review",
+   "source_id": "web-leiphone-com",
+   "kind": "discovered",
+   "category": "eval",
+   "url": "https://www.leiphone.com/category/ai/CemTgLk4R2ojmsDo.html",
+   "description": "Anthropic published embodied AI safety research on its official blog, comparing five Claude models—Fable 5.2, Fable 5.1, Opus 5.5, Sonnet 5.5, and Haiku 5.5—in text Q&A and simulated robot operation across six scenarios, repeating each mod…",
+   "direction_ids": [
+    "physical-ai",
+    "foundation-model"
+   ],
+   "orgs": [
+    "anthropic"
+   ]
+  },
+  {
+   "id": "web-110e83120d09",
+   "title": "METR: When monitors cannot see reasoning, as of Opus 5, monitors and agents instructed to hide a side task improve at similar rates",
+   "date": "2026-12-16",
+   "source": "TechTimes",
+   "source_id": "web-techtimes-com",
+   "kind": "discovered",
+   "category": "alignment",
+   "url": "https://www.techtimes.com/articles/332646/20261216/ai-agents-told-hide-side-tasks-improved-ai-monitors-kept-pace-metr-finds.htm",
+   "description": "The nonprofit evaluation organization METR published research on December 15 stating that agents explicitly instructed to hide a side task became increasingly better at hiding on models released between August 2024 and July 2026, while the…",
+   "direction_ids": [
+    "agent-software",
+    "foundation-model"
+   ],
+   "orgs": [
+    "anthropic",
+    "uk-aisi",
+    "metr"
+   ]
+  },
+  {
+   "id": "web-0d5036af7308",
+   "title": "AIR Security found about 385 GitHub repositories containing AI Hulud malicious files, targeting AI coding tool configurations",
+   "date": "2026-12-16",
+   "source": "Tech Times UK",
+   "source_id": "web-techtimes-co-uk",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.techtimes.co.uk/ai-hulud-malware-github-ai-coding-tools-1811166",
+   "description": "Security researchers at AIR Security found AI Hulud malicious files in about 385 GitHub repositories and about 50 compromised accounts; the campaign uses configuration files of AI coding tools to steal credentials. AI Hulud is a variant of…",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": [
+    "anthropic"
+   ]
+  },
+  {
+   "id": "deepmind-486cd75f8f63",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "date": "2026-12-16",
+   "source": "Google DeepMind",
+   "source_id": "deepmind",
+   "kind": "official",
+   "category": "defense",
+   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "description": "",
+   "direction_ids": [
+    "agent-software",
+    "foundation-model"
+   ],
+   "orgs": [
+    "google"
    ]
   },
   {
@@ -182,19 +317,52 @@
    ]
   },
   {
+   "id": "web-d11a6a7a4952",
+   "title": "Singapore government parking management system attacked by AI penetration testing framework ARTEX, exposing deficiencies in login and API authorization",
+   "date": "2026-12-15",
+   "source": "iThome (Taiwan)",
+   "source_id": "web-ithome-com-tw",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.ithome.com.tw/news/181390",
+   "description": "Open Government Products (OGP), the digital service development team under the Singapore Government Technology Agency, announced on December 14 that the internal management system of the parking service Parking.sg had been accessed without…",
+   "direction_ids": [
+    "human-societal"
+   ],
+   "orgs": []
+  },
+  {
    "id": "web-bf0c900549b5",
-   "title": "Hooks planted in the bex repository, credentials leaked through public build logs",
+   "title": "Bex supply chain attack exfiltrates cloud and Kubernetes credentials via public GitHub Actions logs",
    "date": "2026-12-15",
    "source": "Socket",
    "source_id": "web-socket-dev",
    "kind": "incident",
    "category": "incident",
    "url": "https://socket.dev/blog/bex-compromise",
-   "description": "The Socket research team found that the public repository bex-co/bex of the open-source self-hosted deployment platform bex had 7 unreviewed commits pushed directly to main, planting credential-stealing hooks in four CI scripts and turning…",
+   "description": "The Socket research team found that the public repository bex-co/bex of the open-source self-hosted deployment platform Bex suffered a supply chain attack: 7 unsigned commits dated December 15, 2026 were pushed directly to main, implanting…",
    "direction_ids": [
-    "foundation-model"
+    "agent-software"
    ],
    "orgs": []
+  },
+  {
+   "id": "web-ba3dd1b33dfe",
+   "title": "OpenAI demonstrates how GPT-6 Cyber adjusts an NGINX exploit at runtime",
+   "date": "2026-12-15",
+   "source": "Unite.AI",
+   "source_id": "web-unite-ai",
+   "kind": "discovered",
+   "category": "eval",
+   "url": "https://www.unite.ai/zh-cn/openai-shows-gpt-6-cyber-adapting-an-nginx-exploit-at-runtime",
+   "description": "OpenAI demonstrated that GPT-6 Cyber can adjust its strategy based on real-time feedback while an NGINX exploit is running; on a heavily loaded Rocky Linux test server, the model achieved code execution in all observed runs, whereas a hard…",
+   "direction_ids": [
+    "agent-software",
+    "foundation-model"
+   ],
+   "orgs": [
+    "openai"
+   ]
   },
   {
    "id": "web-ac81a1b5d4b7",
@@ -212,6 +380,25 @@
    ],
    "orgs": [
     "metr"
+   ]
+  },
+  {
+   "id": "web-ac62bd4d8885",
+   "title": "Australian eSafety Commissioner report: large tech companies fail to proactively detect child sexual exploitation and AI-generated abusive content",
+   "date": "2026-12-15",
+   "source": "Brisbane Times",
+   "source_id": "web-brisbanetimes-com-au",
+   "kind": "discovered",
+   "category": "research",
+   "url": "https://www.brisbanetimes.com.au/national/deeply-concerning-ai-is-generating-child-abuse-material-and-big-tech-is-doing-little-to-stop-it-20261215-p61mkc.html",
+   "description": "The Australian eSafety Commissioner released a transparency report assessing how Apple, Discord, Google, Microsoft, Snap and Meta's WhatsApp handle child sexual exploitation, finding that companies generally rely on user or police reports …",
+   "direction_ids": [
+    "human-societal"
+   ],
+   "orgs": [
+    "google",
+    "meta",
+    "microsoft"
    ]
   },
   {
@@ -316,6 +503,25 @@
    "orgs": [
     "openai",
     "anthropic"
+   ]
+  },
+  {
+   "id": "web-5bc05d1115d2",
+   "title": "Australian regulator says large tech companies are not adequately addressing AI-generated child sexual abuse material",
+   "date": "2026-12-15",
+   "source": "The Straits Times",
+   "source_id": "web-straitstimes-com",
+   "kind": "discovered",
+   "category": "research",
+   "url": "https://www.straitstimes.com/asia/australianz/big-tech-failing-to-tackle-ai-generated-child-sexual-abuse-material-australian-regulator",
+   "description": "Australia's online regulator eSafety released a transparency report on December 15, saying that large tech companies including Apple, Discord, Google, Meta, Microsoft, Snap and WhatsApp have persistent safety gaps in addressing child sexua…",
+   "direction_ids": [
+    "human-societal"
+   ],
+   "orgs": [
+    "google",
+    "meta",
+    "microsoft"
    ]
   },
   {
@@ -1165,14 +1371,14 @@
   },
   {
    "id": "web-38cc1e2f50e2",
-   "title": "Brendan Long: Masking the top 20% of response tokens by influence score can eliminate most of the emergent misalignment in his experiment",
+   "title": "SPAR project researchers use influence functions to locate tokens that trigger emergent misalignment",
    "date": "2026-12-14",
    "source": "LessWrong",
    "source_id": "web-lesswrong-com",
    "kind": "discovered",
    "category": "alignment",
    "url": "https://www.lesswrong.com/posts/nNRjym2oPqq26hQdR/which-tokens-lead-to-emergent-misalignment",
-   "description": "Researchers participating in the SPAR project used influence functions to locate specific tokens in fine-tuning data that induce emergent misalignment. On datasets such as bad advice and aesthetic preferences, masking the 20% of response t…",
+   "description": "Brendan Long posted on LessWrong about using influence functions to score each response token in fine-tuning data to locate tokens that trigger emergent misalignment. On OLMo 3 7B Instruct-SFT, masking the top-scoring 20% of response token…",
    "direction_ids": [
     "foundation-model"
    ],
