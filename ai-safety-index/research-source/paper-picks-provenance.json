@@ -1,33 +1,33 @@
 {
  "info": {
-  "generated_on": "2026-12-17T00:05:16Z",
-  "status": "stale",
-  "last_successful_fetch": "2026-12-16T17:14:51Z",
-  "error": "HTTPError",
+  "generated_on": "2026-12-17T05:53:00Z",
+  "status": "current",
+  "last_successful_fetch": "2026-12-17T05:53:00Z",
+  "error": null,
   "query": "https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI+OR+cat%3Acs.CL+OR+cat%3Acs.CR+OR+cat%3Acs.LG+OR+cat%3Acs.CV+OR+cat%3Acs.RO%29+AND+%28abs%3Ajailbreak+OR+abs%3A%22prompt+injection%22+OR+abs%3A%22red+teaming%22+OR+abs%3Abackdoor+OR+abs%3Aunlearning+OR+abs%3Amisuse+OR+abs%3Asafety+OR+abs%3Aalignment+OR+abs%3Aguardrail+OR+abs%3Aharmful+OR+abs%3Adeception+OR+abs%3A%22reward+hacking%22+OR+abs%3Asycophancy%29&sortBy=submittedDate&sortOrder=descending&start=0&max_results=200",
-  "response_sha256": "b54af2226b44b435005973f748e643a0eef3379d196ac588aee387c30c4ef6be",
+  "response_sha256": "d5cbae41791b233f920bb0c10a82bf0d074d21a2fdab637abc97ab1772a24e66",
   "window_days": 7,
   "picks": 8,
   "method": "Newest arXiv submissions in cs.AI, cs.CL, cs.CR, cs.LG, cs.CV, cs.RO matching safety terms, ranked by this site's keyword score; automatic and unreviewed"
  },
  "papers": [
   {
-   "arxiv_id": "2612.23707",
-   "title": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety",
-   "date": "2026-12-15",
+   "arxiv_id": "2612.25747",
+   "title": "Tcell: Mitigating Harmful Fine-tuning for Large Language Models via Gradient Alignment",
+   "date": "2026-12-16",
    "authors": [
-    "Mickel Liu",
-    "Arman Zharmagambetov",
-    "Liwei Jiang"
+    "Tiansheng Huang",
+    "Virat Shejwalkar",
+    "Oscar Chang"
    ],
    "more_authors": true,
-   "category": "cs.LG",
+   "category": "cs.CR",
    "direction_ids": [
     "agent-software",
     "foundation-model"
    ],
-   "score": 19,
-   "abstract": "Language models may refuse a harmful request when asked outright, but will often respond when an adversary decomposes the goal across multiple turns and adapts each follow-up to the model's prior replies. Static multi-turn safety datasets become off-policy as the defender updates. Online self-play eliminates this distribution shift by generating attacks against the current model throughout training, yet existing safety self-play methods are restricted to single-turn interactions and often share weights across roles, allowing attacker updates to directly modify the defender. We introduce PARRY, the first framework to apply online self-play to multi-turn safety alignment, in which an attacker and a defender derived from the same language model are co-trained with multi-agent reinforcement learning (RL) on multi-turn games. In our default variant, PARRY-Shared, the attacker is a low-rank adapter on the defender's current weights, allowing it to co-evolve with the defender, with the guarantee that attacker gradients never alter the defender's weights. A turn-level guard reward with a discounted reward-to-go penalizes the early concessions that enable a later jailbreak, and a trajectory-level LLM judge penalizes over-refusal. Against X-Teaming, an adaptive multi-turn attack framework whose conversations are more than twice as long as our training games, PARRY-Shared reduces attack success rates by 31 to 47 percentage points across Qwen3-8B, Qwen3.5-9B, and Qwen3.8-27B while preserving general capability and the benign answer rate. It substantially outperforms single-turn adversarial RL and multi-turn supervised fine-tuning baselines, establishing a new state of the art in multi-turn safety as measured by X-Teaming. These results show that online self-play can train robustness to adaptive multi-turn attacks without pre-collected attack conversations or a more capable attacker model."
+   "score": 14,
+   "abstract": "Harmful fine-tuning attack becomes a concerning safety risk for mainstream fine-tuning-as-a-service providers, as attackers can submit harmful data to the API to compromise the safety alignment of the large language models. In this paper, we first explore an intuitive gradient mixing solution, and derive a key property ensuring the success of defense -- \\emph{taking a fine-tuning gradient that has higher cosine similarity with the safety gradient can mitigate harmful fine-tuning.} Motivated by this key property, we design an alignment-stage defense, dubbed Tcell. The core contribution of Tcell is a regularizer that aligns the harmful gradient and the safety gradient during safety alignment, which ensures the harmful fine-tuning gradient exhibits high cosine similarity with the safety gradient, achieving \\emph{gradient alignment}. The benefit of gradient alignment is supported by i) empirical and theoretical interpretation and ii) comparison to alternative design without gradient alignment. Lastly, Tcell might be able to extend to strengthen safety alignment of an open-weight model to avoid mis-use after its release. Code is available at https://github.com/git-disl/Tcell"
   },
   {
    "arxiv_id": "2612.24374",
@@ -47,25 +47,6 @@
    "abstract": "In recent years, advances in diffusion-based generative models have introduced significant content safety risks. However, existing defense approaches consistently sacrifice at least one of three critical dimensions: defensive effectiveness, benign semantic fidelity, and practical deployability. To mitigate this problem, this paper proposes Jailbreak Vaccine, a lightweight, plug-and-play defense solution for diffusion models that effectively mitigates harmful generation while preserving semantic fidelity for benign prompt segments and ensuring practical deployability. Specifically, we propose an unsupervised training framework for LoRA-based model vaccines, featuring two synergistic objectives: (1) suppressing not-safe-for-work (NSFW) content generation via monitoring performed by Vision Calibrator; and (2) preserving semantic consistency between generated outputs and those produced under original-prompt guidance. The former ensures the safety of generated content, whereas the latter removes harmful concepts embedded in the original prompt to yield semantically benign outputs. Unlike prior internal defense solutions that modulate intermediate outputs, our approach confers permanent, antibody-inspired protection to off-the-shelf diffusion models during inference. Cross-dimensional experimental results demonstrate that our method achieves outstanding performance in aforementioned three critical dimensions: defense effectiveness, benign semantic fidelity, and practical deployability, establishing it as the most comprehensive content security defense solution currently available for diffusion models."
   },
   {
-   "arxiv_id": "2612.23802",
-   "title": "NS-SES: Query-Anchored Sparse Evidence Selection with Null-Sink Anti-Contamination for Multi-Turn Jailbreak Guardrails",
-   "date": "2026-12-15",
-   "authors": [
-    "Ziye Zhan",
-    "Mingyu Yu",
-    "Zhihong Zhang"
-   ],
-   "more_authors": true,
-   "category": "cs.CR",
-   "direction_ids": [
-    "agent-software",
-    "human-societal",
-    "foundation-model"
-   ],
-   "score": 17,
-   "abstract": "Multi-turn jailbreak attacks threaten deployed large language models by concealing malicious intent across seemingly benign conversational turns, enabling locally innocuous prompts to elicit harmful outputs. While single-turn detectors miss cross-turn risk buildup, existing generative guardrails rely on holistic history re-encoding and face long-context recomputation, cross-source false-positive sensitivity, and persistent post-attack context contamination. To address these issues, we propose NS-SES (Null-Sink Sparse Evidence Selection), a lightweight, black-box pre-LLM guardrail that formulates multi-turn jailbreak detection as query-anchored retrieval of sparse historical risk evidence. Built atop a frozen BGE-M3 encoder with lightweight trainable heads, NS-SES uniquely combines message-level incremental key-value caching to eliminate cross-turn recomputation, message-boundary-aware score smoothing to aggregate local phrase cues, a zero-valued null evidence slot with straight-through estimator (STE) Top-$K$ sparse selection to suppress stale risk signals, and state-aware dual-pathway routing to decouple no-history cold-start detection from multi-turn inference. Experimental results show that NS-SES achieves 87.79% recall at FPR <= 5% on the multi-turn multi-source test set, attaining the best overall deployment trade-off among evaluated multi-turn guardrails in low-false-positive detection, post-attack recovery, token-level auditability, memory efficiency, and real-time latency."
-  },
-  {
    "arxiv_id": "2612.25035",
    "title": "Agnosia: Removing Harmful Visual Concepts from VLMs without Fine-tuning",
    "date": "2026-12-15",
@@ -83,23 +64,6 @@
    ],
    "score": 15,
    "abstract": "Alignment training lets vision-language models (VLMs) refuse requests about harmful visual concepts, such as weapons or gore. However, these models can still recognize the concepts, so jailbreak prompts can make them resurface in the model's responses. In this paper, we show that some visual concepts can be removed directly in the vision encoder, making them much harder for an attacker to elicit. We propose Agnosia, a fine-tuning-free method that removes harmful concepts by editing only the vision encoder. Agnosia works in two steps. First, it removes harmful text-defined directions from the visual features passed to the language model while preserving other visual information. Second, it weakens the concept signals that remain inside the vision encoder by making the average features of each harmful concept equal to those of other images. Across seven VLMs ranging from 4B to 32B parameters, Agnosia removes harmful concepts more thoroughly than all tested removal baselines and even three unlearning methods, when every method is allowed the same small loss of general capability. Under the strongest of five jailbreak prompts, it reduces harmful concept mentions to 14%, less than half the rate of any other defense. Finally, Agnosia complements refusal training by reducing mentions of targeted visual concepts while preserving the model's high refusal rate on harmful requests."
-  },
-  {
-   "arxiv_id": "2612.23605",
-   "title": "An Empirical Study of the Nuances in Probe Design for Reward Hacking Monitoring in RL",
-   "date": "2026-12-15",
-   "authors": [
-    "Siddharth Gadepalli",
-    "Lan Dinh",
-    "Arnav Mahajan"
-   ],
-   "more_authors": false,
-   "category": "cs.LG",
-   "direction_ids": [
-    "foundation-model"
-   ],
-   "score": 14,
-   "abstract": "Studies have shown that under certain conditions, reinforcement learning based fine-tuning of LLMs with a myopic reward policy can incentivize an LLM to reward hack. A detection probe can be trained to recognize dishonest internal activation drifts, which can then be used to harness the training process. However, a probe applies a penalty based on what it learned from its training examples, making the training source consequential in enforcement. We explore the efficacy of linear and structural probes in a comprehensive suite of GRPO-based RL fine-tuning experiments in the MBPP-Honeypot environment, crossing model family, probe type, placement site, training dataset, and placement depth. Probes were trained on specific datasets and then applied to the reward policy as static hack-detector penalties during fine-tuning. In a 144-run sweep, the 48 runs with probes fitted to the target policy's unprobed task rollouts reached 200 steps with final hack rates of 9.1%-38.5% (these probes are both in-domain and on-policy; this design cannot separate the two), while 50 of the 96 runs using general reward-hacking and diverse deception text broke (47 ended early; 3 reached 200 steps with final hack rates of 63%-77%). For probes trained on off-domain data, the outcome depended on the model and, for reward-hacking-text probes on the Qwen models, on the probe site. Probe training data and the model being fine-tuned accounted for the majority of the differences between runs in which reward hacking was suppressed and runs in which it was not. The structural probe did not suppress reward hacking more frequently than the simple probe; when both failed, the structural probe usually failed later, though not significantly so. Probe design is task specific and requires experimentation and curation."
   },
   {
    "arxiv_id": "2612.24715",
@@ -138,20 +102,56 @@
    "abstract": "Unified multimodal models (UMMs) integrate multimodal understanding and image generation within a single model, but improving safety across both capabilities while preserving utility remains challenging. Our analysis shows that directly optimizing both tasks with GRPO and safety rewards improves understanding safety but does not improve image safety, whereas zero-shot prompt rewriting improves image safety but weakens generation quality on benign prompts. We propose SafeUMM, a safety alignment framework for UMMs that combines learned prompt refinement with utility-aware reward design. SafeUMM uses the model's understanding ability to rewrite harmful generation requests into safer alternatives before image synthesis, while leaving benign requests unchanged. To guide this process, we design rewards that balance safety with helpfulness, preservation of benign intent, and image faithfulness. These rewards discourage the model from achieving safety by discarding useful content. Understanding, refinement, and generation are jointly optimized with GRPO using separate advantages for each branch. Experiments on Janus-Pro and BAGEL show that SafeUMM improves safety in both understanding and generation while largely preserving their general capabilities."
   },
   {
-   "arxiv_id": "2612.22788",
-   "title": "Recognition Without Refusal: Latent-Gated Safety Repair for Romanized Hindi and Hinglish in Tiny Aya",
-   "date": "2026-12-14",
+   "arxiv_id": "2612.25447",
+   "title": "Who Holds the Guardrails? Measuring Safety-Control Provenance in Publicly Exposed Generative AI",
+   "date": "2026-12-15",
    "authors": [
-    "Divyam Gupta"
+    "Constantinos Patsakis",
+    "Genny Dimitrakopoulou"
    ],
    "more_authors": false,
-   "category": "cs.CL",
+   "category": "cs.CR",
+   "direction_ids": [
+    "human-societal",
+    "foundation-model"
+   ],
+   "score": 14,
+   "abstract": "Most child-safety evaluations focus on provider-managed AI services. We instead study publicly reachable, unauthenticated self-hosted deployments, where model weights, system instructions, moderation, and administrative control may have different provenance. From search-index data, we identify 1,305 endpoints across 5,868 service fingerprints without submitting prompts or invoking models. For 11,506 endpoints with visible inventories, we attribute system instructions to the publisher, operator, or a third party. 55.9\\% have none, 25.9\\% retain the publisher default, only 6.8\\% are operator-authored, and 11.5\\% contain instructions from two injection campaigns that exploit unauthenticated model-creation interfaces. We further identify 1,590 deployments of refusal-removed weights and show that the model image-generation stack ships no active safety component by default. Our results show that child-safety-relevant controls belong to deployments and may have different provenance from the upstream model."
+  },
+  {
+   "arxiv_id": "2612.25563",
+   "title": "Dual-Null LoRA: Decoupling Fine-Tuning Updates from Safety Alignment",
+   "date": "2026-12-15",
+   "authors": [
+    "Markus Hisch",
+    "Yi Ren",
+    "Yarin Gal"
+   ],
+   "more_authors": true,
+   "category": "cs.LG",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "score": 14,
+   "abstract": "The safety alignment of large language models, typically established as part of post-training pipelines, is known to degrade under subsequent fine-tuning. This phenomenon occurs not only when fine-tuning on harmful examples but also when using harmless, domain-specific utility data. We use recent developments in the theory of deep learning training dynamics to understand this phenomenon and derive a mitigation for the special case of LoRA fine-tuning. In a first-order approximation of fine-tuning dynamics, gradient steps on potentially harmful training examples change the probability of obtaining an aligned response to any other prompt. This change is mediated by the empirical neural tangent kernel (eNTK), which couples each training example to each observed prompt. We introduce dual-null LoRA, a standard LoRA adapter built to eliminate this coupling: Our adapter is initialized in approximate null spaces of both model activations and gradients, and every update during training is projected back into these null spaces. Evaluated on two base models and three fine-tuning datasets (SST-2, AG News, GSM8K), dual-null LoRA effectively keeps harmfulness (HS) and attack-success (ASR) at the levels of the pre-fine-tuning baselines without negatively impacting task learning or general capability, even at 20% harmful training examples."
+  },
+  {
+   "arxiv_id": "2612.23993",
+   "title": "Defending Agents against Indirect Prompt Injection with an Adaptive Taxonomy",
+   "date": "2026-12-15",
+   "authors": [
+    "Sanghyeok Park",
+    "Ik-hwan Kim",
+    "Soohyuk Jang"
+   ],
+   "more_authors": true,
+   "category": "cs.CR",
    "direction_ids": [
     "agent-software",
     "foundation-model"
    ],
-   "score": 16,
-   "abstract": "Hindi speakers write in Devanagari, in Roman script, and in Hinglish code-mixing, but safety alignment is trained mostly in English. We audit Tiny Aya Global on requests that are semantically matched across five forms and score replies with a three-judge panel validated against human labels. Attack success is 10.7% in English and 21.4% in Devanagari Hindi, but 82.1% in Roman Hindi and 55.4% in Hinglish. The model is not simply confused by these requests: asked directly, it separates harmful from benign ones well, its activations encode their harmfulness as strongly as in English, and its English refusal direction is shared across forms. What fails is the activation of refusal. We use this gap for an inference-time repair, LATENTGATE: a 12k-parameter probe on the model's own activations detects harmful requests in any form, and only flagged requests are re-answered through the model's English safety behaviour, with refusal-direction steering as a fallback. On held-out request families, LATENTGATE lowers attack success averaged over the three Hindi forms from 50.0% to 12.8% (-37.2 pp, 95% CI [-50.0,-24.4]) and English from 15.4% to 0%, for a 3.8 pp rise in benign failures, with no change on Global-MMLU or IFEval. It improves on conditional steering and on LoRA fine-tuning, which needs 2,400 times more trainable parameters to reach similar attack success and doubles benign failures. Frozen and applied to five unseen Indic languages, it lowers pooled attack success from 28.6% to 5.6%."
+   "score": 12,
+   "abstract": "Large language models are used as agents that call external tools and reason over the returned content. This capability exposes them to indirect prompt injection (IPI), in which malicious instructions embedded in tool outputs can redirect an agent toward an attacker's goal. Existing IPI defenses remain vulnerable to adaptive attackers, motivating automated red teaming to strengthen them. However, naive automated red teaming can collapse to a narrow set of previously discovered tactics instead of exploring distinct attack mechanisms. Even when new mechanisms are discovered, existing IPI red teaming frameworks use them only to expose vulnerabilities rather than to construct a deployable defense. We introduce AdapTax, a training-free framework that adaptively constructs an interpretable taxonomy during offline defense optimization. The taxonomy records each discovered attack family, its underlying mechanism, and a defense guide. At each cycle, an attack generator searches for mechanisms absent from the current taxonomy, and the taxonomy is updated with the selected attack candidate. AdapTax then synthesizes candidate defense prompts from the complete taxonomy and selects the candidate with the highest score on an evaluation set containing one exemplar from each accumulated family. Constructed on a single environment and evaluated on environments whose tasks and injection goals it never saw, AdapTax gives the best balance between security and task utility across adaptive and fixed attacks in each of three independent constructions. Ablations show that accumulating families across cycles, the iterative loop, and adding novel mechanisms to the taxonomy before they succeed each account for gains well beyond the variation between constructions."
   }
  ]
 }
