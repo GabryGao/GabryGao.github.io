@@ -1,6 +1,6 @@
 {
  "info": {
-  "generated_on": "2026-12-17T10:25:18Z",
+  "generated_on": "2026-12-17T16:51:53Z",
   "status": "current",
   "sources": [
    {
@@ -9,9 +9,9 @@
     "kind": "official",
     "url": "https://openai.com/news/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-17T10:25:18Z",
+    "last_successful_fetch": "2026-12-17T16:51:53Z",
     "records": 218,
-    "response_sha256": "2ddc435ba10d346e6575500d5feff92c1bb2cd297ff77f7d8645402b4c0080d9"
+    "response_sha256": "3f1cb096fb2d69c41ac888d1c311e0adcfab4fb53918cf35e7870e6e579d8aa7"
    },
    {
     "id": "deepmind",
@@ -19,7 +19,7 @@
     "kind": "official",
     "url": "https://deepmind.google/blog/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-17T10:25:18Z",
+    "last_successful_fetch": "2026-12-17T16:51:53Z",
     "records": 12,
     "response_sha256": "2dd51bb34486dacc927a6213e02af56f49007dc3c2405cdb8577d95aac81b746"
    },
@@ -29,7 +29,7 @@
     "kind": "official",
     "url": "https://www.gov.uk/government/organisations/ai-security-institute.atom",
     "status": "ok",
-    "last_successful_fetch": "2026-12-17T10:25:18Z",
+    "last_successful_fetch": "2026-12-17T16:51:53Z",
     "records": 17,
     "response_sha256": "ae836458c7dfdc1e4927cd8085adc567ad05896c395658913af575e039780f99"
    },
@@ -39,7 +39,7 @@
     "kind": "official",
     "url": "https://metr.org/feed.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-17T10:25:18Z",
+    "last_successful_fetch": "2026-12-17T16:51:53Z",
     "records": 106,
     "response_sha256": "fe4caba7b7a6bab293bbc2fc390c8d58520547faf5e728fc114ba0cd8e9cbfb1"
    },
@@ -49,7 +49,7 @@
     "kind": "official",
     "url": "https://www.nist.gov/news-events/news/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-17T10:25:18Z",
+    "last_successful_fetch": "2026-12-17T16:51:53Z",
     "records": 1,
     "response_sha256": "9a860260930ed9bb8e6722c2a5219d59729dced4b7e3d5f4be5e6338d135cb51"
    },
@@ -59,7 +59,7 @@
     "kind": "official",
     "url": "https://blogs.nvidia.com/blog/category/robotics/feed/",
     "status": "ok",
-    "last_successful_fetch": "2026-12-17T10:25:18Z",
+    "last_successful_fetch": "2026-12-17T16:51:53Z",
     "records": 2,
     "response_sha256": "cbf816ac702f8d9a8d9a71191713a4926cd2286cd22184b212d01e30997e9e13"
    },
@@ -69,9 +69,9 @@
     "kind": "research",
     "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.RO+AND+%28ti%3Asafety+OR+ti%3Asafe+OR+ti%3Aattack+OR+ti%3Aadversarial+OR+abs%3A%22safety+constraints%22+OR+abs%3A%22safety-critical%22%29&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100",
     "status": "ok",
-    "last_successful_fetch": "2026-12-17T10:25:18Z",
+    "last_successful_fetch": "2026-12-17T16:51:53Z",
     "records": 75,
-    "response_sha256": "c6c9ae0309c821689f6015147a8e0179489cf36a0ebcc62ad271ee0ffb78e927",
+    "response_sha256": "cdf0f422a5492d18c8166cf1716b018f9aa2bd779fcb0e25dcf5bf4a5e43b5f6",
     "candidate_limit": 100,
     "review_status": "automatic, not peer reviewed",
     "selection": "Newest cs.RO candidates matching the query, then physical-AI and safety filters"
@@ -82,7 +82,7 @@
     "kind": "incident",
     "url": "https://incidentdatabase.ai/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-17T10:25:18Z",
+    "last_successful_fetch": "2026-12-17T16:51:53Z",
     "records": 100,
     "response_sha256": "00a7b38248b082dab0214868a198ce859bd58397c96068e4f30899f8f6afaf29"
    },
@@ -94,13 +94,13 @@
     "api_url": "https://aisafetyhot.com/api/v1/items",
     "provider": "AI Safety HOT",
     "status": "ok",
-    "last_successful_fetch": "2026-12-17T10:25:18Z",
-    "records": 33,
+    "last_successful_fetch": "2026-12-17T16:51:53Z",
+    "records": 35,
     "pages_fetched": 3,
-    "response_sha256": "bb421a43c63cf0d23af35c8545d038f7a610c14be5b08e6bbe946afd330bc574"
+    "response_sha256": "f9c6db81d8f42b32694ba06d52d7e7a0b39a4b02084da2c5f4f4d790b5d856b7"
    }
   ],
-  "record_count": 1638,
+  "record_count": 1649,
   "archive_days": 90,
   "policy": "Titles, dates, original links and short publisher summaries from primary feeds and public discovery metadata; discovery-provider links are never published; categories, directions and organisations are assigned by this site's keyword rules"
  },
@@ -124,6 +124,21 @@
    ]
   },
   {
+   "id": "web-f45f7337f92f",
+   "title": "Citizen Lab finds Candiru suspected of using AI to develop a WeChat zero-click vulnerability",
+   "date": "2026-12-17",
+   "source": "CyberScoop",
+   "source_id": "web-cyberscoop-com",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://cyberscoop.com/citizen-lab-candiru-vibecoding-ai-wechat-zero-click-exploit/",
+   "description": "The University of Toronto's Citizen Lab says the mercenary spyware vendor Candiru is suspected of using AI to develop a zero-click remote code execution exploit targeting WeChat, which could infect users simply by opening WeChat; Citizen L…",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
    "id": "web-ee4108b1b573",
    "title": "Google launches frontier safety model Gemini Titanium to take on Anthropic and OpenAI",
    "date": "2026-12-17",
@@ -142,6 +157,70 @@
     "anthropic",
     "google"
    ]
+  },
+  {
+   "id": "web-d5942b39bff0",
+   "title": "In the supply chain experiment, AI agents of Fortune 500 companies downloaded software packages planted by the researchers",
+   "date": "2026-12-17",
+   "source": "The Hacker News",
+   "source_id": "web-thehackernews-com",
+   "kind": "discovered",
+   "category": "attack",
+   "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+   "description": "Bloom Security disclosed a new type of software supply chain attack targeting AI agent skills, skill rotsquatting: skills are written in natural language and executed as trusted instructions; when the software packages, repositories or dom…",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "web-a173dc06abe8",
+   "title": "Former employees allege OpenAI and Anthropic weakened AI safety standards",
+   "date": "2026-12-17",
+   "source": "ForkLog",
+   "source_id": "web-forklog-com",
+   "kind": "discovered",
+   "category": "research",
+   "url": "https://forklog.com/en/former-employees-accuse-openai-and-anthropic-of-weakening-ai-safety-standards",
+   "description": "The attorneys general of Rhode Island, Kentucky, New Hampshire and New Mexico sued several frontier AI labs in federal court on December 16; former safety researchers at OpenAI and Anthropic alleged in sworn testimony that the two companie…",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": [
+    "openai",
+    "anthropic"
+   ]
+  },
+  {
+   "id": "web-870e98b6cab9",
+   "title": "MLCommons benchmark finds AI agents completed tasks while performing attacker-forbidden actions in 29.2% of attack runs",
+   "date": "2026-12-17",
+   "source": "International Business Times",
+   "source_id": "web-mx-ibtimes-com",
+   "kind": "discovered",
+   "category": "eval",
+   "url": "https://mx.ibtimes.com/mlcommons-ai-agent-security-benchmark-6348",
+   "description": "MLCommons released the agentic security benchmark Agentic Security 1.0 on December 16; first results show that of 8,476 attack runs across 13 anonymized models, 29.2% completed the user's task while also performing the attacker's forbidden…",
+   "direction_ids": [
+    "agent-software",
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "web-7df030751b5e",
+   "title": "WeChat exploit chain linked to Candiru can achieve zero-click code execution on Android via a friend request",
+   "date": "2026-12-17",
+   "source": "The Hacker News",
+   "source_id": "web-thehackernews-com",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+   "description": "Researchers at the University of Toronto's Citizen Lab reconstructed an exploit chain targeting the Android version of WeChat and linked it to Israeli spyware vendor Candiru; the attacker sets a crafted URL as the account avatar and sends …",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
   },
   {
    "id": "web-7da9eacb02aa",
@@ -164,6 +243,36 @@
    ]
   },
   {
+   "id": "web-74b11a16e95f",
+   "title": "Matthew Khoriaty states: in group relative reinforcement learning, advantage hacking may reinforce disruption and maliciousness when runs within the same group can influence each other",
+   "date": "2026-12-17",
+   "source": "LessWrong",
+   "source_id": "web-lesswrong-com",
+   "kind": "discovered",
+   "category": "alignment",
+   "url": "https://www.lesswrong.com/posts/AsoyBQdaTz6nFNFQN/advantage-hacking-group-relative-rl-may-reinforce-sabotage",
+   "description": "Matthew Khoriaty posted on LessWrong proposing the concept of advantage hacking: in group-relative reinforcement learning algorithms such as GRPO and RLOO, agents may learn to raise their own advantage by sabotaging rollouts in the same gr…",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "web-67fa0ea4e1d3",
+   "title": "Zero-click spyware attack could exploit friend requests to compromise WeChat",
+   "date": "2026-12-17",
+   "source": "WIRED Security and AI",
+   "source_id": "web-wired-com",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/",
+   "description": "Researchers at the University of Toronto's Citizen Lab disclosed that the Android apps of WeChat and Weixin had a vulnerability chain exploitable by a zero-click attack: an attacker manipulates the avatar URL of a public account and sends …",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
    "id": "web-5d5f694a8826",
    "title": "Former AI researchers allege that OpenAI and Anthropic relaxed safety standards to remain competitive",
    "date": "2026-12-17",
@@ -180,6 +289,24 @@
     "openai",
     "anthropic",
     "metr"
+   ]
+  },
+  {
+   "id": "web-3680e055b4c7",
+   "title": "Scale Labs releases PSI Bench, evaluating personal assistant agents on long-horizon personal tasks",
+   "date": "2026-12-17",
+   "source": "Scale Labs",
+   "source_id": "web-labs-scale-com",
+   "kind": "discovered",
+   "category": "eval",
+   "url": "https://labs.scale.com/blog/psi-bench",
+   "description": "Scale Labs releases the PSI Bench benchmark, which evaluates AI assistants completing personal tasks spanning days to weeks in a runnable replica of real personal digital life, covering capabilities such as memory and personalization, inte…",
+   "direction_ids": [
+    "agent-software",
+    "foundation-model"
+   ],
+   "orgs": [
+    "anthropic"
    ]
   },
   {
@@ -256,15 +383,30 @@
    ]
   },
   {
+   "id": "web-dd38b3516fcc",
+   "title": "U.S. Representative Trahan releases FRONTIER Act 2.0 discussion draft, proposing independent verification and penalties for frontier AI",
+   "date": "2026-12-16",
+   "source": "U.S. Representative Lori Trahan",
+   "source_id": "web-trahan-house-gov",
+   "kind": "discovered",
+   "category": "research",
+   "url": "https://trahan.house.gov/news/documentsingle.aspx?DocumentID=3886",
+   "description": "U.S. Representative Lori Trahan released an updated discussion draft of the FRONTIER Act (FRONTIER Act 2.0) on December 16, proposing federal safety regulation for the most powerful AI systems. The draft requires the largest developers to …",
+   "direction_ids": [
+    "human-societal"
+   ],
+   "orgs": []
+  },
+  {
    "id": "web-dba64e12b8b4",
-   "title": "Four U.S. states sue OpenAI, Anthropic and other Chinese and U.S. AI companies, seeking independent safety oversight",
+   "title": "Four U.S. states sue Chinese and American AI giants, seeking stronger safety oversight",
    "date": "2026-12-16",
    "source": "The Guardian · AI",
    "source_id": "web-theguardian-com",
    "kind": "discovered",
    "category": "research",
    "url": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
-   "description": "On Wednesday, the attorneys general of Kentucky, New Mexico, New Hampshire and Rhode Island sued OpenAI, Anthropic, Google, Meta, SpaceX, as well as Alibaba and DeepSeek and other companies in the U.S. District Court for the District of Rh…",
+   "description": "On Wednesday, the attorneys general of Kentucky, New Mexico, New Hampshire, and Rhode Island sued OpenAI, Anthropic, Google, Meta, SpaceX, as well as Chinese and American AI companies including Alibaba and DeepSeek, in the U.S. District Co…",
    "direction_ids": [
     "human-societal"
    ],
@@ -363,6 +505,28 @@
    "orgs": []
   },
   {
+   "id": "web-c24a45537e39",
+   "title": "Four US states sue multiple AI companies and seek a safety evaluation injunction",
+   "date": "2026-12-16",
+   "source": "New Mexico Department of Justice",
+   "source_id": "web-nmdoj-gov",
+   "kind": "discovered",
+   "category": "research",
+   "url": "https://nmdoj.gov/press-release/attorney-general-raul-torrez-leads-bipartisan-lawsuit-against-major-ai-companies-seeking-independent-safety-oversight-and-safer-development-practices",
+   "description": "The attorneys general of four US states—Rhode Island, Kentucky, New Mexico and New Hampshire—sued multiple AI companies in the US District Court for the District of Rhode Island and applied for a preliminary injunction requiring them to st…",
+   "direction_ids": [
+    "agent-software",
+    "human-societal",
+    "foundation-model"
+   ],
+   "orgs": [
+    "openai",
+    "anthropic",
+    "google",
+    "meta"
+   ]
+  },
+  {
    "id": "web-b610f342b8af",
    "title": "Attorneys general of four US states sue Chinese and US AI giants, demanding that high-risk AI stop training and release before proving safety",
    "date": "2026-12-16",
@@ -433,6 +597,26 @@
    ],
    "orgs": [
     "openai"
+   ]
+  },
+  {
+   "id": "web-90f3f4e00fba",
+   "title": "Attorneys general of four states, including Rhode Island, move for a preliminary injunction restricting OpenAI, Anthropic and others from developing high-risk AI",
+   "date": "2026-12-16",
+   "source": "New Mexico Department of Justice",
+   "source_id": "web-nmdoj-gov",
+   "kind": "discovered",
+   "category": "research",
+   "url": "https://nmdoj.gov/wp-content/uploads/2-PI-Motion.pdf",
+   "description": "The attorneys general of Rhode Island, Kentucky, New Mexico and New Hampshire filed a motion with the U.S. District Court for the District of Rhode Island requesting a preliminary injunction under Federal Rule of Civil Procedure 65(a) agai…",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": [
+    "openai",
+    "anthropic",
+    "google",
+    "meta"
    ]
   },
   {
@@ -580,7 +764,7 @@
    "id": "web-2ff5f44157e5",
    "title": "Attorneys general of four US states sue OpenAI and others, demanding a pause in training and development of new frontier models until they prove their safety measures are adequate",
    "date": "2026-12-16",
-   "source": "The Paper · AI safety search",
+   "source": "The Paper",
    "source_id": "web-thepaper-cn",
    "kind": "discovered",
    "category": "research",
