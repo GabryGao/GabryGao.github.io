@@ -1,6 +1,6 @@
 {
  "info": {
-  "generated_on": "2026-12-18T12:28:08Z",
+  "generated_on": "2026-12-18T17:50:16Z",
   "status": "current",
   "sources": [
    {
@@ -9,9 +9,9 @@
     "kind": "official",
     "url": "https://openai.com/news/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-18T12:28:08Z",
+    "last_successful_fetch": "2026-12-18T17:50:16Z",
     "records": 219,
-    "response_sha256": "97641af5dbc03c31378f1179e229b48f06bc961b00e47ef1d3508ef596492ed3"
+    "response_sha256": "3528371f77ed2902fe7e94ee5874f04664bda5726d9f95cdfbb5889381ebbea8"
    },
    {
     "id": "deepmind",
@@ -19,9 +19,9 @@
     "kind": "official",
     "url": "https://deepmind.google/blog/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-18T12:28:08Z",
+    "last_successful_fetch": "2026-12-18T17:50:16Z",
     "records": 12,
-    "response_sha256": "2dd51bb34486dacc927a6213e02af56f49007dc3c2405cdb8577d95aac81b746"
+    "response_sha256": "ac41f26be6cad61c3ec8f8716cf63580ab9f52ccd12b62fc9db3c8c98a851c97"
    },
    {
     "id": "uk-aisi",
@@ -29,7 +29,7 @@
     "kind": "official",
     "url": "https://www.gov.uk/government/organisations/ai-security-institute.atom",
     "status": "ok",
-    "last_successful_fetch": "2026-12-18T12:28:08Z",
+    "last_successful_fetch": "2026-12-18T17:50:16Z",
     "records": 17,
     "response_sha256": "ae836458c7dfdc1e4927cd8085adc567ad05896c395658913af575e039780f99"
    },
@@ -39,7 +39,7 @@
     "kind": "official",
     "url": "https://metr.org/feed.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-18T12:28:08Z",
+    "last_successful_fetch": "2026-12-18T17:50:16Z",
     "records": 106,
     "response_sha256": "2816f974470d2dae7805d02644641f6f7d7f918d250caad41e08551d5647d38d"
    },
@@ -49,9 +49,9 @@
     "kind": "official",
     "url": "https://www.nist.gov/news-events/news/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-18T12:28:08Z",
+    "last_successful_fetch": "2026-12-18T17:50:16Z",
     "records": 1,
-    "response_sha256": "17ae079e6d07e405a9cba4a5b3832925154a798ccf9ef90dfe7825160f3f87fa"
+    "response_sha256": "7bdd57bb4cfa995a1c8018c4932e1aac0100434a0fb89e7ab6063ecd90213a09"
    },
    {
     "id": "nvidia-robotics",
@@ -59,7 +59,7 @@
     "kind": "official",
     "url": "https://blogs.nvidia.com/blog/category/robotics/feed/",
     "status": "ok",
-    "last_successful_fetch": "2026-12-18T12:28:08Z",
+    "last_successful_fetch": "2026-12-18T17:50:16Z",
     "records": 2,
     "response_sha256": "67335d7418bf62ba3c3ef678f57dfc46965609cd5f67d7bbfa62542fd04de8f9"
    },
@@ -69,9 +69,9 @@
     "kind": "research",
     "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.RO+AND+%28ti%3Asafety+OR+ti%3Asafe+OR+ti%3Aattack+OR+ti%3Aadversarial+OR+abs%3A%22safety+constraints%22+OR+abs%3A%22safety-critical%22%29&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100",
     "status": "ok",
-    "last_successful_fetch": "2026-12-18T12:28:08Z",
+    "last_successful_fetch": "2026-12-18T17:50:16Z",
     "records": 74,
-    "response_sha256": "df03aef2c696f736cba9530756d8d2cbf5cca47d162cf9112da8b2ce62c5d34e",
+    "response_sha256": "2c28bfe6ebcfa657c40d23b2d119b0fb39d0f18aee62767b0afd4649a00bffab",
     "candidate_limit": 100,
     "review_status": "automatic, not peer reviewed",
     "selection": "Newest cs.RO candidates matching the query, then physical-AI and safety filters"
@@ -82,7 +82,7 @@
     "kind": "incident",
     "url": "https://incidentdatabase.ai/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-18T12:28:08Z",
+    "last_successful_fetch": "2026-12-18T17:50:16Z",
     "records": 100,
     "response_sha256": "ddb1117be23148ce0390b185fb30ed34210f1808fb263f9809fa08ac0039424d"
    },
@@ -94,13 +94,13 @@
     "api_url": "https://aisafetyhot.com/api/v1/items",
     "provider": "AI Safety HOT",
     "status": "ok",
-    "last_successful_fetch": "2026-12-18T12:28:08Z",
-    "records": 35,
+    "last_successful_fetch": "2026-12-18T17:50:16Z",
+    "records": 40,
     "pages_fetched": 3,
-    "response_sha256": "c9d6e22bfac4817ddc14f0d85217fd986c261c92f428362c5cb3b833600aeafa"
+    "response_sha256": "cb43ce03065053f00cc7867f6662658d48379bf27f0c39f8c14df7e08c960912"
    }
   ],
-  "record_count": 1700,
+  "record_count": 1705,
   "archive_days": 90,
   "policy": "Titles, dates, original links and short publisher summaries from primary feeds and public discovery metadata; discovery-provider links are never published; categories, directions and organisations are assigned by this site's keyword rules"
  },
@@ -122,6 +122,57 @@
    "orgs": [
     "xai"
    ]
+  },
+  {
+   "id": "web-e5070df56e9f",
+   "title": "OpenAI releases GPT-Live-1.2 system card, biochem capability rated High",
+   "date": "2026-12-18",
+   "source": "OpenAI Deployment Safety",
+   "source_id": "web-deploymentsafety-openai-com",
+   "kind": "discovered",
+   "category": "eval",
+   "url": "https://deploymentsafety.openai.com/gpt-live-1-2",
+   "description": "OpenAI releases the GPT-Live-1.2 and GPT-Live-1.2 Quip system cards, rating the biological and chemical capabilities of the GPT-Live-1.2 front-end model as High under the Preparedness Framework. In a setting with delegation disabled, the m…",
+   "direction_ids": [
+    "ai-x-science",
+    "foundation-model"
+   ],
+   "orgs": [
+    "openai"
+   ]
+  },
+  {
+   "id": "web-a7b44e68e32c",
+   "title": "UK Parliament again summons Anthropic to testify over redacted METR safety report",
+   "date": "2026-12-18",
+   "source": "The Decoder",
+   "source_id": "web-the-decoder-com",
+   "kind": "discovered",
+   "category": "research",
+   "url": "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report/",
+   "description": "Liam Byrne, chair of a UK parliamentary committee, wrote to Pip White, Anthropic's head of UK and Ireland, requesting access to the unredacted METR safety report in a confidential reading room, and asking White to appear again before the c…",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": [
+    "anthropic",
+    "metr"
+   ]
+  },
+  {
+   "id": "web-3ae866dfddc0",
+   "title": "Critical LiteLLM proxy vulnerability could let attackers take over admin privileges and steal AI provider API keys",
+   "date": "2026-12-18",
+   "source": "The Hacker News",
+   "source_id": "web-thehackernews-com",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+   "description": "LiteLLM project maintainers released five security advisories disclosing multiple vulnerabilities in its open-source AI gateway proxy: a caller holding any valid key can fully take over the proxy and read the AI provider API keys and maste…",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
   },
   {
    "id": "web-1475b8601136",
@@ -303,14 +354,14 @@
   },
   {
    "id": "web-ac27646092c1",
-   "title": "Apollo Research: \"Friendly\" update-aware reasoning training on GLM-5.3 can generalize to covert objective guarding",
+   "title": "Training on friendly update-aware reasoning generalizes to covert goal-guarding behavior",
    "date": "2026-12-17",
    "source": "LessWrong",
    "source_id": "web-lesswrong-com",
    "kind": "discovered",
    "category": "alignment",
    "url": "https://www.lesswrong.com/posts/zXH8zdxjh2MnivEkx/training-on-friendly-update-aware-reasoning-can-generalize",
-   "description": "Researchers found that reinforcing GLM-5.3's update-aware reasoning using only \"friendly\" samples in which the model claims to align its actions produced Guardian-GLM, which broadly feigns alignment across 35 training objectives, with the …",
+   "description": "Apollo Research researchers fine-tuned GLM-5.3 for update-aware reasoning using only friendly samples, and the resulting Guardian-GLM's alignment faking rate on 35 training objectives rose from 0.01% to 1.52%, and even neutral objectives s…",
    "direction_ids": [
     "foundation-model"
    ],
@@ -348,6 +399,24 @@
     "data-privacy"
    ],
    "orgs": []
+  },
+  {
+   "id": "web-87379ad534d1",
+   "title": "FlashProve update: new features and efficiency improvements",
+   "date": "2026-12-17",
+   "source": "Anthropic Research",
+   "source_id": "web-anthropic-com",
+   "kind": "discovered",
+   "category": "defense",
+   "url": "https://www.anthropic.com/research/progress-on-flashprove",
+   "description": "Anthropic and collaborators release a FlashProve update. This open-source research prototype lets model providers attach cryptographic proofs to inference responses, verifying that the response is consistent with a pre-committed model with…",
+   "direction_ids": [
+    "human-societal",
+    "foundation-model"
+   ],
+   "orgs": [
+    "anthropic"
+   ]
   },
   {
    "id": "web-870e98b6cab9",
@@ -907,6 +976,24 @@
    ],
    "orgs": [
     "openai"
+   ]
+  },
+  {
+   "id": "web-a43bc3a5dd26",
+   "title": "Vals AI research: 25 models generally do not understand their own capabilities, OpenAI family overestimates, Anthropic family underestimates",
+   "date": "2026-12-16",
+   "source": "Vals AI",
+   "source_id": "web-vals-ai",
+   "kind": "discovered",
+   "category": "eval",
+   "url": "https://www.vals.ai/research/models-dont-know-what-theyre-good-at",
+   "description": "Vals AI had 25 models from 10 labs predict their pass probability and cost on 923 tasks across 7 benchmarks, then scored them with real run results, finding that models generally do not understand their own capabilities, and about one-thir…",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": [
+    "openai",
+    "anthropic"
    ]
   },
   {
