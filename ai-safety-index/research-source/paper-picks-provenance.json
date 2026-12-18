@@ -1,11 +1,11 @@
 {
  "info": {
-  "generated_on": "2026-12-18T09:37:20Z",
+  "generated_on": "2026-12-18T17:43:04Z",
   "status": "current",
-  "last_successful_fetch": "2026-12-18T09:37:20Z",
+  "last_successful_fetch": "2026-12-18T17:43:04Z",
   "error": null,
   "query": "https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI+OR+cat%3Acs.CL+OR+cat%3Acs.CR+OR+cat%3Acs.LG+OR+cat%3Acs.CV+OR+cat%3Acs.RO%29+AND+%28abs%3Ajailbreak+OR+abs%3A%22prompt+injection%22+OR+abs%3A%22red+teaming%22+OR+abs%3Abackdoor+OR+abs%3Aunlearning+OR+abs%3Amisuse+OR+abs%3Asafety+OR+abs%3Aalignment+OR+abs%3Aguardrail+OR+abs%3Aharmful+OR+abs%3Adeception+OR+abs%3A%22reward+hacking%22+OR+abs%3Asycophancy%29&sortBy=submittedDate&sortOrder=descending&start=0&max_results=200",
-  "response_sha256": "cadb1cd26ee2477147980c5badb070a019f8f5084fd02600026c1c6f148717f5",
+  "response_sha256": "34de7ee3e575320e40e4878513389daac2858127b8ac0dc550338df3623f69cb",
   "window_days": 7,
   "picks": 8,
   "method": "Newest arXiv submissions in cs.AI, cs.CL, cs.CR, cs.LG, cs.CV, cs.RO matching safety terms, ranked by this site's keyword score; automatic and unreviewed"
