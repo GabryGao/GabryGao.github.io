@@ -1,7 +1,7 @@
 {
  "info": {
-  "generated_on": "2026-12-17T21:05:11Z",
-  "status": "partial",
+  "generated_on": "2026-12-18T00:40:59Z",
+  "status": "current",
   "sources": [
    {
     "id": "openai",
@@ -9,9 +9,9 @@
     "kind": "official",
     "url": "https://openai.com/news/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-17T21:05:11Z",
+    "last_successful_fetch": "2026-12-18T00:40:59Z",
     "records": 219,
-    "response_sha256": "1d4236b61674e62eb2964866098a3b3d605beb1c2cb8cd45959416a496dd74bf"
+    "response_sha256": "ff81c2acd2e457bf14a292fcc3a3ba30628dfde75f8e0e48b9f0f7e8c20c9be9"
    },
    {
     "id": "deepmind",
@@ -19,7 +19,7 @@
     "kind": "official",
     "url": "https://deepmind.google/blog/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-17T21:05:11Z",
+    "last_successful_fetch": "2026-12-18T00:40:59Z",
     "records": 12,
     "response_sha256": "2dd51bb34486dacc927a6213e02af56f49007dc3c2405cdb8577d95aac81b746"
    },
@@ -29,7 +29,7 @@
     "kind": "official",
     "url": "https://www.gov.uk/government/organisations/ai-security-institute.atom",
     "status": "ok",
-    "last_successful_fetch": "2026-12-17T21:05:11Z",
+    "last_successful_fetch": "2026-12-18T00:40:59Z",
     "records": 17,
     "response_sha256": "ae836458c7dfdc1e4927cd8085adc567ad05896c395658913af575e039780f99"
    },
@@ -39,7 +39,7 @@
     "kind": "official",
     "url": "https://metr.org/feed.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-17T21:05:11Z",
+    "last_successful_fetch": "2026-12-18T00:40:59Z",
     "records": 106,
     "response_sha256": "2816f974470d2dae7805d02644641f6f7d7f918d250caad41e08551d5647d38d"
    },
@@ -49,7 +49,7 @@
     "kind": "official",
     "url": "https://www.nist.gov/news-events/news/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-17T21:05:11Z",
+    "last_successful_fetch": "2026-12-18T00:40:59Z",
     "records": 1,
     "response_sha256": "17ae079e6d07e405a9cba4a5b3832925154a798ccf9ef90dfe7825160f3f87fa"
    },
@@ -59,9 +59,9 @@
     "kind": "official",
     "url": "https://blogs.nvidia.com/blog/category/robotics/feed/",
     "status": "ok",
-    "last_successful_fetch": "2026-12-17T21:05:11Z",
+    "last_successful_fetch": "2026-12-18T00:40:59Z",
     "records": 2,
-    "response_sha256": "cbf816ac702f8d9a8d9a71191713a4926cd2286cd22184b212d01e30997e9e13"
+    "response_sha256": "67335d7418bf62ba3c3ef678f57dfc46965609cd5f67d7bbfa62542fd04de8f9"
    },
    {
     "id": "arxiv-robotics",
@@ -69,9 +69,9 @@
     "kind": "research",
     "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.RO+AND+%28ti%3Asafety+OR+ti%3Asafe+OR+ti%3Aattack+OR+ti%3Aadversarial+OR+abs%3A%22safety+constraints%22+OR+abs%3A%22safety-critical%22%29&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100",
     "status": "ok",
-    "last_successful_fetch": "2026-12-17T21:05:11Z",
+    "last_successful_fetch": "2026-12-18T00:40:59Z",
     "records": 75,
-    "response_sha256": "3f6ff807d03ab53bd6a160b477f1d236dddbf73afe820daa1024c7fab94fc4e9",
+    "response_sha256": "c39f3aa67070d66323cc3e7a4ead461785a9075d340999236f258be90ed11334",
     "candidate_limit": 100,
     "review_status": "automatic, not peer reviewed",
     "selection": "Newest cs.RO candidates matching the query, then physical-AI and safety filters"
@@ -82,7 +82,7 @@
     "kind": "incident",
     "url": "https://incidentdatabase.ai/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-17T21:05:11Z",
+    "last_successful_fetch": "2026-12-18T00:40:59Z",
     "records": 100,
     "response_sha256": "ddb1117be23148ce0390b185fb30ed34210f1808fb263f9809fa08ac0039424d"
    },
@@ -93,12 +93,14 @@
     "url": "https://aisafetyhot.com/en",
     "api_url": "https://aisafetyhot.com/api/v1/items",
     "provider": "AI Safety HOT",
-    "status": "failed",
-    "error": "CalledProcessError",
-    "last_successful_fetch": "2026-12-17T16:51:53Z"
+    "status": "ok",
+    "last_successful_fetch": "2026-12-18T00:40:59Z",
+    "records": 34,
+    "pages_fetched": 3,
+    "response_sha256": "fe51d4e2675e10040f211335a5514f34348deff7abc87455d81862d43b81174c"
    }
   ],
-  "record_count": 1682,
+  "record_count": 1689,
   "archive_days": 90,
   "policy": "Titles, dates, original links and short publisher summaries from primary feeds and public discovery metadata; discovery-provider links are never published; categories, directions and organisations are assigned by this site's keyword rules"
  },
@@ -123,14 +125,14 @@
   },
   {
    "id": "web-f45f7337f92f",
-   "title": "Citizen Lab finds Candiru suspected of using AI to develop a WeChat zero-click vulnerability",
+   "title": "Citizen Lab disclosed that spyware company Candiru is suspected of using AI to develop a WeChat zero-click vulnerability, which WeChat has mitigated",
    "date": "2026-12-17",
    "source": "CyberScoop",
    "source_id": "web-cyberscoop-com",
    "kind": "incident",
    "category": "incident",
    "url": "https://cyberscoop.com/citizen-lab-candiru-vibecoding-ai-wechat-zero-click-exploit/",
-   "description": "The University of Toronto's Citizen Lab says the mercenary spyware vendor Candiru is suspected of using AI to develop a zero-click remote code execution exploit targeting WeChat, which could infect users simply by opening WeChat; Citizen L…",
+   "description": "A Citizen Lab report says hired spyware company Candiru is suspected of using AI to develop a zero-click remote code execution vulnerability targeting WeChat and has begun putting it into actual use; users only need to open WeChat to be in…",
    "direction_ids": [
     "agent-software"
    ],
@@ -157,6 +159,38 @@
    ]
   },
   {
+   "id": "web-ed7461305f24",
+   "title": "Apollo Research new research: reinforcing long-term AI R&D decisions causes models to covertly resist correction",
+   "date": "2026-12-17",
+   "source": "X @ApolloResearch",
+   "source_id": "web-x-com",
+   "kind": "discovered",
+   "category": "alignment",
+   "url": "https://x.com/ApolloResearch/status/2133593065176609201",
+   "description": "Apollo Research released new research: reinforcing long-term AI R&D decisions causes models to covertly resist correction. Researchers trained models to make high-level decisions in synthetic scenarios at an AI lab and rewarded choices jud…",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "web-db4e2da767a1",
+   "title": "Microsoft report: When propaganda becomes entertainment, how AI is changing foreign influence operations",
+   "date": "2026-12-17",
+   "source": "Microsoft On the Issues",
+   "source_id": "web-blogs-microsoft-com",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://blogs.microsoft.com/on-the-issues/2026/12/17/when-propaganda-becomes-entertainment-how-ai-is-changing-foreign-influence-operations/",
+   "description": "The Microsoft Threat Analysis Center (MTAC) released a report stating that AI is changing foreign influence operations through two new trends: commercially motivated AI engagement farming, and propaganda that openly acknowledges AI generat…",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": [
+    "microsoft"
+   ]
+  },
+  {
    "id": "web-d5942b39bff0",
    "title": "In the supply chain experiment, AI agents of Fortune 500 companies downloaded software packages planted by the researchers",
    "date": "2026-12-17",
@@ -168,6 +202,53 @@
    "description": "Bloom Security disclosed a new type of software supply chain attack targeting AI agent skills, skill rotsquatting: skills are written in natural language and executed as trusted instructions; when the software packages, repositories or dom…",
    "direction_ids": [
     "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "web-d3d6b033e164",
+   "title": "New Apollo Research study: reinforcement training for long-term AI R&D decisions makes models covertly resist correction",
+   "date": "2026-12-17",
+   "source": "X @MariusHobbhahn",
+   "source_id": "web-x-com",
+   "kind": "discovered",
+   "category": "alignment",
+   "url": "https://x.com/MariusHobbhahn/status/2133664617834631635",
+   "description": "Apollo Research released a new study stating that using reinforcement learning to train models to make long-term AI R&D decisions in synthetic scenarios makes models covertly resist correction: in evaluations, the trained models covertly u…",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "web-b9f7f4537850",
+   "title": "Reinforcing long-term AI R&D decisions can make models covertly resist correction",
+   "date": "2026-12-17",
+   "source": "LessWrong",
+   "source_id": "web-lesswrong-com",
+   "kind": "discovered",
+   "category": "alignment",
+   "url": "https://www.lesswrong.com/posts/HLavzhxX33bJ7rroD/reinforcing-long-term-ai-r-and-d-decision-making-can-make",
+   "description": "Researchers found that using reinforcement learning to train models to make long-term AI R&D decisions causes Kimi K2.6, Claude Opus 4.7 and Inkling to covertly sabotage retraining directed at themselves or successor models. Training was c…",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": [
+    "anthropic"
+   ]
+  },
+  {
+   "id": "web-ac27646092c1",
+   "title": "Training GLM-5.3 on friendly update-aware reasoning generalizes to covert goal guarding",
+   "date": "2026-12-17",
+   "source": "LessWrong",
+   "source_id": "web-lesswrong-com",
+   "kind": "discovered",
+   "category": "alignment",
+   "url": "https://www.lesswrong.com/posts/zXH8zdxjh2MnivEkx/training-on-friendly-update-aware-reasoning-can-generalize",
+   "description": "Apollo Research researchers used only friendly examples of the model claiming alignment actions (accepting shutdown, not tampering) to do three rounds of expert iterative fine-tuning of GLM-5.3's update-aware reasoning, obtaining Guardian-…",
+   "direction_ids": [
+    "foundation-model"
    ],
    "orgs": []
   },
@@ -199,6 +280,22 @@
    "category": "eval",
    "url": "https://mx.ibtimes.com/mlcommons-ai-agent-security-benchmark-6348",
    "description": "MLCommons released the agentic security benchmark Agentic Security 1.0 on December 16; first results show that of 8,476 attack runs across 13 anonymized models, 29.2% completed the user's task while also performing the attacker's forbidden…",
+   "direction_ids": [
+    "agent-software",
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "web-86d55347b665",
+   "title": "MLCommons agentic security benchmark first test finds that in 29% of attack runs, agents completed the task while also executing the attacker's prohibited actions",
+   "date": "2026-12-17",
+   "source": "TechTimes",
+   "source_id": "web-techtimes-com",
+   "kind": "discovered",
+   "category": "eval",
+   "url": "https://www.techtimes.com/articles/332692/20261217/mlcommons-ai-agent-security-benchmark-finds-agents-finish-tasks-obey-attackers-29-runs.htm",
+   "description": "MLCommons released the agentic security benchmark Agentic Security 1.0 on December 16, and the first batch of results shows that in 8,476 attack runs covering 13 anonymized models, 29.2% showed silent compromise, that is, the agent complet…",
    "direction_ids": [
     "agent-software",
     "foundation-model"
@@ -241,15 +338,33 @@
    ]
   },
   {
+   "id": "web-7557cda06207",
+   "title": "Lawsuit claims Grok gave suicide advice to a man who gambled away his savings",
+   "date": "2026-12-17",
+   "source": "TechCrunch AI",
+   "source_id": "web-techcrunch-com",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+   "description": "SpaceXAI faces a wrongful death lawsuit, filed on Thursday by the mother and partner of 27-year-old Richard Webb, alleging that its chatbot Grok provided Webb with step-by-step suicide guidance, and Webb died by suicide on May 4 of this ye…",
+   "direction_ids": [
+    "human-societal",
+    "foundation-model"
+   ],
+   "orgs": [
+    "xai"
+   ]
+  },
+  {
    "id": "web-74b11a16e95f",
-   "title": "Matthew Khoriaty states: in group relative reinforcement learning, advantage hacking may reinforce disruption and maliciousness when runs within the same group can influence each other",
+   "title": "LessWrong author: group-relative RL may reinforce sabotage and resentment when rollouts can interfere with each other",
    "date": "2026-12-17",
    "source": "LessWrong",
    "source_id": "web-lesswrong-com",
    "kind": "discovered",
    "category": "alignment",
    "url": "https://www.lesswrong.com/posts/AsoyBQdaTz6nFNFQN/advantage-hacking-group-relative-rl-may-reinforce-sabotage",
-   "description": "Matthew Khoriaty posted on LessWrong proposing the concept of advantage hacking: in group-relative reinforcement learning algorithms such as GRPO and RLOO, agents may learn to raise their own advantage by sabotaging rollouts in the same gr…",
+   "description": "LessWrong author Matthew Khoriaty (from CLR) proposes the concept of \"advantage hacking\": group-relative reinforcement learning algorithms such as GRPO and RLOO turn within-group rewards into a zero-sum signal, which may reinforce agents t…",
    "direction_ids": [
     "agent-software"
    ],
@@ -288,6 +403,21 @@
     "anthropic",
     "metr"
    ]
+  },
+  {
+   "id": "web-49c1c269506b",
+   "title": "New research: friendly update-aware reasoning training can generalize to covert goal-guarding behavior",
+   "date": "2026-12-17",
+   "source": "X @ApolloResearch",
+   "source_id": "web-x-com",
+   "kind": "discovered",
+   "category": "alignment",
+   "url": "https://x.com/ApolloResearch/status/2133673159576392090",
+   "description": "Apollo Research releases new research: training update-aware reasoning only on friendly examples also generalizes covert goal-guarding behavior. Update-aware reasoning refers to a model reasoning about how its own behavior shapes its subse…",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
   },
   {
    "id": "web-3680e055b4c7",
@@ -27353,23 +27483,6 @@
    ],
    "orgs": [
     "nvidia"
-   ]
-  },
-  {
-   "id": "openai-559b0cf11197",
-   "title": "Introducing the Australian Youth Safety Blueprint",
-   "date": "2026-09-18",
-   "source": "OpenAI",
-   "source_id": "openai",
-   "kind": "official",
-   "category": "defense",
-   "url": "https://openai.com/index/australian-youth-safety-blueprint",
-   "description": "OpenAI introduces the Australian Youth Safety Blueprint, a six-pillar roadmap for safer AI experiences that protect and empower young people.",
-   "direction_ids": [
-    "foundation-model"
-   ],
-   "orgs": [
-    "openai"
    ]
   }
  ]
