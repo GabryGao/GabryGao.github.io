@@ -500,10 +500,6 @@ const siteSignalsZh = {
 "评审 Anthropic 风险报告（2026 年 8 月）中“高风险场景下的未对齐”一节",
 ""
 ],
-"openai-01d4e543c941": [
-"Sam Altman 在联合国安理会的发言",
-"OpenAI CEO Sam Altman 在联合国安理会发言，谈及 AI 安全、人类控制和国际合作。"
-],
 "openai-077dea1e8a7a": [
 "打击借助 AI 的“虚假门面”行动",
 "OpenAI 挫败了两起借助 AI 的影响力行动，这些行动利用冒牌记者和一家智库传播地缘政治信息。"
@@ -527,10 +523,6 @@ const siteSignalsZh = {
 "openai-6a91381a4292": [
 "挫败一场有组织的模型蒸馏活动",
 "了解 OpenAI 如何挫败一场试图提取受保护模型推理内容的活动，以及如何加强对对抗性蒸馏的防御。"
-],
-"openai-73fafdf6f45f": [
-"Airbnb 扩大 GPT-6 Astra 和 OpenAI 前沿模型的使用范围",
-"了解 Airbnb 如何扩大 GPT-6 Astra 和 OpenAI 前沿模型的使用，帮助工程团队修复缺陷、设计系统、更快交付。"
 ],
 "openai-9201054eeb4c": [
 "Cloudflare 借助 OpenAI 把漏洞发现与防御连接起来",

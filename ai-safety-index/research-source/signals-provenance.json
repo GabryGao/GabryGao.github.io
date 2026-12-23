@@ -1,6 +1,6 @@
 {
  "info": {
-  "generated_on": "2026-12-22T23:52:36Z",
+  "generated_on": "2026-12-23T05:46:28Z",
   "status": "partial",
   "sources": [
    {
@@ -9,9 +9,9 @@
     "kind": "official",
     "url": "https://openai.com/news/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-22T23:52:36Z",
+    "last_successful_fetch": "2026-12-23T05:46:28Z",
     "records": 222,
-    "response_sha256": "35d9e7a788ebd17b4a94a43b0c67518ad73be345e19cf87d8cef0404468dae12"
+    "response_sha256": "0e655cf59a870425237ae7660025f44b531cdadd57599ab7824c14ffc50f0a60"
    },
    {
     "id": "deepmind",
@@ -19,7 +19,7 @@
     "kind": "official",
     "url": "https://deepmind.google/blog/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-22T23:52:36Z",
+    "last_successful_fetch": "2026-12-23T05:46:28Z",
     "records": 13,
     "response_sha256": "fab16b7bd9841e0ecb53d287d635f7f63507261572a0e97dccb67c9e1881fc3b"
    },
@@ -29,7 +29,7 @@
     "kind": "official",
     "url": "https://www.gov.uk/government/organisations/ai-security-institute.atom",
     "status": "ok",
-    "last_successful_fetch": "2026-12-22T23:52:36Z",
+    "last_successful_fetch": "2026-12-23T05:46:28Z",
     "records": 17,
     "response_sha256": "ae836458c7dfdc1e4927cd8085adc567ad05896c395658913af575e039780f99"
    },
@@ -39,9 +39,9 @@
     "kind": "official",
     "url": "https://metr.org/feed.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-22T23:52:36Z",
+    "last_successful_fetch": "2026-12-23T05:46:28Z",
     "records": 111,
-    "response_sha256": "8420693d712f5639a21659458be7adc88de349b6310e771ba41673c50fa99df3"
+    "response_sha256": "2a986405ee47699e8e3cd93ddd861b5feb39f442fca491f6889aa5a286f95bc2"
    },
    {
     "id": "nist",
@@ -49,7 +49,7 @@
     "kind": "official",
     "url": "https://www.nist.gov/news-events/news/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-22T23:52:36Z",
+    "last_successful_fetch": "2026-12-23T05:46:28Z",
     "records": 1,
     "response_sha256": "7bdd57bb4cfa995a1c8018c4932e1aac0100434a0fb89e7ab6063ecd90213a09"
    },
@@ -59,7 +59,7 @@
     "kind": "official",
     "url": "https://blogs.nvidia.com/blog/category/robotics/feed/",
     "status": "ok",
-    "last_successful_fetch": "2026-12-22T23:52:36Z",
+    "last_successful_fetch": "2026-12-23T05:46:28Z",
     "records": 2,
     "response_sha256": "67335d7418bf62ba3c3ef678f57dfc46965609cd5f67d7bbfa62542fd04de8f9"
    },
@@ -69,9 +69,9 @@
     "kind": "research",
     "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.RO+AND+%28ti%3Asafety+OR+ti%3Asafe+OR+ti%3Aattack+OR+ti%3Aadversarial+OR+abs%3A%22safety+constraints%22+OR+abs%3A%22safety-critical%22%29&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100",
     "status": "ok",
-    "last_successful_fetch": "2026-12-22T23:52:36Z",
+    "last_successful_fetch": "2026-12-23T05:46:28Z",
     "records": 74,
-    "response_sha256": "a960aeb1c5b8073de3c60c0195d604fab6eacadd27e395b681efd926a8d9d0cf",
+    "response_sha256": "ea451f0cb2aa4d3225b3c7be3a219fb81410c44d5e2ad91799d722862401a96d",
     "candidate_limit": 100,
     "review_status": "automatic, not peer reviewed",
     "selection": "Newest cs.RO candidates matching the query, then physical-AI and safety filters"
@@ -82,7 +82,7 @@
     "kind": "incident",
     "url": "https://incidentdatabase.ai/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-22T23:52:36Z",
+    "last_successful_fetch": "2026-12-23T05:46:28Z",
     "records": 100,
     "response_sha256": "c9d64747d71f8d4a17730076f5346d53e87e79a58efaa01a866dcf06c87f7cbe"
    },
@@ -98,7 +98,7 @@
     "last_successful_fetch": "2026-12-20T14:45:43Z"
    }
   ],
-  "record_count": 1781,
+  "record_count": 1783,
   "archive_days": 90,
   "policy": "Titles, dates, original links and short publisher summaries from primary feeds and public discovery metadata; discovery-provider links are never published; categories, directions and organisations are assigned by this site's keyword rules"
  },
@@ -191,6 +191,36 @@
    ]
   },
   {
+   "id": "arxiv-robotics-d02cbf0309b8",
+   "title": "Multimodal Unstructured Drive (MUDrive)",
+   "date": "2026-12-22",
+   "source": "arXiv Robotics (preprints)",
+   "source_id": "arxiv-robotics",
+   "kind": "research",
+   "category": "research",
+   "url": "https://arxiv.org/abs/2612.37446",
+   "description": "Research in autonomous driving has largely focused on structured, on-road environments in densely populated urban areas, leaving off-road autonomy comparatively underexplored despite its importance for applications such as search and rescue, agriculture, and defense. Progress in developing solutions for off-road autonomy is heavily constrained by the high cost, safety risks, and limited coverage of real-world off-road data collection, particularly for rare terrain-induced failure cases. To address these challenges, we introduce MUDrive, a large-scale synthetic multimodal dataset for off-road autonomous driving generated in the Unity3D engine. MUDrive provides synchronized data from multiple RGB cameras, LiDAR, GPS, and IMU sensors across hundreds of long-horizon driving sequences spanning seven distinct off-road biomes, including forests, deserts, snow, and savannah environments. Each sequence features continuous changes in weather and lighting, enabling the study of temporal distribution shift and delayed terrain-induced failures. In addition to environmental diversity, MUDrive includes sequence-level annotations for collision events, terrain-induced immobilization, and weather-associated sensor blockages, supporting research in risk-aware planning and robustness evaluation. By combining long-duration temporal coverage, multimodal sensing, and procedurally generated terrain diversity, MUDrive provides a benchmark designed for systematic evaluation of learning-based autonomous driving models in unstructured, safety-critical environments. MUDrive is available at https://doi…",
+   "direction_ids": [
+    "physical-ai"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "arxiv-robotics-adc49445b16f",
+   "title": "Learning Symbolic Control Barrier Functions for Efficient and Safe Navigation in Geometrically Irregular Environments",
+   "date": "2026-12-22",
+   "source": "arXiv Robotics (preprints)",
+   "source_id": "arxiv-robotics",
+   "kind": "research",
+   "category": "research",
+   "url": "https://arxiv.org/abs/2612.36621",
+   "description": "Constructing compact control barrier functions (CBFs) that accurately capture irregular safe regions remains an important yet challenging problem in safe robot navigation. Although learning CBFs from demonstrations can preserve more navigable space than simple geometric approximations, dense datasets can increase training costs and complex learned models can complicate interpretation and implementation in robots with limited computational resources. To address these challenges, this paper proposes a novel learning methodology that synthesizes explicit and compact CBF expressions by integrating a neighborhood inflation-based data reduction strategy with a Transformer-guided radial basis function (RBF) architecture. The framework consists of four stages. First, empirical safety data are collected, and conditions for safety certification over continuous regions are derived using Lipschitz bounds. Second, the data reduction strategy employs neighborhood inflation to select critical safe states whose adaptive neighborhoods collectively preserve the empirical safe region. This reduces the dataset size without sacrificing safety guarantees. Third, the reinforcement learning method guides a Transformer to select critical RBF centers from a data dictionary, while coefficient optimization completes the symbolic CBF expressions. Finally, the computational efficiency, safety compliance, and reduced geometric conservatism of the synthesized CBFs are validated through high-fidelity simulations and lab-scale experiments with unmanned surface vessels (USVs).",
+   "direction_ids": [
+    "physical-ai"
+   ],
+   "orgs": []
+  },
+  {
    "id": "arxiv-robotics-e62ed93ccdbc",
    "title": "SafeRobo: Real-World Data for Training Generalist Robots in Safe Manipulation",
    "date": "2026-12-21",
@@ -206,6 +236,21 @@
    "orgs": []
   },
   {
+   "id": "arxiv-robotics-d2fb3bf8ca7c",
+   "title": "Interaction-Aware Diffusion for Safety-Critical Scenario Generation via Latent World Models",
+   "date": "2026-12-21",
+   "source": "arXiv Robotics (preprints)",
+   "source_id": "arxiv-robotics",
+   "kind": "research",
+   "category": "research",
+   "url": "https://arxiv.org/abs/2612.36025",
+   "description": "Effective simulation-based testing of autonomous driving systems (ADSs) requires realistic and safety-critical scenarios in which surrounding vehicles interact with the ego vehicle to expose unsafe decisions. However, search-based methods rely on costly simulation runs to observe such interactions, whereas learning-based methods are either constrained by predefined behavior templates or primarily guided by adversarial objectives that overlook the resulting interactions. In this paper, we present DiffScenario, an interaction-aware scenario generation framework that combines a conditional diffusion model with a latent world model. The world model predicts how the ego vehicle responds to candidate trajectories of surrounding vehicles and evaluates the scenario risk and interaction intensity, which are used to fine-tune the diffusion model to generate safety-critical scenarios. Furthermore, smoothness guidance during sampling ensures that the generated trajectories can be tracked by simulator controllers. We evaluate DiffScenario against four baselines on two ADSs: one end-to-end and one modular. The results show that, after filtering out false-positive collisions, DiffScenario achieves the highest valid collision rates of 21.00% and 18.50% on the two ADSs, outperforming the strongest baseline by 31.25% and 23.33%, respectively, while maintaining the realism and executability of the generated trajectories.",
+   "direction_ids": [
+    "physical-ai"
+   ],
+   "orgs": []
+  },
+  {
    "id": "arxiv-robotics-2d0c6280857a",
    "title": "Preparing for Humanoid Robot Integration in Construction Sites: Autonomy, Operational Integration, and Safety Management",
    "date": "2026-12-21",
@@ -215,6 +260,21 @@
    "category": "research",
    "url": "https://arxiv.org/abs/2612.35051",
    "description": "Rapid advances in physical AI and humanoid robotics are opening new possibilities for construction automation. Their integration into construction sites raises fundamental questions about industry preparedness. While previous studies have examined construction robot adoption and technical capabilities, limited evidence is available on how expectations regarding humanoid robots translate into site management arrangements. To this end, this study examined construction practitioner perspectives on humanoid robot autonomy, operational integration, and safety management. Six critical management dimensions were identified through a two-round expert review. Survey responses from 56 experienced construction practitioners were examined using descriptive, cross-tabulation, and exploratory subgroup analyses. The findings revealed that practitioners valued task flexibility while favoring clearly defined boundaries on autonomous decision-making. Practitioners distinguished stakeholder responsibilities for task assignment, coordination, emergency intervention, and restart authorization. They also emphasized workforce training, supporting infrastructure, and work-planning adjustments while generally favoring robots that adapt to existing construction processes. These findings were synthesized into six integrated management principles and a conceptual framework, whose application was illustrated through a hypothetical material handling and on-site transportation scenario. This study provides practitioner-based insights into how the construction industry and its jobsites need to evolve, wh…",
+   "direction_ids": [
+    "physical-ai"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "arxiv-robotics-0ee84c941847",
+   "title": "MARVEL: Safe and Resilient Multi-Agent Reinforcement Learning under Actuator-Side Attacks",
+   "date": "2026-12-21",
+   "source": "arXiv Robotics (preprints)",
+   "source_id": "arxiv-robotics",
+   "kind": "research",
+   "category": "research",
+   "url": "https://arxiv.org/abs/2612.35837",
+   "description": "Multi-agent reinforcement learning (MARL) enables cooperative decision-making in connected autonomous vehicles (CAVs), yet ensuring safety under actuator-side corruptions remains challenging. While recent advances in safe reinforcement learning integrate control barrier function (CBF)-based safety filtering and reward shaping to encourage policies to internalize safety constraints, extending this paradigm to address resilience against actuator-side attacks remains largely unexplored. We propose MARVEL, a unified framework for resilience-aware cooperative learning and control that integrates attack-resilient control barrier functions (AR-CBFs) into MARL training. MARVEL combines attack-resilient safety filtering with resilience-aware reward shaping to minimize corrective interventions and preserve future maneuver feasibility, encouraging policies to internalize both safety and resilience objectives. Preliminary CARLA highway experiments using only a nominal CBF-QP at runtime suggest that MARVEL reduces collision rates under attack from 18% to 4% and recovery time by 65% compared with filter-only training, while reducing training-time filter interventions from 28.4% to 11.3%. Physical validation on cooperative F1TENTH vehicles is planned.",
    "direction_ids": [
     "physical-ai"
    ],
@@ -28967,40 +29027,6 @@
    ],
    "orgs": [
     "metr"
-   ]
-  },
-  {
-   "id": "openai-73fafdf6f45f",
-   "title": "Airbnb widens access to GPT-6 Astra and OpenAI frontier models",
-   "date": "2026-09-23",
-   "source": "OpenAI",
-   "source_id": "openai",
-   "kind": "official",
-   "category": "research",
-   "url": "https://openai.com/index/airbnb-gpt-6-astra",
-   "description": "Learn how Airbnb is expanding access to GPT-6 Astra and OpenAI frontier models to help engineering teams solve bugs, design systems, and ship faster.",
-   "direction_ids": [
-    "foundation-model"
-   ],
-   "orgs": [
-    "openai"
-   ]
-  },
-  {
-   "id": "openai-01d4e543c941",
-   "title": "Sam Altman’s remarks at the United Nations Security Council",
-   "date": "2026-09-23",
-   "source": "OpenAI",
-   "source_id": "openai",
-   "kind": "official",
-   "category": "policy",
-   "url": "https://openai.com/index/sam-altman-un-security-council-remarks",
-   "description": "OpenAI CEO Sam Altman discusses AI safety, human control, and international cooperation in remarks to the United Nations Security Council.",
-   "direction_ids": [
-    "foundation-model"
-   ],
-   "orgs": [
-    "openai"
    ]
   }
  ]
