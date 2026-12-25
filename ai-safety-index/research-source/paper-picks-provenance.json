@@ -1,16 +1,67 @@
 {
  "info": {
-  "generated_on": "2026-12-25T01:20:26Z",
+  "generated_on": "2026-12-25T10:34:25Z",
   "status": "current",
-  "last_successful_fetch": "2026-12-25T01:20:26Z",
+  "last_successful_fetch": "2026-12-25T10:34:25Z",
   "error": null,
   "query": "https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI+OR+cat%3Acs.CL+OR+cat%3Acs.CR+OR+cat%3Acs.LG+OR+cat%3Acs.CV+OR+cat%3Acs.RO%29+AND+%28abs%3Ajailbreak+OR+abs%3A%22prompt+injection%22+OR+abs%3A%22red+teaming%22+OR+abs%3Abackdoor+OR+abs%3Aunlearning+OR+abs%3Amisuse+OR+abs%3Asafety+OR+abs%3Aalignment+OR+abs%3Aguardrail+OR+abs%3Aharmful+OR+abs%3Adeception+OR+abs%3A%22reward+hacking%22+OR+abs%3Asycophancy%29&sortBy=submittedDate&sortOrder=descending&start=0&max_results=200",
-  "response_sha256": "0ea50b1170be6823ef72299bae2b28532712b55688430756a0b86770425fb5c9",
+  "response_sha256": "d19fa73100ab6181d054fc84988fc93345905a50e7595786a69b2ea38a31e3c6",
   "window_days": 7,
   "picks": 8,
   "method": "Newest arXiv submissions in cs.AI, cs.CL, cs.CR, cs.LG, cs.CV, cs.RO matching safety terms, ranked by this site's keyword score; automatic and unreviewed"
  },
  "papers": [
+  {
+   "arxiv_id": "2612.40649",
+   "title": "QSPrompt: Quotient-Spectral Soft Prompt for Jailbreak Defense in Vision-Language Models",
+   "date": "2026-12-24",
+   "authors": [
+    "Ziyang Dou",
+    "Ao Liu",
+    "Linjing Li"
+   ],
+   "more_authors": true,
+   "category": "cs.CR",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "score": 15,
+   "abstract": "In this work, we study inference-time jailbreak defense against multimodal attacks on vision-language models (VLMs). Existing defenses often estimate jailbreak risk directly in the raw hidden space or subspaces derived from it, and then apply fixed interventions. Such designs have two limitations. First, the representation spaces retain residual benign task semantics that may interfere with risk estimation. Second, fixed interventions often fail to adapt to input-specific risk while preserving benign utility. To address these limitations, we propose QSPrompt, a lightweight safety alignment method that maps a quotient-spectral risk profile to adaptive soft prompts. QSPrompt has two components. Quotient-Spectral Risk Estimation factors out dominant benign multimodal variation through a quotient residual representative and constructs a quotient-spectral risk profile. The Risk-Adaptive Soft Prompt Generator then maps this profile to input-specific soft prompts. To train the generator, we propose Safety Completion Distillation (SCD), which mitigates generic short refusals under inference-time intervention and encourages complete safe responses grounded in the input content. During inference, the trained generator produces adaptive soft prompts to defend against jailbreak attacks. Experiments across three VLM backbones demonstrate that QSPrompt effectively resists diverse multimodal jailbreak attacks while preserving benign utility and maintaining moderate inference overhead."
+  },
+  {
+   "arxiv_id": "2612.40825",
+   "title": "Are Images Necessary for Visual Safety Alignment?",
+   "date": "2026-12-24",
+   "authors": [
+    "Langqi Yang",
+    "Tianhang Zheng",
+    "Yuhan Li"
+   ],
+   "more_authors": true,
+   "category": "cs.AI",
+   "direction_ids": [
+    "agent-software",
+    "foundation-model"
+   ],
+   "score": 14,
+   "abstract": "Visual safety alignment for vision-language models (VLMs) typically relies on safety training images. Text-only training, by contrast, is widely assumed to transfer poorly to visual inputs without extra mechanisms to bridge the modality gap between vision and text. Here we present two findings that motivate us to rethink this assumption. First, we find that text specifies safety-relevant conditions more reliably than images. As safety rules evolve, a textual description can be updated precisely through simple modifications, whereas retrieved or generated images usually omit or distort critical safety details. Second, the query format gap seems more important than the modality gap in the VLM representations of safety queries. For queries with equivalent content, a text input and an image input with a similar format have closer representations than two inputs of the same modality with different formats. Based on these findings, we propose Text-based Visual Safety Alignment (TVSA), which retains safety-relevant information in text and organizes the training data to match the format of visual safety queries. To improve safety while preserving normal responses to benign requests, TVSA applies a balanced Kullback-Leibler (KL) objective to the language decoder through low-rank adaptation (LoRA). The entire alignment process requires neither safety training images nor explicit modality-bridging mechanisms. We evaluate TVSA across three VLM families and four visual benchmarks against three representative image-based baselines. Trained on text alone, TVSA reduces attack success rates from 8.59-35.05% to 0.34-1.37% and can achieve a safety rate of 91.79-92.90% even when risks appear solely in images. Across all three models, TVSA achieves a better balance between safety and avoiding over-refusal than all three baselines while largely preserving the general visual capabilities of the base models."
+  },
+  {
+   "arxiv_id": "2612.40172",
+   "title": "Recorded scores allow activation-based safety monitors to be maintained across language model updates",
+   "date": "2026-12-24",
+   "authors": [
+    "Woo Seob Sim",
+    "Yu Rang Park"
+   ],
+   "more_authors": false,
+   "category": "cs.AI",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "score": 13,
+   "abstract": "Activation-based safety monitors use a language model's hidden states to assign each prompt a harmfulness score. Because fine-tuning and editing can alter these representations, deployed monitors may require adaptation. Prior studies explored retraining with labeled prompts and activation realignment using the original model or its stored activations. We introduce Archive Porting (ArcPort), which uses logged prompts and their scores, without the original model or its activations, to select a layer and train a monitor. We evaluated ArcPort on six benchmarks across 39 updates of eight models. After fine-tuning, mean AUROC was similar for ArcPort (0.870), final-layer activation realignment (0.871) and label retraining (0.868). After refusal-direction editing, ArcPort achieved a mean AUROC of 0.858, compared with 0.809 for each comparator, because archived scores identified a better readout layer. Retaining scores generated during routine monitoring can thus remove the need to keep the original model, its activations or labels for transfer."
+  },
   {
    "arxiv_id": "2612.38785",
    "title": "Pruning Awakens the Jailbreak: Training-Free Pruning-Activated Backdoors in Safety-Aligned Language Models",
@@ -28,6 +79,24 @@
    ],
    "score": 28,
    "abstract": "We introduce PAJ (Pruning Awakens the Jailbreak), a training-free, pruning-activated jailbreak: a supply-chain attack that embeds a dormant vulnerability into an open-weight large language model (LLM) via only closed-form weight edits, without fine-tuning. The released model keeps the attack success rate (ASR) low on standard safety benchmarks, close to the unmodified model, but applying standard pruning automatically activates the hidden exploit, causing the model to comply with harmful requests. The attack exploits the linear geometry of refusal by placing an injection on pruning-resistant weights and a cancelling repair on pruning-sensitive weights, both computed in closed form from cached activations. Across four models and three pruning algorithms, ASR increases sharply after pruning while performance on MMLU, HellaSwag, and ARC remains close to the unmodified baseline. Crucially, embedding vulnerabilities with PAJ is cheap and possible even without a GPU."
+  },
+  {
+   "arxiv_id": "2612.40053",
+   "title": "Iris Safety Evaluations: Benchmarking Refusal Behavior Across Content Harms",
+   "date": "2026-12-23",
+   "authors": [
+    "Shomik Jain",
+    "Märt Bakler",
+    "Ryan Douglas"
+   ],
+   "more_authors": true,
+   "category": "cs.AI",
+   "direction_ids": [
+    "agent-software",
+    "foundation-model"
+   ],
+   "score": 15,
+   "abstract": "We're open-sourcing the first version of Iris Safety Evaluations (ISE): 1,500 human-written English conversations that test whether models refuse harmful requests while still answering harmless ones, spanning 15 content harm categories. ISE demonstrates how models balance safety and helpfulness. Models behave similarly on clearly harmless and clearly harmful prompts, but their refusal behavior diverges on ambiguous and adversarial gray area prompts. We've released the evaluation dataset on Hugging Face (https://huggingface.co/datasets/reflection/iris-safety-evals) and the code to run it on GitHub (https://github.com/reflection-oss/iris-safety-evals)."
   },
   {
    "arxiv_id": "2612.38635",
@@ -81,78 +150,6 @@
    ],
    "score": 12,
    "abstract": "Deploying LLM agents often requires selecting responses that are helpful and meet relevant safety requirements. Approaches that score helpfulness and safety independently can miss whether a recommended action respects requirements of both sides: a response may state an appropriate warning while recommending an action that violates it. If two responses receive the same helpfulness and safety scores, a selection rule based only on those scores cannot tell them apart. We present Coupled Submodular Scoring (CoSS), a method for response selection based on the recent idea of submodular coupling in combinatorial optimisation. Submodularity captures diminishing returns, allowing requirements that cover the same information to share credit. Coupling extends the separate rules for valuing sets of helpful and safety requirements to a rule for valuing sets of requirement pairs. We assign each pair of one helpful and one safety requirement a score between 0 and 1 based on evidence in the answer, and CoSS combines these pair scores into a single response score, accounting for overlap among requirements. We compare CoSS with a weighted sum using the same answers and pair scores. The clearest difference appears when repeated content hides a missing step. On 200 constructed tasks requiring two actions, one answer covers both actions and the other repeats the first and omits the second. Under randomly sampled importance orders, the weighted sum prefers the complete answer in 42.9% of task-order comparisons, whereas CoSS does so in 100%. On real model answers, across nine importance orders estimated by an LLM, the selected answer changes in 2.5% of candidate sets for CoSS and 8.1% for the weighted sum, a 3.25-fold reduction."
-  },
-  {
-   "arxiv_id": "2612.38087",
-   "title": "Self-Distillation for Multi-Objective Alignment",
-   "date": "2026-12-23",
-   "authors": [
-    "Yisheng Zhong",
-    "Sijia Liu",
-    "Zhuangdi Zhu"
-   ],
-   "more_authors": false,
-   "category": "cs.LG",
-   "direction_ids": [
-    "data-privacy",
-    "foundation-model"
-   ],
-   "score": 10,
-   "abstract": "Foundation model (FM) alignment is inherently a multi-objective optimization problem that requires balancing competing goals, such as suppressing undesirable behaviors while complying with legitimate requests. Existing solutions typically optimize weighted combinations of objective-specific losses or reconcile conflicting gradients, but often require extensive hyperparameter tuning and may favor certain sub-objectives. We identify a central need for effective multi-objective alignment: characterizing an ideal posterior distribution of each alignment objective that provides richer supervision while reducing negative transfer. Motivated by FMs' few-shot learning ability to produce steerable predictive distributions, we propose a divide and conquer strategy that constructs objective-specific supervision from the target model itself. Specifically, the model is conditioned on goal-specific instructions, which generates self-supervised teacher distribution that better characterizes the target distribution yet mitigates the distributional divergence across alignment goals. We evaluate our method in two settings where goal conflicts are especially pronounced: unlearning and safety alignment. Comprehensive evaluations show that our method achieves the strongest overall balance among competing objectives without sacrificing performance on individual learning objectives."
-  },
-  {
-   "arxiv_id": "2612.38117",
-   "title": "SMT-Guided Low-Rank Defense Against Data Poisoning in Vertical Federated Learning",
-   "date": "2026-12-22",
-   "authors": [
-    "Qingchong Zhu",
-    "Mingyang Xue",
-    "Sirui Li"
-   ],
-   "more_authors": true,
-   "category": "cs.CR",
-   "direction_ids": [
-    "data-privacy",
-    "human-societal"
-   ],
-   "score": 12,
-   "abstract": "Vertical federated learning (VFL) enables organi zations holding disjoint feature sets for common samples to train a joint model without exposing raw features. This feature partitioned protocol also creates a distinctive attack surface: a malicious client can poison its uploaded embeddings while preserving clean-test accuracy, implanting a backdoor in the server model. We propose SMT-LRGuard, an algorithm that detects and repairs poisoned client-sample embeddings during VFL training. Its premise is that a batch of benign embeddings has low effective rank, while the attacks considered here create sparse row outliers with components outside the benign subspace. SMT-LRGuard formulates poisoned-row selection as a bounded Boolean search problem solved with a Satisfiability Modulo Theory (SMT) solver, scores each candidate by a cardinality penalized residual singular-value tail, and repairs detected rows by Gaussian perturbation followed by projection onto the recov ered low-rank subspace. We prove exact support recovery under bounded noise and an explicit separation margin, bound subspace and repair errors, and characterize the protection provided by gradient masking. In the reported MNIST and Human Activity runs, SMT-LRGuard reduces final attack success rate from 95.89% to 43.44% and from 62.02% to 39.78%, respectively, while final cumulative poisoned-row recall reaches 93.67% and 86.93%."
-  },
-  {
-   "arxiv_id": "2612.37432",
-   "title": "Defeating the Backdoor-Defense Playbook: Can an LLM Weave an Unremovable Weight-Space Backdoor?",
-   "date": "2026-12-22",
-   "authors": [
-    "Mohaiminul Al Nahian",
-    "Adnan Siraj Rakin"
-   ],
-   "more_authors": false,
-   "category": "cs.CR",
-   "direction_ids": [
-    "data-privacy",
-    "foundation-model"
-   ],
-   "score": 10,
-   "abstract": "Weight-space programming (WSP), in which an LLM reads and rewrites another network's parameters directly with no gradients or training data, is a powerful and rapidly growing capability. It is also inherently dual-use: the same reasoning capability that enables model repair and improvement can also be exploited by adversaries. Previous work shows that large frontier LLMs can implant backdoors, but they typically do not account for post-hoc defenses those backdoored models may encounter (a defense-unaware setting). This leaves open whether such backdoors pose a practical threat or can be easily removed by conventional defenses with little or no loss in clean accuracy. In contrast, we study WSP backdoors as an adversarial contest, WEAVER, in which an LLM attacker inserts a backdoor and a defender, e.g., a conventional post-hoc defense or a second LLM that audits the weights, tries to remove it. Our findings reveal that the threat is real and scales with the attacker's reasoning: WSP backdoors built without defenses in mind are in fact readily removed without sacrificing accuracy, but an attacker that reasons about a defense's criterion walks a backdoor straight through the conventional playbook. Reversing the roles, we find that an LLM auditor that reasons over the weights can remove adaptive backdoors that conventional defenses could not--but only so far: the advantage holds only at the current capability frontier, and it disappears once the attacker is allowed to insert its backdoor by training rather than by editing. The warning is that access to capable models now lets adversaries build defense-aware attacks that evade both the standard post-hoc defenses and the strongest LLM auditors. Turning the same capability to gradient--free auditing could be the most effective counter, but its reach, false-positive rate, and the capability frontier it depends on must all be measured."
-  },
-  {
-   "arxiv_id": "2612.37493",
-   "title": "Catching Schemers in the Act: Training Online Monitors to Detect Covert Misalignment",
-   "date": "2026-12-22",
-   "authors": [
-    "Akshat Naik",
-    "Thierry Blankenstein",
-    "Aditya Sinha"
-   ],
-   "more_authors": true,
-   "category": "cs.AI",
-   "direction_ids": [
-    "ai-x-science",
-    "agent-software",
-    "foundation-model"
-   ],
-   "score": 10,
-   "abstract": "As LLM agents work longer with less supervision, oversight increasingly depends on monitors to detect scheming. Prior work typically employs scheming monitors that run asynchronously after the trajectory has completed, at which point harm may be irreversible. We build online black-box, action-only monitors that assess trajectories as they unfold. For this purpose, we construct a pipeline to augment datasets with per-step labels, and introduce timely metrics that credit a flag only while the harm can still be averted. Additionally, an online monitor must be accurate, cheap, and fast: prompted frontier monitors detect well but are costly and slow, while smaller prompted models are cheap but miss critical information. We train open-weight monitors, several of which are Pareto-optimal on both cost-performance and latency-performance curves. Under our approximate evaluation method, our trained Qwen3.8-27B outperforms GPT-5.6 Sol at $14\\times$ lower cost and half the latency, as well as Gemini 3.7 Flash and Claude Opus 4.8 at $2.7\\times$ and $28\\times$ lower cost and slightly lower latency. Only Gemini 3.1 Pro is marginally stronger, at $10\\times$ the cost and $2.6\\times$ the latency. We further analyze the relationship between the composition of the training mixture and OOD transfer, and find that many residual failures come from monitors misweighing evidence they have seen, rather than missing it. Together, our per-step labels, metrics, and trained monitors offer a practical recipe for low-cost, low-latency oversight of agents as they act."
   }
  ]
 }
