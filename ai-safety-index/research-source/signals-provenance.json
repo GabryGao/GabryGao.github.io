@@ -1,6 +1,6 @@
 {
  "info": {
-  "generated_on": "2026-12-27T17:58:23Z",
+  "generated_on": "2026-12-27T22:04:08Z",
   "status": "partial",
   "sources": [
    {
@@ -9,9 +9,9 @@
     "kind": "official",
     "url": "https://openai.com/news/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-27T17:58:23Z",
+    "last_successful_fetch": "2026-12-27T22:04:08Z",
     "records": 223,
-    "response_sha256": "5b5226208f07bc387cd82f23edca2bf840e74f3ee0d8e6025ef1e862052851fb"
+    "response_sha256": "9706ae96f64a0d1fbff3e112ca6e2de23d45d3e5766dd00d050e1e8689b831ca"
    },
    {
     "id": "deepmind",
@@ -19,7 +19,7 @@
     "kind": "official",
     "url": "https://deepmind.google/blog/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-27T17:58:23Z",
+    "last_successful_fetch": "2026-12-27T22:04:08Z",
     "records": 13,
     "response_sha256": "f66b2890b0b554a9b99d8e1d563b2b5fe202f35bca0ad3473bca81b73e7794bd"
    },
@@ -29,7 +29,7 @@
     "kind": "official",
     "url": "https://www.gov.uk/government/organisations/ai-security-institute.atom",
     "status": "ok",
-    "last_successful_fetch": "2026-12-27T17:58:23Z",
+    "last_successful_fetch": "2026-12-27T22:04:08Z",
     "records": 17,
     "response_sha256": "ae836458c7dfdc1e4927cd8085adc567ad05896c395658913af575e039780f99"
    },
@@ -38,9 +38,10 @@
     "name": "METR",
     "kind": "official",
     "url": "https://metr.org/feed.xml",
-    "status": "failed",
-    "error": "CalledProcessError",
-    "last_successful_fetch": "2026-12-27T11:59:41Z"
+    "status": "ok",
+    "last_successful_fetch": "2026-12-27T22:04:08Z",
+    "records": 111,
+    "response_sha256": "6bfd9de6b8ec8bf07d12f529afd56a5228fc220d634b15030c48dcdb4e13c716"
    },
    {
     "id": "nist",
@@ -48,7 +49,7 @@
     "kind": "official",
     "url": "https://www.nist.gov/news-events/news/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-27T17:58:23Z",
+    "last_successful_fetch": "2026-12-27T22:04:08Z",
     "records": 1,
     "response_sha256": "7bdd57bb4cfa995a1c8018c4932e1aac0100434a0fb89e7ab6063ecd90213a09"
    },
@@ -58,7 +59,7 @@
     "kind": "official",
     "url": "https://blogs.nvidia.com/blog/category/robotics/feed/",
     "status": "ok",
-    "last_successful_fetch": "2026-12-27T17:58:23Z",
+    "last_successful_fetch": "2026-12-27T22:04:08Z",
     "records": 2,
     "response_sha256": "67335d7418bf62ba3c3ef678f57dfc46965609cd5f67d7bbfa62542fd04de8f9"
    },
@@ -67,13 +68,9 @@
     "name": "arXiv Robotics (preprints)",
     "kind": "research",
     "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.RO+AND+%28ti%3Asafety+OR+ti%3Asafe+OR+ti%3Aattack+OR+ti%3Aadversarial+OR+abs%3A%22safety+constraints%22+OR+abs%3A%22safety-critical%22%29&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100",
-    "status": "ok",
-    "last_successful_fetch": "2026-12-27T17:58:23Z",
-    "records": 75,
-    "response_sha256": "a5b692c7a250d0c8ee56ea47ff528f2077a55f89e7f93f90d8145b3917756d38",
-    "candidate_limit": 100,
-    "review_status": "automatic, not peer reviewed",
-    "selection": "Newest cs.RO candidates matching the query, then physical-AI and safety filters"
+    "status": "failed",
+    "error": "CalledProcessError",
+    "last_successful_fetch": "2026-12-27T17:58:23Z"
    },
    {
     "id": "aiid",
@@ -81,9 +78,9 @@
     "kind": "incident",
     "url": "https://incidentdatabase.ai/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-27T17:58:23Z",
+    "last_successful_fetch": "2026-12-27T22:04:08Z",
     "records": 100,
-    "response_sha256": "f76cb6183bc692edb319f9722a43a3ed5db2a2fdfa235f37decce9b2e2d4d8ec"
+    "response_sha256": "7cbd7b9923a41108f79b2825a6d15177747eaf72552915df121b8d0e4a7f67dd"
    },
    {
     "id": "web-discovery",
@@ -97,7 +94,7 @@
     "last_successful_fetch": "2026-12-20T14:45:43Z"
    }
   ],
-  "record_count": 1786,
+  "record_count": 1852,
   "archive_days": 90,
   "policy": "Titles, dates, original links and short publisher summaries from primary feeds and public discovery metadata; discovery-provider links are never published; categories, directions and organisations are assigned by this site's keyword rules"
  },
@@ -117,6 +114,1029 @@
    ],
    "orgs": [
     "google"
+   ]
+  },
+  {
+   "id": "aiid-f89c289de78b",
+   "title": "El TSJ de Canarias multa a un abogado por citar hasta 48 sentencias falsas sugeridas por IA",
+   "date": "2026-12-27",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Canarias/Oficina-de-Comunicacion/Notas-de-prensa/El-TSJ-de-Canarias-multa-a-un-abogado-por-citar-hasta-48-sentencias-falsas-sugeridas-por-IA",
+   "description": "La Sala de lo Penal del Tribunal Superior de Justicia de Canarias (TSJC) ha impuesto una multa de 420 euros a un abogado como autor de una actuación contraria al deber de veracidad y a las reglas de la buena fe con abuso del servicio públic ... (https://incidentdatabase.ai/cite/1920#8833)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-e60437b01824",
+   "title": "Bescheid 2026-0.396.500",
+   "date": "2026-12-27",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://ris.bka.gv.at/Dokumente/Dsk/DSBT_20260722_2026_0_396_500_00/DSBT_20260722_2026_0_396_500_00.html",
+   "description": "\\[Anmerkung Bearbeiter/in: Namen und Firmen, Rechtsformen und Produktbezeichnungen, Adressen (inkl. URLs, IP- und E-Mail-Adressen), Aktenzahlen (und dergleichen), statistische Angaben etc., sowie deren Initialen und Abkürzungen können aus P ... (https://incidentdatabase.ai/cite/1918#8818)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-e1f542a02d25",
+   "title": "Kampf um Entschädigung nach Fehler der Gesichtserkennung",
+   "date": "2026-12-27",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.derstandard.at/story/3000000215580/kampf-um-entschaedigung-nach-fehler-der-gesichtserkennung",
+   "description": "Seit vier Jahren setzt die heimische Polizei zur Aufklärung von Verbrechen auch die digitale Gesichtserkennung ein. Das Bundeskriminalamt, die Landeskriminalämter und der Verfassungsschutz dürfen Bilder, die zum Beispiel von Überwachungskam ... (https://incidentdatabase.ai/cite/1919#8824)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-cf0ca0938b17",
+   "title": "Deepfake voice fraud dupes Swiss businessman into transferring millions",
+   "date": "2026-12-27",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.biometricupdate.com/202601/deepfake-voice-fraud-dupes-swiss-businessman-into-transferring-millions",
+   "description": "CEO fraud enabled by voice deepfake technology has claimed another victim, this time in Switzerland. Deploying audio manipulated to sound like a trusted business partner, fraudsters bamboozled an entrepreneur from the canton of Schwyz into ... (https://incidentdatabase.ai/cite/1917#8814)",
+   "direction_ids": [
+    "data-privacy",
+    "human-societal"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-ccfd1d17b4d2",
+   "title": "Australian companies grapple with cyber breaches in 2026",
+   "date": "2026-12-27",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.reuters.com/legal/litigation/australian-cyber-breaches-mount-2026-2026-12-18/",
+   "description": "December 24 - Australia's Praemium (PPS.AX) said on Thursday a cybersecurity incident had affected a secondary data environment of its wealth management platform Powerwrap, potentially exposing personal information. The breach is the lates ... (https://incidentdatabase.ai/cite/1916#8810)",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-bc41d98f46e9",
+   "title": "Experts of the Human Rights Committee Praise Austria’s Efforts to Identify Victims of Trafficking, Raise Questions on Dealing with Extreme Heat and the High Proportion of Women in Part-Time Work",
+   "date": "2026-12-27",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.ungeneva.org/en/news-media/meeting-summary/2026/10/experts-human-rights-committee-praise-austrias-efforts-identify",
+   "description": "The Human Rights Committee today concluded its consideration of the sixth periodic report of Austria on how the State implements the provisions of the International Covenant on Civil and Political Rights. Committee Experts praised Austria’s ... (https://incidentdatabase.ai/cite/1918#8823)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-bc3a112ff229",
+   "title": "Kinatico closes investigation into cyber incident",
+   "date": "2026-12-27",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://announcements.asx.com.au/asxpdf/20261202/pdf/077d1y0h51fk4p.pdf",
+   "description": "Leading Australian “Know Your People” RegTech company, Kinatico Limited (ASX:KYP) is pleased to advise that it has closed its internal investigation into the cyber incident that last week impacted one of its legacy solutions, Cited™. Cited ... (https://incidentdatabase.ai/cite/1916#8808)",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-badbac9daa79",
+   "title": "El TSJC investigará si un abogado citó sentencias inexistentes sugeridas por inteligencia artificial",
+   "date": "2026-12-27",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.europapress.es/islas-canarias/noticia-tsjc-investigara-si-abogado-cito-sentencias-inexistentes-sugeridas-inteligencia-artificial-20260105121729.html",
+   "description": "El Tribunal Superior de Justicia de Canarias (TSJC) ha acordado investigar una posible falta a la buena fe procesal de un abogado que presentó un recurso de apelación en el que citaba jurisprudencia e informes oficiales inexistentes presunt ... (https://incidentdatabase.ai/cite/1920#8835)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-ba9bfd0a4f33",
+   "title": "Multan con 420 euros a un abogado que incluyó en un recurso 48 citas de sentencias inventadas por una inteligencia artificial",
+   "date": "2026-12-27",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://efe.com/canarias/2026-02-13/multan-con-420-euros-a-un-abogado-que-incluyo-en-un-recurso-48-citas-de-sentencias-inventadas-por-la-ia/",
+   "description": "Las Palmas de Gran Canaria (EFE).- El Tribunal Superior de Justicia de Canarias (TSJC) ha multado con 420 euros a un abogado que introdujo en un recurso hasta 48 citas de jurisprudencia falsas, que hacían referencia a sentencias inexistente ... (https://incidentdatabase.ai/cite/1920#8837)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-b61af73e61f1",
+   "title": "KI-Stimme-Betrug: Schwyzer Unternehmer verliert Millionen",
+   "date": "2026-12-27",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.srf.ch/news/schweiz/mittels-ki-zu-millionenbetrug-ki-stimme-betrug-schwyzer-unternehmer-verliert-millionen",
+   "description": "Ein Geschäftsinhaber aus dem Kanton Schwyz ist Opfer eines sogenannten CEO-Fraud-Versuchs geworden. Eine unbekannte Täterschaft hat zur Täuschung künstliche Intelligenz eingesetzt und so mehrere Millionen Franken erbeutet. Die Überweisung ... (https://incidentdatabase.ai/cite/1917#8812)",
+   "direction_ids": [
+    "human-societal"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-a377aaa0c06b",
+   "title": "Folgeanfrage: Falsche Beschuldigung aufgrund fehlerhafter Gesichtserkennung (18380/AB)",
+   "date": "2026-12-27",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.parlament.gv.at/dokument/XXVII/AB/18380/imfname_1652923.pdf",
+   "description": "Der Abgeordnete zum Nationalrat Dr. Nikolaus Scherak, MA, Kolleginnen und Kollegen haben am 27. Juni 2024 unter der Nr. 18981/J an mich eine schriftliche parlamentarische Anfrage betreffend „Folgeanfrage: Falsche Beschuldigung aufgrund fehl ... (https://incidentdatabase.ai/cite/1919#8829)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-9ae96425d4d6",
+   "title": "Week 4: \"Urgent money transfer\" – CEO fraud remains a persistent threat to SMEs",
+   "date": "2026-12-27",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.bacs.admin.ch/en/26w4-en",
+   "description": "In the fast pace of daily business, emails from superiors often set priorities. When senior management issues an instruction, it is usually carried out quickly and without question. This reflex is deliberately exploited in CEO fraud. Attack ... (https://incidentdatabase.ai/cite/1917#8815)",
+   "direction_ids": [
+    "human-societal"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-9a90bc7fcc12",
+   "title": "Falsche Beschuldigung aufgrund fehlerhafter Gesichtserkennung (17230/AB)",
+   "date": "2026-12-27",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.parlament.gv.at/dokument/XXVII/AB/17230/imfname_1621813.pdf",
+   "description": "die Abgeordneten zum Nationalrat Dr. Nikolaus Scherak, MA, Kolleginnen und Kollegen haben am 9. Februar 2024 unter der Nr. 17798/J-NR/2024 an mich eine schriftliche parlamentarische Anfrage betreffend „Falsche Beschuldigung aufgrund fehlerh ... (https://incidentdatabase.ai/cite/1919#8828)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-99494148ea9f",
+   "title": "Kinatico Closes Its Cyber Probe and Brings Cited Back Online",
+   "date": "2026-12-27",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://stockwirex.com/asx-stock-news/tech-ai/kyp-kinatico-cyber-incident-investigation-december-2026/",
+   "description": "Key Takeaways Kinatico has closed its investigation into the cyber incident that hit Cited, with no extra impacts found since the 27 November announcement. Cited is back online, and no other Kinatico solutions were affected. No scanned i ... (https://incidentdatabase.ai/cite/1916#8809)",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-94eece656a0b",
+   "title": "Svitto, azienda perde milioni a causa di truffatori telefonici",
+   "date": "2026-12-27",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.rsi.ch/info/svizzera/Svitto-azienda-perde-milioni-a-causa-di-truffatori-telefonici--3438249.html",
+   "description": "Dei truffatori hanno ingannato telefonicamente un imprenditore del Cantone di Svitto e sottratto alla sua azienda diversi milioni di franchi. Per perpetrare la truffa hanno anche utilizzato l’intelligenza artificiale. I criminali hanno pre ... (https://incidentdatabase.ai/cite/1917#8813)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-850626468433",
+   "title": "L'arnaque au président se perfectionne",
+   "date": "2026-12-27",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://entrepriseromande.ch/web/er/w/l-arnaque-au-pr%C3%A9sident-se-perfectionne",
+   "description": "Un haut dirigeant de l'entreprise appelle un responsable des finances pour lui demander de réaliser un virement en urgence à un fournisseur étranger. Pas de doute, c'est bien lui. Sa voix est facilement reconnaissable, avec son accent typiq ... (https://incidentdatabase.ai/cite/1917#8816)",
+   "direction_ids": [
+    "ai-x-science"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-81e8548ad510",
+   "title": "Falsche Beschuldigung aufgrund fehlerhafter Gesichtserkennung (17798/J)",
+   "date": "2026-12-27",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.parlament.gv.at/dokument/XXVII/J/17798/fnameorig_1609765.html",
+   "description": "Am 4.2.2023 wurde in der Krone ein Bericht veröffentlicht, in welchem geschildert wird, dass sich ein unbeteiligter Bürger aufgrund fehlerhafter Gesichtserkennungssoftware plötzlich im Gefängnis wiederfindet. Die Geschichte beginnt am 23.05 ... (https://incidentdatabase.ai/cite/1919#8826)",
+   "direction_ids": [
+    "agent-software",
+    "human-societal"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-7fec75e9c2f6",
+   "title": "Falsche Beschuldigung aufgrund fehlerhafter Gesichtserkennung (17229/AB)",
+   "date": "2026-12-27",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.parlament.gv.at/dokument/XXVII/AB/17229/imfname_1621805.pdf",
+   "description": "Der Abgeordnete zum Nationalrat Dr. Nikolaus Scherak, MA, Kolleginnen und Kollegen haben am 9. Februar 2024 unter der Nr. 17797/J an mich eine schriftliche parlamentarische Anfrage betreffend „Falsche Beschuldigung aufgrund fehlerhafter Ges ... (https://incidentdatabase.ai/cite/1919#8827)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-78b40469c547",
+   "title": "Folgeanfrage: Falsche Beschuldigung aufgrund fehlerhafter Gesichtserkennung (18378/AB)",
+   "date": "2026-12-27",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.parlament.gv.at/dokument/XXVII/AB/18378/imfname_1652916.pdf",
+   "description": "die Abgeordneten zum Nationalrat Dr. Nikolaus Scherak, MA, Kolleginnen und Kollegen haben am 27. Juni 2024 unter der Nr. 18982/J-NR/2024 an mich eine schriftliche parlamentarische Anfrage betreffend „Folgeanfrage: Falsche Beschuldigung aufg ... (https://incidentdatabase.ai/cite/1919#8830)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-6dd9174896b1",
+   "title": "Keine Rechtsgrundlage, kein Problem? Polizei kämpft um ihre Gesichtserkennung",
+   "date": "2026-12-27",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://epicenter.works/content/keine-rechtsgrundlage-kein-problem-polizei-kaempft-um-ihre-gesichtserkennung",
+   "description": "Im März 2023 fotografierte die Polizei bei einer Klimademo in Wien einen Teilnehmer und ließ das Bild automatisiert durch ihre Gesichtsdatenbank mit mehr als einer halben Million Gesichtern laufen. Wir haben dagegen Beschwerde eingebracht, ... (https://incidentdatabase.ai/cite/1918#8819)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-5472e4a6085e",
+   "title": "DSB erklärt Einsatz von Gesichtserkennung durch Polizei für rechtswidrig",
+   "date": "2026-12-27",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://epicenter.works/content/dsb-erklaert-einsatz-von-gesichtserkennung-durch-polizei-fuer-rechtswidrig",
+   "description": "Update: Die LPD Wien hat Bescheidbeschwerde eingelegt und die Thematik vor Gericht geholt. Wir waren bei der öffentlichen Verhandlung und warten jetzt aufs Urteil. Mehr dazu hier. Im März 2023 nahm ein Mann an einer Klimademo in Wien teil. ... (https://incidentdatabase.ai/cite/1918#8821)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-4d6d0c91706b",
+   "title": "KI-Fehler: Das Tagebuch aus dem Horror-Knast",
+   "date": "2026-12-27",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.krone.at/3235486",
+   "description": "David P.s Drama sorgt für Aufregung. Wie am Sonntag von der „Krone“ in einer ausführlichen Reportage berichtet, war der junge Wiener im Frühjahr 2023 von einem polizeilichen KI-Gesichtsfelderkennungsprogramm fälschlicherweise als der gesuch ... (https://incidentdatabase.ai/cite/1919#8825)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-34e3fce02182",
+   "title": "Kinatico response to cyber incident",
+   "date": "2026-12-27",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://announcements.asx.com.au/asxpdf/20261127/pdf/0774zl1023pfpc.pdf",
+   "description": "Leading Australian “Know Your People” RegTech company, Kinatico Limited (ASX:KYP) advises that it is investigating a cyber incident relating to limited external AI agent driven activity within one of Kinatico’s legacy solutions, Cited™. As ... (https://incidentdatabase.ai/cite/1916#8806)",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-2f2c01797aa5",
+   "title": "Kinatico Cyber Incident: Personal Information of 320 Individuals Accessed After AI-Agent Activity",
+   "date": "2026-12-27",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.threatintel.co.nz/kinatico-cyber-incident-personal-information-of-320-individuals-accessed-after-ai-agent-activity/",
+   "description": "An Australian technology company with operations across Australia and New Zealand is investigating a cybersecurity incident involving unauthorised access to personal information held within one of its legacy software platforms. Kinatico Li ... (https://incidentdatabase.ai/cite/1916#8807)",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-160323e4efda",
+   "title": "Sentencia Penal 126/2025 Tribunal Superior de Justicia de Canarias . Sala de lo Civil y Penal, Rec. 140/2025 de 20 de diciembre del 2025",
+   "date": "2026-12-27",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.iberley.es/jurisprudencia/sentencia-penal-tribunal-superior-justicia-sala-lo-civil-y-penal-20-12-25-840738701",
+   "description": "Encabezamiento Visto el recurso de apelación n.º 0000140/2025 de esta Sala, correspondiente al procedimiento sumario ordinario 0000885/2022 del Juzgado de Instrucción n.º 2 de Santa Cruz de Tenerife, en el que por la Sección Segunda de la ... (https://incidentdatabase.ai/cite/1920#8834)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-12ad389d500e",
+   "title": "Auto de 10 de febrero de 2026, recurso de apelación 140/2025",
+   "date": "2026-12-27",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://websitedc.s3.amazonaws.com/documents/1771188875411.pdf",
+   "description": "ANTECEDENTES DE HECHO PRIMERO. En el fundamento cuarto de la sentencia de esta Sala, recaída en el rollo de apelación 140/2025, dijimos lo siguiente: En el fundamento segundo hemos dejado constancia de una cita espuria detectada en el esc ... (https://incidentdatabase.ai/cite/1920#8836)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-1036d57ecb59",
+   "title": "Kritik an Gesichtserkennung bei Demos",
+   "date": "2026-12-27",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://wien.orf.at/stories/3310896/",
+   "description": "Rund 140 Personen wurden rund um die Demonstration gegen die Gaskonferenz von 27. bis 29. März 2023 in Wien festgenommen. Die Protestierenden warfen der Polizei vor, besonders rigoros vorgegangen zu sein, es sei bei dem Einsatz zu überschie ... (https://incidentdatabase.ai/cite/1918#8820)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-05cd8764f496",
+   "title": "Wenn eine KI unsere Gesichter scannt",
+   "date": "2026-12-27",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://oe1.orf.at/programm/20250919/807463/Wenn-eine-KI-unsere-Gesichter-scannt",
+   "description": "An der ungarisch-serbischen Grenze wird David P. im Oktober 2023 festgenommen. Gegen ihn liegt ein internationaler Haftbefehl vor, ausgestellt von der Staatsanwaltschaft Graz. Das Video einer Supermarktüberwachungskamera belastete ihn. Der ... (https://incidentdatabase.ai/cite/1919#8831)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-01f25bd30a3c",
+   "title": "Kommentar: Wenn ein Gesicht zum Verdacht wird",
+   "date": "2026-12-27",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.amnesty.at/aus-dem-magazin/kommentar-wenn-ein-gesicht-zum-verdacht-wird/",
+   "description": "Wien, Ende März 2023. Bei Protesten gegen die Europäische Gaskonferenz nahe Stadtpark löst die Polizei eine Demonstration gewaltsam auf. Rund 140 Menschen werden festgenommen und ins Polizeianhaltezentrum Roßauer Lände gebracht. Einige verw ... (https://incidentdatabase.ai/cite/1918#8822)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-017620fd3345",
+   "title": "Sancionan a un abogado por el uso negligente de la IA",
+   "date": "2026-12-27",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.iberley.es/noticias/sancionan-un-abogado-uso-negligente-ia-36075",
+   "description": "El Tribunal Superior de Justicia de Canarias a través de un auto de 10 de febrero de 2026 en relación con un recurso de apelación en el que se detectaron múltiples irregularidades en las citas jurisprudenciales incluidas en el escrito proce ... (https://incidentdatabase.ai/cite/1920#8838)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-fd11ffb435e2",
+   "title": "Coles breach believed to be Australia's first known AI-assisted hack, had wider impact than reported",
+   "date": "2026-12-26",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394",
+   "description": "A hacker who broke into multiple Coles systems last month likely used artificial intelligence to carry out a rapid cyber attack that caused more disruption than reported, the ABC can reveal. Two sources with knowledge about the incident sa ... (https://incidentdatabase.ai/cite/1915#8801)",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-f6073395c9a7",
+   "title": "Offene Server zeigen, wie Angreifer mit KI-Agenten arbeiten",
+   "date": "2026-12-26",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.all-about-security.de/offene-server-zeigen-wie-angreifer-mit-ki-agenten-arbeiten/",
+   "description": "Rund 19,25 Millionen Datensätze in neun Minuten: Diesen Export aus einer Produktionsdatenbank beschreibt eine wiederhergestellte Aufgabenübersicht zum Angriffsframework ARTEX. Menge und Dauer stammen aus dieser Übersicht, die Art der Daten ... (https://incidentdatabase.ai/cite/1913#8788)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-f261e22d3d5a",
+   "title": "An AI-run attack on 25 financial targets cost about $30, Microsoft says",
+   "date": "2026-12-26",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://thenextweb.com/news/microsoft-ai-agent-attack-30-dollars-hacker-chats",
+   "description": "Cloudflare has told Business Insider how many real attacks its response team saw before this month’s surge. We have added that figure and its reasons for the rise. An attacker sent AI agents after 25 web addresses at financial institutions ... (https://incidentdatabase.ai/cite/1913#8789)",
+   "direction_ids": [
+    "ai-x-science",
+    "agent-software"
+   ],
+   "orgs": [
+    "microsoft"
+   ]
+  },
+  {
+   "id": "aiid-f1ffa19e7a37",
+   "title": "Coles Group investigates cybersecurity incident",
+   "date": "2026-12-26",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.drinkstrade.com.au/news/coles-group-investigates-cybersecurity-incident/",
+   "description": "Coles Group is investigating a cyber security incident but says it is not aware of any data being accessed or stolen. In an ASX announcement on Monday morning, the supermarket and liquor retail operator said it had “not identified any evid ... (https://incidentdatabase.ai/cite/1915#8803)",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-e33ca490dc70",
+   "title": "Owner of multiple Alabama hospitals takes some IT systems offline after cyberattack",
+   "date": "2026-12-26",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.wbrc.com/2026/12/25/owner-multiple-alabama-hospitals-takes-some-it-systems-offline-after-cyberattack/",
+   "description": "BIRMINGHAM, Ala. (WBRC) - Orlando Health, the owner of six Alabama hospitals, have taken some information technology systems offline after a recent cyberattack. Sunday, Dec. 20, Orlando Health officials announced that they had experienced ... (https://incidentdatabase.ai/cite/1914#8798)",
+   "direction_ids": [
+    "ai-x-science",
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-c47511276678",
+   "title": "DoIT Help Desk - WiscIT Portal and Email Outage",
+   "date": "2026-12-26",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://kb.wisc.edu/helpdesk/news.php?id=14483",
+   "description": "If you need tech assistance please call the DoIT Help Desk. Due to a WiscIT outage, users are not able to contact the DoIT Help Desk via email or the online WiscIT portal. DoIT is currently experiencing a WiscIT outage, which is the DoIT H ... (https://incidentdatabase.ai/cite/1912#8782)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-ada30f1d438a",
+   "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+   "date": "2026-12-26",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+   "description": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. In an update published on its website, Orlando Heal ... (https://incidentdatabase.ai/cite/1914#8799)",
+   "direction_ids": [
+    "ai-x-science",
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-abcdc9930a4e",
+   "title": "COLES INVESTIGATING CYBER SECURITY INCIDENT",
+   "date": "2026-12-26",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.colesgroup.com.au/DownloadFile.axd?file=%2FReport%2FComNews%2F20261116%2F03161766.pdf",
+   "description": "Coles Group Limited (ASX:COL) is currently investigating a cyber security incident. Based on the findings of our investigation to date, we have not identified any evidence that customer, team or supplier data has been compromised or remove ... (https://incidentdatabase.ai/cite/1915#8802)",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-a6dd26e2925d",
+   "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
+   "date": "2026-12-26",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+   "description": "In previous publications, Microsoft Security Research highlighted how misconfigurations can inadvertently expose sensitive data to the internet. Threat actors are no exception; we observed them leaving their Agentic Offensive Framework (AOF ... (https://incidentdatabase.ai/cite/1913#8785)",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": [
+    "microsoft"
+   ]
+  },
+  {
+   "id": "aiid-9d29d1265119",
+   "title": "Orlando Health offers few answers as 'cyber event' stretches into 3rd day",
+   "date": "2026-12-26",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://mynews13.com/fl/orlando/news/2026/12/23/orlando-health-offers-few-answers-as-cyber-event-stretches-into-third-day",
+   "description": "ORLANDO, Fla. — Orlando Health is three days into what they are calling a cyber event, leaving patients and some employees without access to medical records this week. Orlando Health said in a statement Wednesday that it “has experienced a ... (https://incidentdatabase.ai/cite/1914#8794)",
+   "direction_ids": [
+    "ai-x-science",
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-9c8afad81555",
+   "title": "Cyber incident disables Orlando Health network, forcing manual record keeping",
+   "date": "2026-12-26",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.wftv.com/news/local/cyber-incident-disables-orlando-health-network-forcing-manual-record-keeping/7T4JAMP22RGVDEIOSFGAZ7IP6A/",
+   "description": "ORLANDO, Fla. — A cyber incident on Monday morning disabled digital infrastructure and telephone services across Orlando Health’s Central Florida network. Hospitals and clinics were forced to switch to handwritten documentation and postpone ... (https://incidentdatabase.ai/cite/1914#8793)",
+   "direction_ids": [
+    "ai-x-science",
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-9a35b8d8d09e",
+   "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+   "date": "2026-12-26",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+   "description": "Since December 18, 2026, Microsoft Defender Experts investigated a campaign targeting Ivanti’s service principals and application integrations normally created under Microsoft Entra ID tenants. Ivanti has confirmed that a database storing c ... (https://incidentdatabase.ai/cite/1912#8776)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": [
+    "microsoft"
+   ]
+  },
+  {
+   "id": "aiid-99b52272718e",
+   "title": "Microsoft Finds ARTEX Hackers Exfiltrated 19.25 Million Financial Records Using AI Agents",
+   "date": "2026-12-26",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://cybersecuritynews.com/microsoft-finds-artex-hackers/",
+   "description": "Microsoft uncovered evidence that attackers using the ARTEX AI framework stole financial and identity data and left some of it on a publicly accessible server. An attacker-generated task summary described the export of approximately 19.25 ... (https://incidentdatabase.ai/cite/1913#8786)",
+   "direction_ids": [
+    "ai-x-science",
+    "agent-software"
+   ],
+   "orgs": [
+    "microsoft"
+   ]
+  },
+  {
+   "id": "aiid-972cf0fda6c5",
+   "title": "Supermarket group Coles investigates cybersecurity incident but provides little detail",
+   "date": "2026-12-26",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.abc.net.au/news/2026-11-16/coles-investigates-cybersecurity-breach-but-little-detail/107390824",
+   "description": "Supermarket group Coles is investigating a cybersecurity incident, but has provided little detail on what occurred. Coles disclosed the cyber attack in a statement to the stock exchange on Monday morning, saying it is currently not aware o ... (https://incidentdatabase.ai/cite/1915#8804)",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-93a1aa62875e",
+   "title": "Ivanti ITSM incident: Nomios SOC findings and guidance",
+   "date": "2026-12-26",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.nomios.co.uk/news-blog/ivanti-itsm-incident-nomios-soc-findings-guidance/",
+   "description": "The Nomios UK Cyber Defence Operations Centre (CDOC) is investigating malicious activity associated with the ongoing Ivanti IT Service Management (ITSM) cloud security incident. From approximately 01:38 UTC on 20 December 2026, our securit ... (https://incidentdatabase.ai/cite/1912#8779)",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-8466548b6be5",
+   "title": "Microsoft Details Agentic Attack Costs and Operational Failures",
+   "date": "2026-12-26",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.unite.ai/microsoft-details-agentic-attack-costs-and-operational-failures/",
+   "description": "Microsoft Security Research and Microsoft Threat Intelligence analyzed hundreds of exposed attacker-controlled servers, recovering work files, configurations and AI-agent conversations that show operators delegating attack decisions while s ... (https://incidentdatabase.ai/cite/1913#8790)",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": [
+    "microsoft"
+   ]
+  },
+  {
+   "id": "aiid-75384d2a49a5",
+   "title": "Ivanti Neurons Global Outage",
+   "date": "2026-12-26",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://uwm.edu/outages/list/ivanti-neurons-global-outage/",
+   "description": "Outage Description UW-Milwaukee is currently experiencing a major outage affecting Ivanti Neurons, the cloud platform used for IT service management and incident tracking, which is unavailable until further notice. If you need assistance w ... (https://incidentdatabase.ai/cite/1912#8784)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-7395ccff9f27",
+   "title": "Orlando Health MyChart portal back online, but patients say problems persist",
+   "date": "2026-12-26",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.wftv.com/news/local/orlando-health-mychart-portal-back-online-patients-say-problems-persist/RN3YIEHWH5BILMFELW7ZB5EKUM/",
+   "description": "ORLANDO, Fla. — Four days after Orlando Health reported a cyber event that disrupted its electronic systems, the hospital’s MyChart patient portal is working again. However, some patients say they are still experiencing problems and want a ... (https://incidentdatabase.ai/cite/1914#8796)",
+   "direction_ids": [
+    "ai-x-science",
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-719321df0d4c",
+   "title": "Ivanti IT Service Management Down",
+   "date": "2026-12-26",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://status.ivanticloud.com/incidents/7s1snlgcr914",
+   "description": "Update Posted Dec 26, 2026 - 19:10 UTC To contain a security incident, Ivanti has proactively suspended ITSM service. You can find more information here: https://forums.ivanti.com/s/article/Ivanti-IT-Service-Management-Security-Incident ( ... (https://incidentdatabase.ai/cite/1912#8777)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-69ed5e7c9e9d",
+   "title": "Service Outage Reported for RamsCentral",
+   "date": "2026-12-26",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://it.vcustatus.com/incidents/418662",
+   "description": "Investigating December 24, 2026 · 10:20 EST RamsCentral remains offline while the vendor addresses a cyber security incident. Per our vendor, restoration of service will take some time and it is anticipated to extend through the end of th ... (https://incidentdatabase.ai/cite/1912#8783)",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-5f7532758f3c",
+   "title": "Coles launches investigation into cyber incident",
+   "date": "2026-12-26",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://ia.acs.org.au/article/2026/coles-launches-investigation-into-cyber-incident.html",
+   "description": "Australian supermarket giant Coles has enlisted cybersecurity experts to help secure its systems in the wake of a cybersecurity incident, although initial investigations suggest no customer data has been compromised. On Monday morning, Col ... (https://incidentdatabase.ai/cite/1915#8805)",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-54f41632703f",
+   "title": "Ivanti takes ITSM cloud offline after automated attack using AI tools",
+   "date": "2026-12-26",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/",
+   "description": "Security software company Ivanti suspended all of its IT Service Management (ITSM) cloud environments after an automated attack powered by ARTEX was used to abuse the platform’s legitimate functions. The company took the systems offline to ... (https://incidentdatabase.ai/cite/1912#8781)",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-4f348d5ebf7d",
+   "title": "19,25 millones de registros en nueve minutos: Microsoft lee las conversaciones de los atacantes con sus agentes de IA",
+   "date": "2026-12-26",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.opensecurity.es/microsoft-conversaciones-atacantes-agentes-ia-artex-robo-registros-financieros/",
+   "description": "Microsoft ha encontrado cientos de servidores que los propios atacantes dejaron expuestos en internet, con las conversaciones que mantenían con sus agentes de inteligencia artificial. En uno de ellos, un resumen describe la extracción de un ... (https://incidentdatabase.ai/cite/1913#8787)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": [
+    "microsoft"
+   ]
+  },
+  {
+   "id": "aiid-376287561b5a",
+   "title": "Orlando Health reports “cyber event” disrupting electronic systems and phone lines",
+   "date": "2026-12-26",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://orlandoshine.com/orlando-health-reports-cyber-event-disrupting-electronic-systems-and-phone-lines/",
+   "description": "Orlando Health says a “cyber event” has disrupted several of its electronic systems and phone lines, and the health system has not said how many hospitals or patients are affected. “Orlando Health experienced a cyber event and is working d ... (https://incidentdatabase.ai/cite/1914#8792)",
+   "direction_ids": [
+    "ai-x-science",
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-2f7b3138d78a",
+   "title": "New Records Reveal Problems with Medicare’s AI Prior Authorization Experiment",
+   "date": "2026-12-26",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.eff.org/deeplinks/2026/09/new-records-reveal-problems-medicares-ai-prior-authorization-experiment",
+   "description": "EFF sued the government back in March for information about the Wasteful and Inappropriate Service Reduction (WISeR) model, a new Medicare program that uses AI to evaluate prior authorization requests for certain medical services. Today, we ... (https://incidentdatabase.ai/cite/1911#8771)",
+   "direction_ids": [
+    "ai-x-science",
+    "human-societal",
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-2a95dc84e725",
+   "title": "Schelmety v. Orlando Health, Inc. — Class Action Complaint",
+   "date": "2026-12-26",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.hallattorneys.com/dockets/orlando-health/01-complaint.pdf",
+   "description": "Cecilia Schelmety, individually and on behalf of all others similarly situated, sues Orlando Health, Inc. (“Orlando Health”). She alleges her own experiences on personal knowledge and the remaining facts on information and belief based on c ... (https://incidentdatabase.ai/cite/1914#8795)",
+   "direction_ids": [
+    "ai-x-science",
+    "human-societal"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-243750cebcff",
+   "title": "Wasteful and Inappropriate Service Reduction (WISeR) Model Six-Month Report",
+   "date": "2026-12-26",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.cms.gov/priorities/innovation/data-and-reports/2026/wiser-six-month-report",
+   "description": "Note: This is a preliminary analysis, CMS intends to release a full evaluation report in spring of 2027 representing a full year of data. Overview of Report Findings This interim report examines the first six months (January 5, 2026 – Jun ... (https://incidentdatabase.ai/cite/1911#8774)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-240461171079",
+   "title": "US hospital group Orlando Health believes it has contained an AI attack",
+   "date": "2026-12-26",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals",
+   "description": "US hospital group Orlando Health believes it has contained a cyberattack that disrupted patient care for days, it said in an update on Saturday. The group blames ARTEX, an AI hacking tool. “Based on our investigation to date, we believe th ... (https://incidentdatabase.ai/cite/1914#8800)",
+   "direction_ids": [
+    "ai-x-science",
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-1f72416c06a5",
+   "title": "Cyber Event",
+   "date": "2026-12-26",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.orlandohealth.com/updates",
+   "description": "Orlando Health made the purposeful and proactive decision to take offline select information technology systems out of an abundance of caution to protect our patients, team members and organization following a recent cyberattack. We are wo ... (https://incidentdatabase.ai/cite/1914#8791)",
+   "direction_ids": [
+    "ai-x-science",
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-1a7f6d95ee5b",
+   "title": "Thousands in WA, other states denied procedures under Medicare’s new AI reviews",
+   "date": "2026-12-26",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://washingtonstatestandard.com/2026/12/17/thousands-in-wa-other-states-denied-procedures-under-medicares-new-ai-reviews/",
+   "description": "More than 45,000 patients in six states, including Washington, have had their Medicare claims denied under a controversial new program using artificial intelligence to decide whether to pay for certain health procedures. That’s according t ... (https://incidentdatabase.ai/cite/1911#8773)",
+   "direction_ids": [
+    "ai-x-science"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-19db58be952e",
+   "title": "Orlando Health cyberattack disrupts care, patient claims, as lawsuits allege data theft",
+   "date": "2026-12-26",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.fox35orlando.com/news/orlando-health-cyberattack-disrupts-care-patient-claims-lawsuits-allege-data-theft",
+   "description": "The Brief Orlando Health is in its fourth day of cyber-related disruptions, affecting patients' access to records, doctors and medications.Two lawsuits allege a ransomware group stole nearly 11 gigabytes of data, potentially including sens ... (https://incidentdatabase.ai/cite/1914#8797)",
+   "direction_ids": [
+    "ai-x-science",
+    "agent-software",
+    "human-societal"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-167a6a46c82f",
+   "title": "DelBene, Patients, Providers Raise Alarm About Medicare AI Denial Experiment",
+   "date": "2026-12-26",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://delbene.house.gov/news/documentsingle.aspx?DocumentID=4363",
+   "description": "Today, Congresswoman Suzan DelBene (WA-01) hosted health care providers and Medicare patients at UW Medical Center to raise growing concerns about the Trump administration’s Wasteful and Inappropriate Service Reduction (WISeR) program, whic ... (https://incidentdatabase.ai/cite/1911#8772)",
+   "direction_ids": [
+    "ai-x-science"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-129227bc0bd4",
+   "title": "Medicare WISeR prior authorizations needed Congress’ prior authorization, lawmakers say",
+   "date": "2026-12-26",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.medicaleconomics.com/view/medicare-wiser-prior-authorizations-needed-congress-prior-authorization-lawmakers-say",
+   "description": "Key Takeaways A CRA resolution could rescind WISeR after GAO concluded CMS should have submitted the model to Congress before implementation as a rule altering rights and obligations. WISeR applies AI-supported prior authorization (PA) in ... (https://incidentdatabase.ai/cite/1911#8770)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-10e9e5788444",
+   "title": "Ivanti Integration: Suspicious Client Secret Sign-Ins In Multiple Customer Tenants",
+   "date": "2026-12-26",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.obsidiansecurity.com/incident-watch/ivanti-integration-suspicious-client-secret-sign-ins-in-multiple-customer-tenants",
+   "description": "The Obsidian Security threat research team has observed suspicious sign-ins that used client secrets of Microsoft Entra ID applications used by Ivanti integrations. On December 20, 2026, within about one minute, sign-ins of this kind hit Iv ... (https://incidentdatabase.ai/cite/1912#8778)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": [
+    "microsoft"
+   ]
+  },
+  {
+   "id": "aiid-0cf18da4dc9e",
+   "title": "Medicare",
+   "date": "2026-12-26",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-07-16/html/CREC-2026-07-16-pt1-PgS4131-2.htm",
+   "description": "Ms. CANTWELL. Mr. President, today, we are faced with a critical choice here in the U.S. Senate and across the country about the future of traditional Medicare. We had an opportunity to protect Medicare, the thing that seniors care about m ... (https://incidentdatabase.ai/cite/1911#8775)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-0b54a5735278",
+   "title": "Ivanti ITSM cloud incident: Entra app access via shared secrets",
+   "date": "2026-12-26",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://expel.com/blog/ivanti-itsm-incident-entra-app-access/",
+   "description": "The Ivanti ITSM cloud incident is unauthorized access to Microsoft Entra apps tied to Ivanti IT Service Management (ITSM) integrations. Attackers used existing application credentials shared with Ivanti ITSM, such as client secrets, to sign ... (https://incidentdatabase.ai/cite/1912#8780)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": [
+    "microsoft"
    ]
   },
   {
