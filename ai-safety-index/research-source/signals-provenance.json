@@ -1,6 +1,6 @@
 {
  "info": {
-  "generated_on": "2026-12-27T11:59:41Z",
+  "generated_on": "2026-12-27T17:58:23Z",
   "status": "partial",
   "sources": [
    {
@@ -9,9 +9,9 @@
     "kind": "official",
     "url": "https://openai.com/news/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-27T11:59:41Z",
+    "last_successful_fetch": "2026-12-27T17:58:23Z",
     "records": 223,
-    "response_sha256": "5e7a1d12b90c0f63132c0c46be470cc575d461f266f4ffc5330b88189b8ebcfc"
+    "response_sha256": "5b5226208f07bc387cd82f23edca2bf840e74f3ee0d8e6025ef1e862052851fb"
    },
    {
     "id": "deepmind",
@@ -19,9 +19,9 @@
     "kind": "official",
     "url": "https://deepmind.google/blog/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-27T11:59:41Z",
+    "last_successful_fetch": "2026-12-27T17:58:23Z",
     "records": 13,
-    "response_sha256": "fab16b7bd9841e0ecb53d287d635f7f63507261572a0e97dccb67c9e1881fc3b"
+    "response_sha256": "f66b2890b0b554a9b99d8e1d563b2b5fe202f35bca0ad3473bca81b73e7794bd"
    },
    {
     "id": "uk-aisi",
@@ -29,7 +29,7 @@
     "kind": "official",
     "url": "https://www.gov.uk/government/organisations/ai-security-institute.atom",
     "status": "ok",
-    "last_successful_fetch": "2026-12-27T11:59:41Z",
+    "last_successful_fetch": "2026-12-27T17:58:23Z",
     "records": 17,
     "response_sha256": "ae836458c7dfdc1e4927cd8085adc567ad05896c395658913af575e039780f99"
    },
@@ -38,10 +38,9 @@
     "name": "METR",
     "kind": "official",
     "url": "https://metr.org/feed.xml",
-    "status": "ok",
-    "last_successful_fetch": "2026-12-27T11:59:41Z",
-    "records": 111,
-    "response_sha256": "6bfd9de6b8ec8bf07d12f529afd56a5228fc220d634b15030c48dcdb4e13c716"
+    "status": "failed",
+    "error": "CalledProcessError",
+    "last_successful_fetch": "2026-12-27T11:59:41Z"
    },
    {
     "id": "nist",
@@ -49,7 +48,7 @@
     "kind": "official",
     "url": "https://www.nist.gov/news-events/news/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-27T11:59:41Z",
+    "last_successful_fetch": "2026-12-27T17:58:23Z",
     "records": 1,
     "response_sha256": "7bdd57bb4cfa995a1c8018c4932e1aac0100434a0fb89e7ab6063ecd90213a09"
    },
@@ -59,7 +58,7 @@
     "kind": "official",
     "url": "https://blogs.nvidia.com/blog/category/robotics/feed/",
     "status": "ok",
-    "last_successful_fetch": "2026-12-27T11:59:41Z",
+    "last_successful_fetch": "2026-12-27T17:58:23Z",
     "records": 2,
     "response_sha256": "67335d7418bf62ba3c3ef678f57dfc46965609cd5f67d7bbfa62542fd04de8f9"
    },
@@ -69,9 +68,9 @@
     "kind": "research",
     "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.RO+AND+%28ti%3Asafety+OR+ti%3Asafe+OR+ti%3Aattack+OR+ti%3Aadversarial+OR+abs%3A%22safety+constraints%22+OR+abs%3A%22safety-critical%22%29&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100",
     "status": "ok",
-    "last_successful_fetch": "2026-12-27T11:59:41Z",
+    "last_successful_fetch": "2026-12-27T17:58:23Z",
     "records": 75,
-    "response_sha256": "b42795aab1aba06e07e25d1ee22f1ca9bcef80b2e474c3032035c4a1703d9069",
+    "response_sha256": "a5b692c7a250d0c8ee56ea47ff528f2077a55f89e7f93f90d8145b3917756d38",
     "candidate_limit": 100,
     "review_status": "automatic, not peer reviewed",
     "selection": "Newest cs.RO candidates matching the query, then physical-AI and safety filters"
@@ -82,7 +81,7 @@
     "kind": "incident",
     "url": "https://incidentdatabase.ai/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-27T11:59:41Z",
+    "last_successful_fetch": "2026-12-27T17:58:23Z",
     "records": 100,
     "response_sha256": "f76cb6183bc692edb319f9722a43a3ed5db2a2fdfa235f37decce9b2e2d4d8ec"
    },
@@ -98,11 +97,28 @@
     "last_successful_fetch": "2026-12-20T14:45:43Z"
    }
   ],
-  "record_count": 1785,
+  "record_count": 1786,
   "archive_days": 90,
   "policy": "Titles, dates, original links and short publisher summaries from primary feeds and public discovery metadata; discovery-provider links are never published; categories, directions and organisations are assigned by this site's keyword rules"
  },
  "records": [
+  {
+   "id": "deepmind-7ae5d5093d75",
+   "title": "Dedicated cryptanalysis safeguards for Gemini",
+   "date": "2026-12-27",
+   "source": "Google DeepMind",
+   "source_id": "deepmind",
+   "kind": "official",
+   "category": "defense",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "description": "",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": [
+    "google"
+   ]
+  },
   {
    "id": "arxiv-robotics-74ddd449ec17",
    "title": "Acceptance of Autonomous Mobile and Humanoid Service Robots in Application Contexts: The Role of Trust, Perceived Safety, and Intention to Use",
