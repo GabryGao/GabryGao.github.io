@@ -1,6 +1,6 @@
 {
  "info": {
-  "generated_on": "2026-12-28T20:42:56Z",
+  "generated_on": "2026-12-29T03:16:05Z",
   "status": "partial",
   "sources": [
    {
@@ -9,9 +9,9 @@
     "kind": "official",
     "url": "https://openai.com/news/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-28T20:42:56Z",
+    "last_successful_fetch": "2026-12-29T03:16:05Z",
     "records": 223,
-    "response_sha256": "6a4feec92b440fb28d36082af64f1faaa6d7857d68a94570cffe739bd52ef431"
+    "response_sha256": "a5e8319cd105810ea55386d4ab554d0567687f23a1a91e342614b2f5489b71cd"
    },
    {
     "id": "deepmind",
@@ -19,7 +19,7 @@
     "kind": "official",
     "url": "https://deepmind.google/blog/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-28T20:42:56Z",
+    "last_successful_fetch": "2026-12-29T03:16:05Z",
     "records": 13,
     "response_sha256": "f66b2890b0b554a9b99d8e1d563b2b5fe202f35bca0ad3473bca81b73e7794bd"
    },
@@ -29,7 +29,7 @@
     "kind": "official",
     "url": "https://www.gov.uk/government/organisations/ai-security-institute.atom",
     "status": "ok",
-    "last_successful_fetch": "2026-12-28T20:42:56Z",
+    "last_successful_fetch": "2026-12-29T03:16:05Z",
     "records": 17,
     "response_sha256": "ae836458c7dfdc1e4927cd8085adc567ad05896c395658913af575e039780f99"
    },
@@ -38,9 +38,10 @@
     "name": "METR",
     "kind": "official",
     "url": "https://metr.org/feed.xml",
-    "status": "failed",
-    "error": "CalledProcessError",
-    "last_successful_fetch": "2026-12-28T09:53:39Z"
+    "status": "ok",
+    "last_successful_fetch": "2026-12-29T03:16:05Z",
+    "records": 111,
+    "response_sha256": "6bfd9de6b8ec8bf07d12f529afd56a5228fc220d634b15030c48dcdb4e13c716"
    },
    {
     "id": "nist",
@@ -48,7 +49,7 @@
     "kind": "official",
     "url": "https://www.nist.gov/news-events/news/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-28T20:42:56Z",
+    "last_successful_fetch": "2026-12-29T03:16:05Z",
     "records": 1,
     "response_sha256": "7bdd57bb4cfa995a1c8018c4932e1aac0100434a0fb89e7ab6063ecd90213a09"
    },
@@ -58,7 +59,7 @@
     "kind": "official",
     "url": "https://blogs.nvidia.com/blog/category/robotics/feed/",
     "status": "ok",
-    "last_successful_fetch": "2026-12-28T20:42:56Z",
+    "last_successful_fetch": "2026-12-29T03:16:05Z",
     "records": 2,
     "response_sha256": "67335d7418bf62ba3c3ef678f57dfc46965609cd5f67d7bbfa62542fd04de8f9"
    },
@@ -68,9 +69,9 @@
     "kind": "research",
     "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.RO+AND+%28ti%3Asafety+OR+ti%3Asafe+OR+ti%3Aattack+OR+ti%3Aadversarial+OR+abs%3A%22safety+constraints%22+OR+abs%3A%22safety-critical%22%29&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100",
     "status": "ok",
-    "last_successful_fetch": "2026-12-28T20:42:56Z",
+    "last_successful_fetch": "2026-12-29T03:16:05Z",
     "records": 75,
-    "response_sha256": "e1e78b19563f66a811328fd244d982e94aa133b1136a54d15f0064cac8db3da8",
+    "response_sha256": "b44c9d86b86d1333e142619c89158e6275ade9b68e3ed72fd1178f54ce2fc8b5",
     "candidate_limit": 100,
     "review_status": "automatic, not peer reviewed",
     "selection": "Newest cs.RO candidates matching the query, then physical-AI and safety filters"
@@ -81,7 +82,7 @@
     "kind": "incident",
     "url": "https://incidentdatabase.ai/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-28T20:42:56Z",
+    "last_successful_fetch": "2026-12-29T03:16:05Z",
     "records": 100,
     "response_sha256": "7cbd7b9923a41108f79b2825a6d15177747eaf72552915df121b8d0e4a7f67dd"
    },
@@ -97,7 +98,7 @@
     "last_successful_fetch": "2026-12-20T14:45:43Z"
    }
   ],
-  "record_count": 1851,
+  "record_count": 1852,
   "archive_days": 90,
   "policy": "Titles, dates, original links and short publisher summaries from primary feeds and public discovery metadata; discovery-provider links are never published; categories, directions and organisations are assigned by this site's keyword rules"
  },
@@ -1141,6 +1142,21 @@
    "orgs": [
     "microsoft"
    ]
+  },
+  {
+   "id": "arxiv-robotics-01999c64e608",
+   "title": "SHARC-Drive: Hardware-Aware Simulation for Real-Time Autonomous Driving",
+   "date": "2026-12-25",
+   "source": "arXiv Robotics (preprints)",
+   "source_id": "arxiv-robotics",
+   "kind": "research",
+   "category": "research",
+   "url": "https://arxiv.org/abs/2612.41626",
+   "description": "Control algorithms for autonomous vehicles are often designed assuming instantaneous computation, while processor architectures are typically evaluated on generic workloads. When a controller runs on constrained embedded hardware, the computation time may exceed the sampling period, causing deadline misses that degrade performance and can compromise safety. We present a co-simulation framework that couples SHARC (Simulator for Hardware Architecture and Real-time Control) with the CARLA driving simulator to evaluate how hardware and controller design choices jointly affect closed-loop safety. The framework simulates the controller on a parameterized cycle-accurate processor model, producing realistic computation delays that feed back into a high-fidelity vehicle simulation. We evaluate controllers across different driving scenarios and processor configurations. Results show that the deadline miss rate depends strongly on the hardware parameters and that a high miss rate causes collisions in safety-critical scenarios.",
+   "direction_ids": [
+    "physical-ai"
+   ],
+   "orgs": []
   },
   {
    "id": "arxiv-robotics-74ddd449ec17",
