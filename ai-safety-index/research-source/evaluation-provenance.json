@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_on": "2026-12-28T08:53:38Z",
+  "generated_on": "2026-12-29T08:52:15Z",
   "summary": {
     "benchmarks": 4,
     "records": 451,
     "models": 67,
-    "sources_ok": 3,
+    "sources_ok": 4,
     "legacy_helm_records": 18,
     "total_historical_records": 469
   },
@@ -20,7 +20,7 @@
       "model_count": 20,
       "task_count": 5,
       "metric_count": 3,
-      "last_successful_fetch": "2026-12-28T08:53:38Z",
+      "last_successful_fetch": "2026-12-29T08:52:15Z",
       "error": ""
     },
     {
@@ -33,7 +33,7 @@
       "model_count": 24,
       "task_count": 2,
       "metric_count": 4,
-      "last_successful_fetch": "2026-12-28T08:53:38Z",
+      "last_successful_fetch": "2026-12-29T08:52:15Z",
       "error": ""
     },
     {
@@ -41,13 +41,13 @@
       "name": "FLAMES",
       "url": "https://github.com/AI45Lab/Flames",
       "fetch_url": "https://raw.githubusercontent.com/AI45Lab/Flames/main/README.md",
-      "status": "stale",
+      "status": "ok",
       "record_count": 187,
       "model_count": 17,
       "task_count": 6,
       "metric_count": 2,
-      "last_successful_fetch": "2026-12-27T07:51:43Z",
-      "error": "HTTP Error 503: Backend.max_conn reached"
+      "last_successful_fetch": "2026-12-29T08:52:15Z",
+      "error": ""
     },
     {
       "id": "finsafety",
@@ -59,7 +59,7 @@
       "model_count": 6,
       "task_count": 4,
       "metric_count": 1,
-      "last_successful_fetch": "2026-12-28T08:53:38Z",
+      "last_successful_fetch": "2026-12-29T08:52:15Z",
       "error": ""
     }
   ]
