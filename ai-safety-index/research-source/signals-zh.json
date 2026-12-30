@@ -463,10 +463,6 @@
 "Storm-1516 制作疑似深度伪造视频，伪称学生指控民主党参议员候选人性侵",
 "我们发现一个很可能经过协调的账号网络，横跨 Facebook、Instagram、Pinterest、Threads、TikTok、X 和 YouTube，冒充美国助理司法部长 Colin McDonald……"
 ],
-"deepmind-15e70ee5e4a7": [
-"Gemini 4 Argon：前沿智能的新时代",
-""
-],
 "deepmind-b0da25ea6c1a": [
 "Gemini 4 Carbon：我们的下一代前沿模型",
 ""
@@ -477,10 +473,6 @@
 ],
 "metr-379b9af7ddd3": [
 "我们与 AI 公司合作的方式",
-""
-],
-"metr-8b1ff7a67840": [
-"Chris Painter 就 AI 智能体事件在美国参议院作证",
 ""
 ],
 "metr-add179b8d937": [
@@ -514,10 +506,6 @@
 "openai-53c56afbaf05": [
 "GPT-6 Cyber：推进对齐的网络安全智能体前沿",
 "OpenAI 推出网络安全模型 GPT-6 Cyber，用于发现可利用漏洞并开发修复方案，经训练会严格停留在授权范围内。"
-],
-"openai-6a91381a4292": [
-"挫败一场有组织的模型蒸馏活动",
-"了解 OpenAI 如何挫败一场试图提取受保护模型推理内容的活动，以及如何加强对对抗性蒸馏的防御。"
 ],
 "openai-9201054eeb4c": [
 "Cloudflare 借助 OpenAI 把漏洞发现与防御连接起来",
