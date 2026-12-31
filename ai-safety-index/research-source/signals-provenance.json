@@ -1,6 +1,6 @@
 {
  "info": {
-  "generated_on": "2026-12-31T17:18:00Z",
+  "generated_on": "2026-12-31T22:47:53Z",
   "status": "partial",
   "sources": [
    {
@@ -9,9 +9,9 @@
     "kind": "official",
     "url": "https://openai.com/news/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-31T17:18:00Z",
+    "last_successful_fetch": "2026-12-31T22:47:53Z",
     "records": 223,
-    "response_sha256": "901743c5f3da8a4a9d83107dcb9d9b112335ac40e18b8d01471a7422507bae46"
+    "response_sha256": "b57caeccf23ad54dd26704843112674b8c88ee899988215eca3303861fb68af8"
    },
    {
     "id": "deepmind",
@@ -19,7 +19,7 @@
     "kind": "official",
     "url": "https://deepmind.google/blog/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-31T17:18:00Z",
+    "last_successful_fetch": "2026-12-31T22:47:53Z",
     "records": 13,
     "response_sha256": "f66b2890b0b554a9b99d8e1d563b2b5fe202f35bca0ad3473bca81b73e7794bd"
    },
@@ -29,7 +29,7 @@
     "kind": "official",
     "url": "https://www.gov.uk/government/organisations/ai-security-institute.atom",
     "status": "ok",
-    "last_successful_fetch": "2026-12-31T17:18:00Z",
+    "last_successful_fetch": "2026-12-31T22:47:53Z",
     "records": 17,
     "response_sha256": "ae836458c7dfdc1e4927cd8085adc567ad05896c395658913af575e039780f99"
    },
@@ -39,7 +39,7 @@
     "kind": "official",
     "url": "https://metr.org/feed.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-31T17:18:00Z",
+    "last_successful_fetch": "2026-12-31T22:47:53Z",
     "records": 111,
     "response_sha256": "6bfd9de6b8ec8bf07d12f529afd56a5228fc220d634b15030c48dcdb4e13c716"
    },
@@ -49,7 +49,7 @@
     "kind": "official",
     "url": "https://www.nist.gov/news-events/news/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-31T17:18:00Z",
+    "last_successful_fetch": "2026-12-31T22:47:53Z",
     "records": 1,
     "response_sha256": "2063233fce0bc66661c7f8c637fc44dcf3e0560da4a3bbcf95467f9730be6fde"
    },
@@ -59,7 +59,7 @@
     "kind": "official",
     "url": "https://blogs.nvidia.com/blog/category/robotics/feed/",
     "status": "ok",
-    "last_successful_fetch": "2026-12-31T17:18:00Z",
+    "last_successful_fetch": "2026-12-31T22:47:53Z",
     "records": 2,
     "response_sha256": "8adafb1ee88fda11a37bce2804bbbd5b859b408a443c9a0ce559d611727cf7bd"
    },
@@ -69,9 +69,9 @@
     "kind": "research",
     "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.RO+AND+%28ti%3Asafety+OR+ti%3Asafe+OR+ti%3Aattack+OR+ti%3Aadversarial+OR+abs%3A%22safety+constraints%22+OR+abs%3A%22safety-critical%22%29&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100",
     "status": "ok",
-    "last_successful_fetch": "2026-12-31T17:18:00Z",
+    "last_successful_fetch": "2026-12-31T22:47:53Z",
     "records": 75,
-    "response_sha256": "a4c27ac0cc4add2c79093321c35fe20a26182c09801dca75bb39479b8751c082",
+    "response_sha256": "010ed48ee185edfb8d711f0ea43e2f35a697357f0766af4c313d9c70106d09d8",
     "candidate_limit": 100,
     "review_status": "automatic, not peer reviewed",
     "selection": "Newest cs.RO candidates matching the query, then physical-AI and safety filters"
@@ -82,9 +82,9 @@
     "kind": "incident",
     "url": "https://incidentdatabase.ai/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2026-12-31T17:18:00Z",
+    "last_successful_fetch": "2026-12-31T22:47:53Z",
     "records": 100,
-    "response_sha256": "fe6838f5d6941f1320b961882ab51920665755541ae2d3c84c8f7b80f05d20bb"
+    "response_sha256": "ca42e519dbb9d12abfad9bff375c3cb5df86e3af081072c03b2645ee579b1f57"
    },
    {
     "id": "web-discovery",
@@ -98,11 +98,116 @@
     "last_successful_fetch": "2026-12-20T14:45:43Z"
    }
   ],
-  "record_count": 1879,
+  "record_count": 1891,
   "archive_days": 90,
   "policy": "Titles, dates, original links and short publisher summaries from primary feeds and public discovery metadata; discovery-provider links are never published; categories, directions and organisations are assigned by this site's keyword rules"
  },
  "records": [
+  {
+   "id": "aiid-f53af1ab990d",
+   "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+   "date": "2026-12-31",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+   "description": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace l ... (https://incidentdatabase.ai/cite/1925#8868)",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-f2d404c9874e",
+   "title": "Crédit Mutuel Arkéa annonce avoir été victime d’une attaque",
+   "date": "2026-12-31",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.cm-arkea.com/arkea/banque/assurances/pa_38367/fr/credit-mutuel-arkea-annonce-avoir-ete-victime-d-une-attaque",
+   "description": "Le Crédit Mutuel Arkéa annonce avoir été victime d’une attaque ayant permis la réalisation d’opérations frauduleuses. Dès la détection de cette attaque, et conformément aux procédures usuelles, le Groupe s’est rapproché des instances compé ... (https://incidentdatabase.ai/cite/1926#8871)",
+   "direction_ids": [
+    "human-societal"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-bb5bd80cc3db",
+   "title": "Vimm’s Lair Restores The Vault After AI Cyberattack, Warns Message Board Users to Change Passwords",
+   "date": "2026-12-31",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://comicbookclique.com/gamingnews/vimmslairreturns",
+   "description": "Vimm’s Lair has restored its retro game archive following the December 21 cyberattack that briefly hijacked the site’s downloads to distribute Windows malware. In an update posted to the site’s news page on December 24, 2026, site owner Vim ... (https://incidentdatabase.ai/cite/1925#8870)",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-b9679d3b3e18",
+   "title": "Russian-language operator leverages Agentic Offensive Framework to swap downloads on ROM, game-mod, and software sites for malware",
+   "date": "2026-12-31",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/",
+   "description": "A Russian-language operator used the Agentic Offensive Framework to replace ROM, game-mod, and software downloads with malware. Censys traced the campaign through files left on the operator’s server. Executive Summary Focus: Download subs ... (https://incidentdatabase.ai/cite/1925#8865)",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-96aee62dbf5f",
+   "title": "Vimm’s Lair downloads taken offline after hacker turns ROMs into malware",
+   "date": "2026-12-31",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.dexerto.com/gaming/vimms-lair-downloads-taken-offline-after-hacker-turns-roms-into-malware-3438803/",
+   "description": "Vimm’s Lair, one of the internet’s oldest ROM sites, has disabled downloads after hackers replaced its game files with malware on December 21. The site has been preserving classic games since 1997 and is a popular destination for retro emu ... (https://incidentdatabase.ai/cite/1925#8867)",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-657903984d7c",
+   "title": "29-Year-Old Video Game ROM Site Gets Taken Offline By AI Malware Attack",
+   "date": "2026-12-31",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://kotaku.com/29-year-old-video-game-rom-site-gets-taken-offline-by-ai-malware-attack-2001012935",
+   "description": "Vimm’s Lair has been on the internet since 1997. For nearly three decades, it’s been one of the oldest and most well-known repositories for video game ROMs. While the site has faced ongoing legal threats and takedown removals from Nintendo, ... (https://incidentdatabase.ai/cite/1925#8869)",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-028be6e2a393",
+   "title": "Vimm's Lair: News",
+   "date": "2026-12-31",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://vimm.net/news",
+   "description": "On December 21 Vimm's Lair was targeted by a cyberattack using generative AI. The attacker placed a virus on the server and redirected all downloads in the Emulation Lair and The Vault to serve it. While the initial attack was thwarted, fur ... (https://incidentdatabase.ai/cite/1925#8866)",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
   {
    "id": "arxiv-robotics-f21a75cdd48b",
    "title": "Beyond Redundancy: A Learned Rigid-Body Motion Prior as a Safety Net for Odometry",
@@ -130,6 +235,82 @@
    "description": "Latent world models offer an efficient way to anticipate the consequences of driving actions. However, existing methods on real-world driving data use these predictions for planning, without closed-loop interaction for policy learning. To close this gap, we introduce LaGym, the first latent world model framework that supports end-to-end policy learning and closed-loop interaction in real-world driving scenes. Starting from sensor observations and ego state, an end-to-end policy repeatedly plans from imagined states. To train the framework, we construct LaGym-Data through targeted trajectory sampling in reconstructed real driving scenes, providing action-conditioned sensor sequences and offline reward supervision. Latent rollouts avoid image synthesis, enabling efficient model-based RL and test-time optimization (TTO). Both use learned dynamics and rewards without further simulator interaction or externally computed rewards. LaGym achieves state-of-the-art closed-loop performance with an HD-Score of 42.1 on HUGSIM and a scene score of 91.04 on AlpaSim nuPlan. It also delivers leading safety-critical performance with a driving score of 68.98 on NavSafe-$\\infty$ and competitive open-loop performance with a PDMS of 90.9 on NAVSIM v1. Code is available at https://github.com/ChengenXie/LaGym.",
    "direction_ids": [
     "physical-ai"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-fcdc0822325d",
+   "title": "Anche Vaudoise vittima degli hacker, rubati dati personali",
+   "date": "2026-12-30",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.swissinfo.ch/ita/anche-vaudoise-vittima-degli-hacker%2c-rubati-dati-personali/92585255",
+   "description": "Gli hacker hanno utilizzato agenti di intelligenza artificiale per penetrare nei sistemi aziendali attraverso un’applicazione. L’intrusione è stata individuata il 10 dicembre. La maggior parte delle informazioni trafugate riguarda i recapi ... (https://incidentdatabase.ai/cite/1923#8863)",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-dd5b078fc748",
+   "title": "Cyberattaque chez la Vaudoise: des données sensibles dérobées par IA",
+   "date": "2026-12-30",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.lematin.ch/story/cyberattaque-la-vaudoise-assurances-victime-d-un-vol-de-donnees-par-ia-103690233",
+   "description": "C'est au tour de la Vaudoise Assurances d'être la cible des pirates. Des données personnelles et bancaires se retrouvent ainsi dans la nature à la suite d’un vol constaté par l'assureur le 10 décembre dernier. Des pirates informatiques ont ... (https://incidentdatabase.ai/cite/1923#8861)",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-762750cd6899",
+   "title": "Swiss insurer Vaudoise says hackers used AI agents to steal customer data, including bank details",
+   "date": "2026-12-30",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://hacked.com/news/vaudoise-ai-agents-data-theft/",
+   "description": "In its press release, Vaudoise said most of the stolen information consisted of contact details. It also listed dates of birth and policyholder numbers and said the thieves took a limited amount of information from insurance claims. Vaudoi ... (https://incidentdatabase.ai/cite/1923#8864)",
+   "direction_ids": [
+    "agent-software",
+    "human-societal"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-5042cfc8fe85",
+   "title": "La Vaudoise Assurances confrontée à un vol de données",
+   "date": "2026-12-30",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.eqs-news.com/news/category/la-vaudoise-assurances-confrontee-a-un-vol-de-donnees/d0236286-2de2-4258-a425-1cb411b5a6b7_fr",
+   "description": "La Vaudoise Assurances a subi un vol de données personnelles. Des cybercriminels ayant utilisé des agents d’intelligence artificielle ont extrait ces données via une application connectée à ses systèmes. Dès la découverte de l’incident, le ... (https://incidentdatabase.ai/cite/1924#8860)",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-25816c39c683",
+   "title": "Cyberattacken: Jetzt trifft es die Vaudoise",
+   "date": "2026-12-30",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.finews.ch/news/versicherungen/75179-serie-von-cyberangriffen-schweizer-finanzplatz-maerki-baumann-avaloq-und-abacus-vaudoise-datendiebstahl-kuenstliche-intelligenz",
+   "description": "Erst vor wenigen Tagen hatte das Bundesamt für Cybersicherheit (BACS) vor einer massiven Verschärfung der Bedrohungslage gewarnt. Während die Betreiber kritischer Infrastrukturen normalerweise rund 40 Cyberangriffe pro Monat melden, waren e ... (https://incidentdatabase.ai/cite/1923#8862)",
+   "direction_ids": [
+    "agent-software"
    ],
    "orgs": []
   },
