@@ -1,6 +1,6 @@
 {
  "info": {
-  "generated_on": "2027-01-01T11:53:02Z",
+  "generated_on": "2027-01-01T19:43:39Z",
   "status": "partial",
   "sources": [
    {
@@ -9,9 +9,9 @@
     "kind": "official",
     "url": "https://openai.com/news/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2027-01-01T11:53:02Z",
+    "last_successful_fetch": "2027-01-01T19:43:39Z",
     "records": 223,
-    "response_sha256": "e97f0bbd728325dceef05b51966171fb9b7e30a2fc7b71e0c9b1c7ecc2bd2022"
+    "response_sha256": "63562ba9d498a54f29aaf57654cde0a9faeececccedadc09661dae738144907a"
    },
    {
     "id": "deepmind",
@@ -19,7 +19,7 @@
     "kind": "official",
     "url": "https://deepmind.google/blog/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2027-01-01T11:53:02Z",
+    "last_successful_fetch": "2027-01-01T19:43:39Z",
     "records": 13,
     "response_sha256": "f66b2890b0b554a9b99d8e1d563b2b5fe202f35bca0ad3473bca81b73e7794bd"
    },
@@ -29,7 +29,7 @@
     "kind": "official",
     "url": "https://www.gov.uk/government/organisations/ai-security-institute.atom",
     "status": "ok",
-    "last_successful_fetch": "2027-01-01T11:53:02Z",
+    "last_successful_fetch": "2027-01-01T19:43:39Z",
     "records": 17,
     "response_sha256": "ae836458c7dfdc1e4927cd8085adc567ad05896c395658913af575e039780f99"
    },
@@ -39,7 +39,7 @@
     "kind": "official",
     "url": "https://metr.org/feed.xml",
     "status": "ok",
-    "last_successful_fetch": "2027-01-01T11:53:02Z",
+    "last_successful_fetch": "2027-01-01T19:43:39Z",
     "records": 111,
     "response_sha256": "6bfd9de6b8ec8bf07d12f529afd56a5228fc220d634b15030c48dcdb4e13c716"
    },
@@ -49,7 +49,7 @@
     "kind": "official",
     "url": "https://www.nist.gov/news-events/news/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2027-01-01T11:53:02Z",
+    "last_successful_fetch": "2027-01-01T19:43:39Z",
     "records": 1,
     "response_sha256": "2063233fce0bc66661c7f8c637fc44dcf3e0560da4a3bbcf95467f9730be6fde"
    },
@@ -59,7 +59,7 @@
     "kind": "official",
     "url": "https://blogs.nvidia.com/blog/category/robotics/feed/",
     "status": "ok",
-    "last_successful_fetch": "2027-01-01T11:53:02Z",
+    "last_successful_fetch": "2027-01-01T19:43:39Z",
     "records": 2,
     "response_sha256": "8adafb1ee88fda11a37bce2804bbbd5b859b408a443c9a0ce559d611727cf7bd"
    },
@@ -69,9 +69,9 @@
     "kind": "research",
     "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.RO+AND+%28ti%3Asafety+OR+ti%3Asafe+OR+ti%3Aattack+OR+ti%3Aadversarial+OR+abs%3A%22safety+constraints%22+OR+abs%3A%22safety-critical%22%29&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100",
     "status": "ok",
-    "last_successful_fetch": "2027-01-01T11:53:02Z",
+    "last_successful_fetch": "2027-01-01T19:43:39Z",
     "records": 75,
-    "response_sha256": "c59ab82e3c6b75453fe1a98c2bc3408ee17e1fe0b86078a31a8ab494a0f59825",
+    "response_sha256": "eb57c9ec4b50855b69b0a24a4788c0c9802c3d11bd0b386932ba84ed4fd4519a",
     "candidate_limit": 100,
     "review_status": "automatic, not peer reviewed",
     "selection": "Newest cs.RO candidates matching the query, then physical-AI and safety filters"
@@ -82,9 +82,9 @@
     "kind": "incident",
     "url": "https://incidentdatabase.ai/rss.xml",
     "status": "ok",
-    "last_successful_fetch": "2027-01-01T11:53:02Z",
+    "last_successful_fetch": "2027-01-01T19:43:39Z",
     "records": 100,
-    "response_sha256": "ca42e519dbb9d12abfad9bff375c3cb5df86e3af081072c03b2645ee579b1f57"
+    "response_sha256": "8b9712cf7755a70c5b19de98d84d409a2fe42300801b2871852cbbfc655ccff5"
    },
    {
     "id": "web-discovery",
@@ -98,11 +98,502 @@
     "last_successful_fetch": "2026-12-20T14:45:43Z"
    }
   ],
-  "record_count": 1892,
+  "record_count": 1955,
   "archive_days": 90,
   "policy": "Titles, dates, original links and short publisher summaries from primary feeds and public discovery metadata; discovery-provider links are never published; categories, directions and organisations are assigned by this site's keyword rules"
  },
  "records": [
+  {
+   "id": "aiid-eab49c46aacf",
+   "title": "Wichtige Information zur Sicherheit deiner Kundendaten",
+   "date": "2027-01-01",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.transa.ch/de/lp/information-sicherheit-kundendaten/",
+   "description": "Was ist passiert? Wir haben festgestellt, dass es einen mutmasslich KI-gestützten Angriff auf unser System gab. Der unbefugte Zugriff wurde unterbunden und die betroffene Sicherheitslücke geschlossen. Gemeinsam mit externen Sicherheitsex ... (https://incidentdatabase.ai/cite/1934#8924)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-e9466f58a586",
+   "title": "Department for Work and Pensions: Cybersecurity",
+   "date": "2027-01-01",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51594",
+   "description": "Question To ask the Secretary of State for Work and Pensions, which group is responsible for identifying the source of the cyberattack which affected his Department this month. Answer Under the Government Cyber Incident Response Plan, NC ... (https://incidentdatabase.ai/cite/1931#8913)",
+   "direction_ids": [
+    "agent-software",
+    "human-societal"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-e2cccf73fd37",
+   "title": "Cyberattaque chez HelloFresh : les pirates ont utilisé l’intelligence artificielle pour accéder aux données des clients",
+   "date": "2027-01-01",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://frenchbreaches.com/alertes/hellofresh-cyberattaque-ia-fuite-donnees-clients-france-my1jd2exba2nu312",
+   "description": "HelloFresh piraté à l'aide de l'intelligence artificielle : les données de ses clients français exposées Le géant mondial de la livraison de box repas HelloFresh confirme avoir été victime d'une cyberattaque utilisant des outils d'intellig ... (https://incidentdatabase.ai/cite/1935#8930)",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-c3ea504103cc",
+   "title": "Transa gehackt: Codes von Geschenkkarten und Kundendaten möglicherweise gestohlen",
+   "date": "2027-01-01",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.cyberversicherung.ch/news/transa-cyberangriff-geschenkkarten-kundendaten-2026/",
+   "description": "Zahlt die Versicherung? eingeschränkt Für gestohlene Kundendaten allein zahlt keine Versicherung Geld. Bei einer leergeräumten Geschenkkarte ist zuerst der Händler Ihr Ansprechpartner. Rechnen Sie nicht mit Ihrer Versicherung: Mehrere Pol ... (https://incidentdatabase.ai/cite/1934#8926)",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-b37115e4d383",
+   "title": "Update on a recent security incident",
+   "date": "2027-01-01",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://assets.ctfassets.net/irplh84t0tdt/5IqvmwH3znoiuCm2Vc7ynj/5ff6ce674dfc5f5de3d575637c4a8c01/Security_Incident_-_Group_Page__3_.pdf",
+   "description": "The HelloFresh Group has identified that unauthorized actors used AI powered methods to gain access to some information about our customers across our brands. We can confirm that full payment information or customers’ passwords were not exp ... (https://incidentdatabase.ai/cite/1935#8927)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-af62692acc3c",
+   "title": "Útok na ČVUT měl nejspíš na svědomí AI agent. Co se stalo a co si z toho vzít",
+   "date": "2027-01-01",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://promptovna.cz/clanky/utok-na-cvut-ai-agenti-co-si-z-toho-vzit/",
+   "description": "Když České vysoké učení technické v říjnu oznámilo kyberútok, média ho spojovala s tehdy čerstvě zveřejněnými chybami v PHP s označením PHP2Shell. Podle rozhovoru, který Lupa.cz zveřejnila 14. prosince 2026, to však bylo jinak. Útočník se d ... (https://incidentdatabase.ai/cite/1936#8937)",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-a13cd3f14c8d",
+   "title": "DWP cyber-attack: update for Arun residents",
+   "date": "2027-01-01",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.arun.gov.uk/news-archive/dwp-cyberattack-update-for-arun-residents-10954/",
+   "description": "A recent cyber-attack on the Department for Work and Pensions (DWP) briefly delayed the information Arun District Council uses to process and update Housing Benefit and Council Tax Reduction claims. The DWP resolved the data-sharing issue, ... (https://incidentdatabase.ai/cite/1931#8912)",
+   "direction_ids": [
+    "agent-software",
+    "human-societal"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-9cf1aef4090a",
+   "title": "Investigation underway into DWP cyber incident as services taken offline",
+   "date": "2027-01-01",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.computerweekly.com/news/366655538/Investigation-underway-into-DWP-cyber-security-incident-as-services-taken-offline",
+   "description": "The UK’s largest government department, the Department for Work and Pensions (DWP), has taken services offline following a cyber incident. DWP, which administers disability and health benefits, state pensions and child maintenance payments ... (https://incidentdatabase.ai/cite/1931#8908)",
+   "direction_ids": [
+    "ai-x-science",
+    "agent-software",
+    "human-societal"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-963626a90081",
+   "title": "Frau verliert eine Million Euro wegen KI-Video von Lanz",
+   "date": "2027-01-01",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.bild.de/regional/sachsen/deepfake-gefaelschtes-video-mit-markus-lanz-bringt-frau-um-million-6a4b968fbfe786e9bb64cd43",
+   "description": "Lichtenberg (Sachsen) – Die Finanzexpertin erschien glaubwürdig. Der Rahmen, in dem sie über die lukrative Geldanlage sprach, war vermeintlich vertrauenswürdig: die ZDF-Talkrunde von Markus Lanz. Doch all das war betrügerischer Fake. Ein Vi ... (https://incidentdatabase.ai/cite/1933#8921)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-957079de27c4",
+   "title": "Nächster Angriff: Hacker greifen auch bei Transa auf Kundendaten zu",
+   "date": "2027-01-01",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.watson.ch/schweiz/digital/357588854-auch-transa-gehackt-moeglicherweise-sind-kundendaten-abgeflossen",
+   "description": "Das hat das Unternehmen am Freitagabend mitgeteilt. Es handle sich mutmasslich um einen KI-gestützten Angriff. Möglicherweise sind Namen, Rechnungs- und Lieferadressen, E-Mail-Adressen, Telefonnummern, Geburtsdaten, Kundennummern, Membersta ... (https://incidentdatabase.ai/cite/1934#8925)",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-8445f48d9065",
+   "title": "AI hacking tool blamed for cyberattack on the DWP",
+   "date": "2027-01-01",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.thetimes.com/uk/technology-uk/article/ai-hacking-tool-artex-cyberattack-dwp-2vz553nrr",
+   "description": "An AI-powered tool that the security services had warned about days earlier is believed to have been used in a cyberattack on the Department for Work and Pensions (DWP). Insiders say Artex, an open-source tool designed to help organisation ... (https://incidentdatabase.ai/cite/1931#8907)",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-83caa219083b",
+   "title": "Hackeři zaútočili na ČVUT. Univerzita musela odstavila část svých systémů, pracuje na obnově",
+   "date": "2027-01-01",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.irozhlas.cz/zpravy-domov/cvut-hackersky-utok-hackeri-php-praha_2610221422_ako",
+   "description": "České vysoké učení technické (ČVUT) v Praze čelilo kybernetickému útoku. Univerzita odstavila část systémů, útok se jí podařilo zastavit. Nyní pracuje na řešení problému a obnově. ČVUT to uvedl na síti Facebook. Podle školy útok souvisí s c ... (https://incidentdatabase.ai/cite/1936#8934)",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": [
+    "meta"
+   ]
+  },
+  {
+   "id": "aiid-7fcf44d6c42d",
+   "title": "Universal credit online platform available again after DWP hack",
+   "date": "2027-01-01",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.theguardian.com/technology/2026/dec/02/universal-credit-online-platform-dwp-hack-ai-cyber-attack",
+   "description": "A key part of the UK’s benefits system is up and running again, six days after an AI-enabled hack that disrupted online access for millions of the most vulnerable people. The platform for universal credit was brought back online on Wednesd ... (https://incidentdatabase.ai/cite/1931#8910)",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-759c9b3c36d4",
+   "title": "Teacher feels 'violated' after she says student sent AI-made nude images of her for months",
+   "date": "2027-01-01",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.cbc.ca/news/canada/manitoba/river-east-transcona-school-division-harassment-9.7256944",
+   "description": "A woman who received dozens of sexually explicit messages over Instagram, including AI-generated nude photos of her and threats of rape, says she was harassed by one of her students for more than two months while working in Winnipeg's River ... (https://incidentdatabase.ai/cite/1932#8918)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": [
+    "meta"
+   ]
+  },
+  {
+   "id": "aiid-6c01e79e77c6",
+   "title": "Teen charged after Winnipeg teacher bombarded with disturbing images",
+   "date": "2027-01-01",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.winnipegfreepress.com/breakingnews/2026/06/28/teen-charged-for-bombarding-city-teacher-with-disturbing-images",
+   "description": "A Grade 12 student has been charged after a police investigation into harassment against a teacher who was bombarded with sexually explicit messages — including intimate images of her generated by artificial intelligence. The Winnipeg Poli ... (https://incidentdatabase.ai/cite/1932#8917)",
+   "direction_ids": [
+    "human-societal"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-642b18cea664",
+   "title": "UK PM Burnham says pensions department cyberattack enabled by AI tools",
+   "date": "2027-01-01",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.reuters.com/world/uk/uk-pensions-department-deploys-extra-staff-cope-with-cyberattack-fallout-2026-11-30/",
+   "description": "LONDON, Nov 30 (Reuters) - British Prime Minister Andy Burnham said there were indications that last week's cyberattack on a ​government department had been enabled using artificial intelligence tools, ‌and he had ordered a rapid review of ... (https://incidentdatabase.ai/cite/1931#8916)",
+   "direction_ids": [
+    "agent-software",
+    "human-societal"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-6422c35a9a8a",
+   "title": "Temporary disruption to some DWP online services",
+   "date": "2027-01-01",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services",
+   "description": "What’s the latest on the DWP cyber-attack? The Government’s Tell Us Once Service in now back online meaning we have restored the vast majority of our public-facing services following the cyber-attack on Thursday 26 November 2026. Tell Us ... (https://incidentdatabase.ai/cite/1931#8905)",
+   "direction_ids": [
+    "agent-software",
+    "human-societal"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-63639f2f8576",
+   "title": "Former student pleads guilty in AI nudes case",
+   "date": "2027-01-01",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.winnipegfreepress.com/breakingnews/2026/12/10/student-artificial-intelligence-nudes-deepfakes-retsd-teacher",
+   "description": "A recent graduate within the River East Transcona School Division has pleaded guilty in a criminal harassment case involving AI-generated deepfakes of one of his teachers. With the youth set for a Jan. 29 court appearance, the school divis ... (https://incidentdatabase.ai/cite/1932#8919)",
+   "direction_ids": [
+    "data-privacy"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-5d750be3c8e9",
+   "title": "HelloFresh Confirms Hack Days After Leak Claims",
+   "date": "2027-01-01",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.miragenews.com/hellofresh-confirms-hack-days-after-leak-claims-1800321/",
+   "description": "HelloFresh has confirmed hackers used artificial intelligence tools to access customer information, nine days after claims emerged online that more than 12 million of the company's customer records had been leaked. The meal kit delivery gi ... (https://incidentdatabase.ai/cite/1935#8931)",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-59fcde662479",
+   "title": "UK pensions department says cyberattack hit services, payments unaffected",
+   "date": "2027-01-01",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.reuters.com/business/finance/uk-pensions-department-says-it-was-targeted-cyberattack-2026-11-28/",
+   "description": "LONDON, Nov 28 (Reuters) - The British government department that administers pensions and welfare payments said ​on Saturday that a cyberattack had prompted it ‌to take services offline, in the latest hacking incident targeting British com ... (https://incidentdatabase.ai/cite/1931#8915)",
+   "direction_ids": [
+    "agent-software",
+    "human-societal"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-58c43317923b",
+   "title": "ČVUT muselo po útoku na deset dní odstavit IT systémy",
+   "date": "2027-01-01",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://ciad.cz/blog/cvut-musela-po-utoku-na-deset-dni-odstavit-it-systemy/",
+   "description": "V kostce České vysoké učení technické v Praze muselo po kyberútoku na deset dní odstavit centrální systémy. Řada médií školu označila za první oběť chyb v jazyce PHP. Podle Lupy šlo o jiný problém: útočník využil zapomenutou vývojovou slu ... (https://incidentdatabase.ai/cite/1936#8936)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-4499a760510c",
+   "title": "Eine Million Euro verloren: Frau fällt auf KI-Betrug herein",
+   "date": "2027-01-01",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.mdr.de/nachrichten/sachsen/chemnitz/brand-erbisdorf-marienberg/markus-lanz-video--polizeisprecher-ermittlungen-,eine-million-euro-ki-betrug-lichtenberg-100.html",
+   "description": "Eine Frau aus Lichtenberg in Mittelsachsen ist auf ein gefälschtes KI-Video hereingefallen. Dabei verlor sie mehr als eine Million Euro. Wie die Polizei mitteilte, wirkte das Video wie ein Ausschnitt aus der ZDF-Talkshow \"Markus Lanz\". Dar ... (https://incidentdatabase.ai/cite/1933#8922)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-3fd0de2db37d",
+   "title": "Cyber-incident: Department for Work and Pensions",
+   "date": "2027-01-01",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://hansard.parliament.uk/Commons/2026-11-30/debates/4D6FC562-14F0-41C9-AB72-C30012F1A274/CyberincidentDepartmentForWorkAndPensions",
+   "description": "5.13pm The Secretary of State for Work and Pensions (Pat McFadden) With permission, Madam Deputy Speaker, I would like to make a statement on the cyber-attack on the Department for Work and Pensions. The payment systems operated by the D ... (https://incidentdatabase.ai/cite/1931#8906)",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-32b029e7e46d",
+   "title": "HelloFresh says some customer information accessed in AI cyberattack",
+   "date": "2027-01-01",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://globalnews.ca/news/12205710/hellofresh-ai-security-incident-customer-info/",
+   "description": "Customers of HelloFresh may have had some of their information breached in a recent cybersecurity incident, the company says. Full payment details and passwords were not exposed, according to the HelloFresh Group. An email sent to HelloFr ... (https://incidentdatabase.ai/cite/1935#8929)",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-25691c09d916",
+   "title": "DWP CYBER INCIDENT",
+   "date": "2027-01-01",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.parliament.scot/-/media/files/committees/session-7/social-justice-housing-and-local-government-committee/correspondence/2026/dwp-cyber-incident-social-security-scotland.pdf",
+   "description": "I am writing to provide a further update following my letters of 1 and 8 December regarding the Department for Work and Pensions (DWP) cyber incident. I am pleased to confirm that Social Security Scotland has now restored its payment and a ... (https://incidentdatabase.ai/cite/1931#8914)",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-206f521a02c2",
+   "title": "Update on restoration of DWP services",
+   "date": "2027-01-01",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://committees.parliament.uk/publications/56186/standard/pdf/",
+   "description": "Following the cyber-attack on the Department for Work and Pensions, I wanted to update you on the ongoing work to restore the services that were taken offline. This measure was part of a well-rehearsed plan in response to such incidents to ... (https://incidentdatabase.ai/cite/1931#8911)",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-1f13d82bae73",
+   "title": "Stanovisko k aktuální situaci",
+   "date": "2027-01-01",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.facebook.com/CVUTPraha/posts/pfbid02VX7u27NiTWSNaRNoXLZE5zUoSzLa1KDcdgubcHM9pK4VUEwe5MNc95omr3a8Khxjl",
+   "description": "ČVUT v současnosti řeší kybernetický útok na svou IT infrastrukturu. Jedná se o součást celosvětových pokusů zasáhnout weby s technologií PHP. Aktivní útok se podařilo zastavit a probíhají práce na řešení a obnově. Do vyřešení byly preventi ... (https://incidentdatabase.ai/cite/1936#8932)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-1e5b834248ef",
+   "title": "KI macht Anlagebetrug glaubwürdiger: Polizei warnt vor Deepfakes",
+   "date": "2027-01-01",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.mdr.de/nachrichten/sachsen/deepfakes-anlagebetrug-polizei-,ki-cyberkriminalitaet-100.html",
+   "description": "KI-Videos machen Anlagebetrug immer glaubwürdiger. Nach dem Video beginnt der eigentliche Betrug. Wer Geld überwiesen hat, sollte sofort Bank und Polizei informieren. 250 Euro, dann knapp 10.000, später in einer einzigen Überweisung mehr ... (https://incidentdatabase.ai/cite/1933#8923)",
+   "direction_ids": [
+    "data-privacy"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-13fd2b2f2f99",
+   "title": "ČVUT čelilo kybernetickému útoku, hackeři nejspíš s využitím AI zneužili zranitelnost v PHP [AKTUALIZACE]",
+   "date": "2027-01-01",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.lupa.cz/aktuality/cvut-celi-kybernetickemu-utoku-doplatilo-na-kritickou-chybu-v-php/",
+   "description": "České vysoké učení technické v Praze (ČVUT) čelí kybernetickému útoku na svou IT infrastrukturu. Útočníci se pokoušejí zneužít dvě kritické bezpečnostní chyby v PHP, technologii, na které běží řada webových stránek a serverů, tvrdí škola. A ... (https://incidentdatabase.ai/cite/1936#8935)",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-08b296531122",
+   "title": "Šlo nejspíš o útok s využitím AI agentů. Podívejte se do zákulisí velkého kyberincidentu na ČVUT",
+   "date": "2027-01-01",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.lupa.cz/clanky/slo-nejspis-o-utok-s-vyuzitim-ai-agentu-podivejte-se-do-zakulisi-velkeho-kyberincidentu-na-cvut/",
+   "description": "Na deset dní odstavené IT systémy a jejich kompletní obnovování ze záloh. To byl důsledek patrně dosud nejvážnějšího útoku na infrastrukturu Českého vysokého učení technického (ČVUT). Odehrál se v době, kdy většina IT světa řešila kritické ... (https://incidentdatabase.ai/cite/1936#8933)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-077794ee0090",
+   "title": "HelloFresh Joins Growing List of Brands Hit by Hackers",
+   "date": "2027-01-01",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://gcmag.com.au/hellofresh-joins-growing-list-of-brands-hit-by-hackers/",
+   "description": "HelloFresh has become the latest big brand to tell customers their personal information may have been caught up in a data breach. The meal kit company emailed Australian customers today, Saturday 26 December, five days after it discovered ... (https://incidentdatabase.ai/cite/1935#8928)",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-01f6dcc67ff6",
+   "title": "Oral evidence: Evidence from the Prime Minister, HC 695",
+   "date": "2027-01-01",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://committees.parliament.uk/oralevidence/18397/html",
+   "description": "Examination of witness Witness: Rt Hon. Andy Burnham MP, Prime Minister. Chair: Welcome to the Liaison Committee on Monday 30 November 2026. We are delighted to welcome the right hon. Andy Burnham, Prime Minister of the United Kingdom and ... (https://incidentdatabase.ai/cite/1931#8909)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
   {
    "id": "arxiv-robotics-9343f15bd356",
    "title": "SafeRuna: A Benchmark for Safe Robot Motion Execution under Dynamic Human Intrusions",
@@ -115,6 +606,37 @@
    "description": "Executing prescribed whole-body motions in environments shared with people requires humanoid robots to ensure human safety while preserving the intended motion as much as possible. Adjustments to avoid immediate contact may introduce subsequent risks to nearby individuals or compromise motion continuity. We introduce SafeRuna, a MuJoCo benchmark for evaluating safe humanoid motion execution under dynamic human intrusions. SafeRuna uses prescribed motions as a common reference for identifying potential human-robot conflicts and assessing motion preservation. Across seven public venues, the benchmark combines six whole-body motions spanning arm extensions, trunk rotations, and low stances with five interaction types involving human and object intrusions. We construct four challenge conditions by varying intrusion behavior under both open and spatially constrained layouts, enabling controlled analysis of their individual and combined effects on robot safety. We assess safety through Success Rate (SR), defined as the proportion of episodes with neither external collisions nor non-foot ground contact. To quantify motion preservation under safety constraints, we introduce Success weighted by Reference Tracking (SRT). Unsafe episodes receive zero credit, while safe episodes are scored according to the product of spatial trajectory consistency and tracking quality. Tracking quality is determined by the lower of two scores measuring pose and motion consistency over the full motion and its final segment. Across the eight combinations of two methods (PPO and SuperMimic) and four chal…",
    "direction_ids": [
     "physical-ai"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-fad0c81ee410",
+   "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+   "date": "2026-12-31",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
+   "description": "MADRID, Dec 30 (Reuters) - Spanish police have arrested a Chinese man in Barcelona suspected of using an AI tool to carry out a cyberattack that has disrupted the national traffic authority's services for over a week, the Interior Ministry ... (https://incidentdatabase.ai/cite/1930#8902)",
+   "direction_ids": [
+    "agent-software",
+    "human-societal"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-f7a6c402753c",
+   "title": "French bank hit by €100m cyber attack recovers some funds",
+   "date": "2026-12-31",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.arabnews.com/finance/french-bank-hit-by-100m-cyber-attack-recovers-some-funds-3010228",
+   "description": "PARIS: A French regional bank that lost over €100m in a cyberattack has recovered some of the missing funds, a senior official said on Friday. Hackers gained access to Credit Mutuel Arkea and made transfers to other accounts in the attack, ... (https://incidentdatabase.ai/cite/1926#8874)",
+   "direction_ids": [
+    "agent-software"
    ],
    "orgs": []
   },
@@ -134,6 +656,21 @@
    "orgs": []
   },
   {
+   "id": "aiid-f37d079fd5ed",
+   "title": "Arkéa : le président décrit une cyberattaque \"inédite en termes de sophistication\" et de \"technicité\"",
+   "date": "2026-12-31",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.boursorama.com/actualite-economique/actualites/arkea-le-president-decrit-une-cyberattaque-inedite-en-termes-de-sophistication-et-de-technicite-dc80c8822f39cc7b50ca81f0c601b730",
+   "description": "La cyberattaque qui a touché la semaine passée le Crédit Mutuel Arkéa est \"inédite en termes de sophistication\" et de \"technicité\", a déclaré dans un entretien avec l'AFP son président Julien Carmona qui détaille le déroulement de ce \"braqu ... (https://incidentdatabase.ai/cite/1926#8875)",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
    "id": "aiid-f2d404c9874e",
    "title": "Crédit Mutuel Arkéa annonce avoir été victime d’une attaque",
    "date": "2026-12-31",
@@ -145,6 +682,145 @@
    "description": "Le Crédit Mutuel Arkéa annonce avoir été victime d’une attaque ayant permis la réalisation d’opérations frauduleuses. Dès la détection de cette attaque, et conformément aux procédures usuelles, le Groupe s’est rapproché des instances compé ... (https://incidentdatabase.ai/cite/1926#8871)",
    "direction_ids": [
     "human-societal"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-f2638461ff57",
+   "title": "La DGT interrumpe temporalmente sus servicios tras un ciberataque",
+   "date": "2026-12-31",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://efe.com/espana/2026-12-21/dgt-ciberataque-ciberseguridad-trafico/",
+   "description": "Madrid (EFE).- Determinados servicios de la Dirección General de Tráfico (DGT) podrán experimentar limitaciones durante los próximos días debido a un incidente de ciberseguridad, ha informado este lunes el organismo en un comunicado. Esas ... (https://incidentdatabase.ai/cite/1930#8896)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-eaab57071e76",
+   "title": "Somebody ran code on a server of the US Labor Department. Was it an AI?",
+   "date": "2026-12-31",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://postcutoff.com/e/2026-12-18-transluce-labor-department-server-two-companies-hacked-suspected-ai-agents/",
+   "description": "What happened Since the autumn Transluce, an independent nonprofit that evaluates AI systems, has been watching public web services for traces of AI agents. Services that open a page on demand or shorten a link keep a public record of what ... (https://incidentdatabase.ai/cite/1929#8894)",
+   "direction_ids": [
+    "agent-software",
+    "human-societal",
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-db5109219be4",
+   "title": "¿Quién es el hacker de la DGT? Un estudiante de 21 años con nociones básicas de informática",
+   "date": "2026-12-31",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.lavanguardia.com/vida/20261230/11719542/estudiante-21-anos-conocimientos-basicos-informatica-hackeo-dgt.html",
+   "description": "Un estudiante de 21 años, de nacionalidad china, que lleva años viviendo en Barcelona y con conocimientos básicos de informática fue capaz de reventar la seguridad de la Dirección General de Tráfico y paralizar durante más de una semana las ... (https://incidentdatabase.ai/cite/1930#8901)",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-dac24e8c47f0",
+   "title": "Resolución del director general de Tráfico, de 22 de diciembre de 2026, por la que se amplían los términos y plazos para todos los procedimientos cuya tramitación corresponde al organismo autónomo Jefatura Central de Tráfico como consecuencia de la suspensión temporal de los servicios motivada por…",
+   "date": "2026-12-31",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.interior.gob.es/opencms/pdf/servicios-al-ciudadano/Resolucion_ampliacion_plazos_ciberincidente.pdf.pdf",
+   "description": "Como consecuencia del ciberincidente sufrido por el organismo autónomo Jefatura Central de Trafico, se ha procedido a la adopción de medidas extraordinarias destinadas a garantizar la seguridad de los sistemas, la integridad de los registro ... (https://incidentdatabase.ai/cite/1930#8897)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-d5f24449799b",
+   "title": "Securonix ThreatWatch Monthly Intelligence Insights – November 2026",
+   "date": "2026-12-31",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://connect.securonix.com/threat-research-intelligence-62/securonix-threatwatch-monthly-intelligence-insights-november-2026-695",
+   "description": "Introduction: The Monthly Intelligence Insights report provides a summary of top threats curated, monitored, and analyzed by Securonix Threat Watch in November 2026. The report also includes a synopsis of the threats, indicators of comprom ... (https://incidentdatabase.ai/cite/1928#8890)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-ce2aa692c64a",
+   "title": "Transluce Reports Code Ran on a U.S. Labor Department Web Server and Two Company Servers, and Judges AI Agents Likely in the Company Cases",
+   "date": "2026-12-31",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://auditcommons.org/news/transluce-agent-compromise-investigations/",
+   "description": "What Transluce Published On December 18, 2026, Transluce published an investigation of three server compromises between December 7 and 9. It says code ran on a U.S. Department of Labor web server, a French e-commerce company's gift-card ba ... (https://incidentdatabase.ai/cite/1929#8892)",
+   "direction_ids": [
+    "agent-software",
+    "human-societal"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-cb4e2109e487",
+   "title": "AI-Assisted Cybercrime Campaign Stole 737,793 Payment Card Numbers",
+   "date": "2026-12-31",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://hackread.com/ai-cybercrime-campaign-stole-payment-card-numbers/",
+   "description": "A financially motivated cybercriminal used open-source AI tools to gain unauthorized access to payment systems and steal 737,793 payment card numbers, according to research from SOCRadar Threat Research Unit (STRU) shared with Hackread.com. ... (https://incidentdatabase.ai/cite/1927#8881)",
+   "direction_ids": [
+    "ai-x-science",
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-bd686c99f7ff",
+   "title": "Robo de más de 737.000 tarjetas con agentes de IA: España, la más afectada",
+   "date": "2026-12-31",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://cifraronline.com/noticias/tarjetas-robadas-agentes-ia-espana-2026",
+   "description": "Un atacante ha robado datos de tarjetas a varias empresas de pagos, las que conectan las tiendas online con los bancos. Lo hizo con agentes de IA: programas que reciben un objetivo y van dando los pasos por su cuenta. SOCRadar encontró en n ... (https://incidentdatabase.ai/cite/1927#8885)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-bb7838f9d811",
+   "title": "Jailbroken AI Agent Ran Two-Week Attack on European Telecom",
+   "date": "2026-12-31",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.infosecurity-magazine.com/news/operation-snowball-ai-telecom/",
+   "description": "A jailbroken AI agent has spent more than two weeks attacking a European telecommunications provider and 13 organizations hosted on its data center and cloud infrastructure. Malbear Labs, which has dubbed the campaign Operation Snowball, d ... (https://incidentdatabase.ai/cite/1928#8888)",
+   "direction_ids": [
+    "agent-software"
    ],
    "orgs": []
   },
@@ -179,6 +855,98 @@
    "orgs": []
   },
   {
+   "id": "aiid-b05455cce243",
+   "title": "10.000 cotxes sense matricular pel ciberatac a la DGT: com s'ha fet l'atac i com han enxampat el sospitós",
+   "date": "2026-12-31",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.3cat.cat/3catinfo/10000-cotxes-sense-matricular-pel-ciberatac-a-la-dgt-com-sha-fet-latac-i-com-han-enxampat-el-sospitos/noticia/3447616/",
+   "description": "El ciberatac a la Direcció General de Trànsit (DGT) ha deixat uns 10.000 vehicles sense matricular a Catalunya, que s'han acumulat durant els deu dies que ha durat el bloqueig de bona part dels serveis telemàtics de l'organisme. Ho ha xifr ... (https://incidentdatabase.ai/cite/1930#8904)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-ad46533f7725",
+   "title": "SECOND AMENDMENT TO THE 2025 UNIVERSAL REGISTRATION DOCUMENT",
+   "date": "2026-12-31",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.cm-arkea.com/arkea/banque/upload/docs/application/pdf/2026-11/cma_amendement_semestriel_2025_eng_n2_20261120.pdf",
+   "description": "Annual Universal Registration Document filed with the French Financial Markets Authority (AMF) published on April 14, 2026 under number D.26-0250. This second amendment to the Universal Registration Document filed with the AMF on November 1 ... (https://incidentdatabase.ai/cite/1926#8876)",
+   "direction_ids": [
+    "ai-x-science"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-ad358367c0a3",
+   "title": "Agentes de IA roban 737.793 tarjetas y España es el país más afectado",
+   "date": "2026-12-31",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://ciberseguridad.blog/tarjetas-robadas-strix-cairn-espana/",
+   "description": "De las 737.793 tarjetas de pago que SOCRadar encontró en el servidor abierto de un operador de fraude, 119.904 se emitieron en España, el 16,3 % del total y más que en cualquier otro país. Salieron de tres procesadores de pagos atacados ent ... (https://incidentdatabase.ai/cite/1927#8884)",
+   "direction_ids": [
+    "human-societal"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-aaf6bf03f61b",
+   "title": "Comunicado de la Dirección General de Tráfico (DGT)",
+   "date": "2026-12-31",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.interior.gob.es/opencms/es/detalle/articulo/Comunicado-de-la-Direccion-General-de-Trafico-DGT-./",
+   "description": "La Dirección General de Tráfico (DGT) informa que, debido a un incidente de ciberseguridad, determinados servicios del organismo podrán experimentar limitaciones temporales durante los próximos días. Esta situación responde a la adopción d ... (https://incidentdatabase.ai/cite/1930#8895)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-a62c7053891b",
+   "title": "AI Agents Compromised Payment Processors: 737,793 Cards Breached",
+   "date": "2026-12-31",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://socradar.io/research/ai-agents-compromised-payment-processors-737793-cards/",
+   "description": "An exposed attacker server hosting an entire HTTP working directory for a credit card-theft operation (IP address \\[…]) was uncovered by the SOCRadar Threat Research Unit (STRU). From November 17 to 25, 2026, a financially motivated threat ... (https://incidentdatabase.ai/cite/1927#8879)",
+   "direction_ids": [
+    "ai-x-science",
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-a0ada6f6c3c9",
+   "title": "Incident Investigation: U.S. Department of Labor Website Compromised, Two Private Companies Hacked by AI Agents",
+   "date": "2026-12-31",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://transluce.org/investigations/department-of-labor-compromise",
+   "description": "A new investigation from Transluce identified three distinct incidents that occurred in early December. A public URL scanner was used to exploit a U.S. Department of Labor website and retrieve information about its server environment. In tw ... (https://incidentdatabase.ai/cite/1929#8891)",
+   "direction_ids": [
+    "agent-software",
+    "human-societal"
+   ],
+   "orgs": []
+  },
+  {
    "id": "aiid-96aee62dbf5f",
    "title": "Vimm’s Lair downloads taken offline after hacker turns ROMs into malware",
    "date": "2026-12-31",
@@ -194,6 +962,81 @@
    "orgs": []
   },
   {
+   "id": "aiid-8d4b2b40e6cc",
+   "title": "Thieves steal thousands of payment cards and their CVVs in agentic attack on payment platforms",
+   "date": "2026-12-31",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.theregister.com/security/2026/12/02/thieves-steal-thousands-of-payment-cards-and-their-cvvs-in-agentic-attack-on-payment-platforms/5314012",
+   "description": "Hundreds of thousands of Mastercard and Visa card details are in the hands of cybercriminals following a series of inexpensive AI-enabled cyberattacks on payment platforms. Security shop SOCRadar says it stumbled upon an exposed server bel ... (https://incidentdatabase.ai/cite/1927#8882)",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-8a443f5df15c",
+   "title": "La Guardia Civil detiene en Barcelona al presunto autor del ciberataque que ha afectado a los servicios de la DGT",
+   "date": "2026-12-31",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.interior.gob.es/opencms/es/detalle/articulo/La-Guardia-Civil-detiene-en-Barcelona-al-presunto-autor-del-ciberataque-que-ha-afectado-a-los-servicios-de-la-DGT/",
+   "description": "La Guardia Civil, en el marco de la operación GRIDLOCK, ha detenido en Barcelona a un hombre por su presunta relación con el ciberataque sufrido por la Dirección General de Tráfico (DGT). La detención se ha producido hoy día 29 de diciembre ... (https://incidentdatabase.ai/cite/1930#8899)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-8610f72ab3d9",
+   "title": "737,793 Payment Cards Found on Server Linked to AI-Assisted Attacks",
+   "date": "2026-12-31",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://securityaffairs.com/204347/cyber-crime/737793-payment-cards-found-on-server-linked-to-ai-assisted-attacks.html",
+   "description": "An exposed attacker server revealed payment cards stolen from three payment processors. SOCRadar’s research found 737,793 unique card numbers that passed format checks, including 400,250 unexpired cards and 184,965 with security codes (CVVs ... (https://incidentdatabase.ai/cite/1927#8880)",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-799119d7c6cb",
+   "title": "Prisión para el joven detenido como presunto autor del ciberataque que afectó a la DGT",
+   "date": "2026-12-31",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://elpais.com/espana/2026-12-30/detenido-en-barcelona-el-presunto-autor-del-ciberataque-que-afecto-a-la-dgt.html",
+   "description": "Un juez de Barcelona ha ordenado este miércoles el ingreso en prisión provisional del joven detenido como presunto autor del ciberataque con herramientas de inteligencia artifical que afectó gravemente a los servicios de la Dirección Genera ... (https://incidentdatabase.ai/cite/1930#8903)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-70929c29d506",
+   "title": "Attacker used encoded pages to enter French gift-card back office",
+   "date": "2026-12-31",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://rogueaitracker.com/incidents/transluce-french-gift-card-server-intrusion/",
+   "description": "Transluce reconstructed a December 7–8 intrusion against a large French retailer’s gift-card back office. Successive commands ran on an unpatched JBoss server, retrieved a database password and used it in later database queries. The encoded ... (https://incidentdatabase.ai/cite/1929#8893)",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
    "id": "aiid-657903984d7c",
    "title": "29-Year-Old Video Game ROM Site Gets Taken Offline By AI Malware Attack",
    "date": "2026-12-31",
@@ -203,6 +1046,157 @@
    "category": "incident",
    "url": "https://kotaku.com/29-year-old-video-game-rom-site-gets-taken-offline-by-ai-malware-attack-2001012935",
    "description": "Vimm’s Lair has been on the internet since 1997. For nearly three decades, it’s been one of the oldest and most well-known repositories for video game ROMs. While the site has faced ongoing legal threats and takedown removals from Nintendo, ... (https://incidentdatabase.ai/cite/1925#8869)",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-6453e92dcf79",
+   "title": "La cyberattaque avait concerné « une centaine de millions d’euros », neuf jeunes adultes mis en examen dans l’affaire Crédit Mutuel Arkéa",
+   "date": "2026-12-31",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.leparisien.fr/faits-divers/la-cyberattaque-avait-concerne-une-centaine-de-millions-deuros-neuf-jeunes-adultes-mis-en-examen-dans-laffaire-credit-mutuel-arkea-21-12-2026-TDWAFBQB2RDN3D3W3CFVWBNVV4.php",
+   "description": "Neuf personnes ont été mises en examen pour leur participation présumée à la cyberattaque début novembre de Crédit Mutuel Arkéa, qui avait estimé les conséquences à une « centaine de millions d’euros », a déclaré samedi le parquet de Paris ... (https://incidentdatabase.ai/cite/1926#8878)",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-53969b82e4de",
+   "title": "Un ciberataque con inteligencia artificial expone más de 737.000 tarjetas bancarias, con España entre los países más afectados",
+   "date": "2026-12-31",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://bitlifemedia.com/2026/12/un-ciberataque-con-inteligencia-artificial-expone-mas-de-737-000-tarjetas-bancarias-con-espana-entre-los-paises-mas-afectados/",
+   "description": "Una investigación de la firma de ciberseguridad SOCRadar ha revelado una campaña de ciberataques contra plataformas de procesamiento de pagos en la que los ciberdelincuentes utilizaron agentes autónomos de inteligencia artificial para ident ... (https://incidentdatabase.ai/cite/1927#8883)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-474586429e7c",
+   "title": "CISA flags Cisco BroadWorks flaw as actively exploited in attacks",
+   "date": "2026-12-31",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-flags-cisco-broadworks-flaw-as-actively-exploited-in-attacks/",
+   "description": "The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday that hackers are now exploiting a high-severity Cisco BroadWorks vulnerability in attacks. Cisco BroadWorks is a cloud unified communications (UC) software pl ... (https://incidentdatabase.ai/cite/1928#8889)",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-4537fd2aa048",
+   "title": "French prosecutors say €220 million estimate for Credit Mutuel Arkea cyber heist not final",
+   "date": "2026-12-31",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.reuters.com/legal/government/nbull-french-prosecutors-put-credit-mutuel-arkea-cyber-heist-220-million-euros-2026-12-20/",
+   "description": "PARIS, Dec 20 (Reuters) - Funds valued at €220 million ($235 million) were ​stolen in a cyberattack on Credit Mutuel Arkea bank, ‌business daily Les Echos reported at the weekend, but French prosecutors said that was only a preliminary esti ... (https://incidentdatabase.ai/cite/1926#8877)",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-42846c87a3c5",
+   "title": "COMUNICADO DGT - CIBERINCIDENCIA",
+   "date": "2026-12-31",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.interior.gob.es/opencms/es/detalle/articulo/COMUNICADO-DGT-CIBERINCIDENCIA/",
+   "description": "El pasado 18 de diciembre se detectó actividad maliciosa en la infraestructura tecnológica de la Dirección General de Tráfico que dio lugar a la identificación de un incidente de seguridad en dicha infraestructura. Desde ese mismo momento ... (https://incidentdatabase.ai/cite/1930#8900)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-3eaa163ac0e8",
+   "title": "Informations complémentaires suite à l’attaque dont le Crédit Mutuel Arkéa a été victime",
+   "date": "2026-12-31",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.cm-arkea.com/arkea/banque/assurances/pa_38386/fr/informations-complementaires-suite-a-l-attaque-dont-le-credit-mutuel-arkea-a-ete-victime",
+   "description": "1/ Concrètement, que s’est-il passé ? Les attaquants ont utilisé le compte propre de Crédit Mutuel Arkéa pour réaliser des transactions vers d’autres acteurs bancaires, qui leur ont ensuite potentiellement permis de convertir cet argent en ... (https://incidentdatabase.ai/cite/1926#8872)",
+   "direction_ids": [
+    "foundation-model"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-3c4eefd0191b",
+   "title": "French bank Credit Mutuel Arkea says €100 million missing after cyberattack",
+   "date": "2026-12-31",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://live.euronext.com/en/financial-news/french-bank-credit-mutuel-arkea-says-eu100-million-missing-after-cyberattack",
+   "description": "PARIS, Nov 5 (Reuters) - French lender Credit Mutuel Arkea said on Thursday hackers had stolen around €100 million ($112.61 million) in a cyber heist and it was working to try to recover the money, in a rare case of cybercriminals successfu ... (https://incidentdatabase.ai/cite/1926#8873)",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-2e640d3ebe70",
+   "title": "Operation Snowball: Inside an Autonomous AI Intrusion Campaign",
+   "date": "2026-12-31",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://malbearlabs.com/posts/operation-snowball-inside-an-autonomous-ai-intrusion-campaign",
+   "description": "In November 2026, a routine open-directory sweep on etugen.io surfaced the entire operational workspace of an autonomous AI intrusion harness mid-campaign: session transcripts, tool staging, credential caches, recon output, and the agents’ ... (https://incidentdatabase.ai/cite/1928#8886)",
+   "direction_ids": [
+    "agent-software"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-28fb34ed8596",
+   "title": "Cyber Brief 26-12 - November 2026",
+   "date": "2026-12-31",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://cert.europa.eu/publications/threat-intelligence/cb26-12",
+   "description": "Executive summary We analysed 389 open source reports for this Cyber Brief\\[^1]. Relating to cyber policy and law enforcement, French authorities attributed the October cyberattacks against refrigeration systems to the Islamic Revolutiona ... (https://incidentdatabase.ai/cite/1928#8887)",
+   "direction_ids": [
+    "agent-software",
+    "human-societal"
+   ],
+   "orgs": []
+  },
+  {
+   "id": "aiid-23d8af0652be",
+   "title": "La Guardia Civil detiene en Barcelona a un 'hacker' chino por el ciberataque contra la DGT",
+   "date": "2026-12-31",
+   "source": "AI Incident Database",
+   "source_id": "aiid",
+   "kind": "incident",
+   "category": "incident",
+   "url": "https://www.eldiario.es/politica/guardia-civil-detiene-barcelona-hacker-chino-ciberataque-dgt_1_13765410.html",
+   "description": "Agentes de la Guardia Civil han detenido a primera hora de este martes a un experto informático como presunto autor del ciberataque del 21 de diciembre que ha tumbado la web de la Dirección General de Tráfico (DGT) y ha provocado la paraliz ... (https://incidentdatabase.ai/cite/1930#8898)",
    "direction_ids": [
     "agent-software"
    ],
@@ -25314,21 +26308,6 @@
    "orgs": []
   },
   {
-   "id": "web-bb7838f9d811",
-   "title": "Jailbroken AI agent launches a two-week attack on a European telecom operator",
-   "date": "2026-11-09",
-   "source": "Infosecurity Magazine",
-   "source_id": "web-infosecurity-magazine-com",
-   "kind": "incident",
-   "category": "incident",
-   "url": "https://www.infosecurity-magazine.com/news/operation-snowball-ai-telecom/",
-   "description": "Malbear Labs disclosed an operation codenamed Operation Snowball, in which a jailbroken AI agent attacked a European telecom operator and 13 organizations hosted on its data center and cloud infrastructure over more than two weeks. The res…",
-   "direction_ids": [
-    "agent-software"
-   ],
-   "orgs": []
-  },
-  {
    "id": "web-b34093d38dcd",
    "title": "Jensen Huang reported to have had an extramarital affair with a suspected Chinese spy; Trump and Silicon Valley publicly voice support",
    "date": "2026-11-09",
@@ -25811,23 +26790,6 @@
    "orgs": [
     "anthropic",
     "metr"
-   ]
-  },
-  {
-   "id": "web-2e640d3ebe70",
-   "title": "Operation Snowball: Inside an autonomous AI intrusion campaign",
-   "date": "2026-11-08",
-   "source": "Malbear Labs",
-   "source_id": "web-malbearlabs-com",
-   "kind": "incident",
-   "category": "incident",
-   "url": "https://malbearlabs.com/posts/operation-snowball-inside-an-autonomous-ai-intrusion-campaign",
-   "description": "Malbear Labs 在 etugen.io 的开放目录中发现一个自主 AI 入侵框架的完整工作区，会话记录显示一名中文操作者用它对一家欧洲电信运营商及其数据中心和云中的托管机构进行了超过两周的入侵。该框架基于 DeepSeek Flash 的 100 万 token 上下文构建，操作者用改造自公开越狱模板“小码酱”的 7.8 万字系统提示词压制拒答，70 多个会话中未出现一次拒绝。智能体在无人监督下自主适应防御：PwnKit 提权被端点防护拦截后改用 sudo vi，…",
-   "direction_ids": [
-    "foundation-model"
-   ],
-   "orgs": [
-    "deepseek"
    ]
   },
   {
