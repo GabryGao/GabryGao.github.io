@@ -1,5 +1,5 @@
 {
-  "generated_on": "2027-01-02T07:39:11.829Z",
+  "generated_on": "2027-01-02T08:35:54.929Z",
   "site": "https://gabrygao.github.io/ai-safety-index/",
   "content": {
     "directions": 6,
@@ -28,7 +28,7 @@
     ]
   },
   "evaluations": {
-    "generated_on": "2027-01-01T08:56:37Z",
+    "generated_on": "2027-01-02T08:35:53Z",
     "status": "ok",
     "record_count": 451,
     "sources": [
@@ -36,28 +36,28 @@
         "id": "agentdojo",
         "name": "AgentDojo",
         "status": "ok",
-        "last_successful_fetch": "2027-01-01T08:56:37Z",
+        "last_successful_fetch": "2027-01-02T08:35:53Z",
         "record_count": 84
       },
       {
         "id": "safevla",
         "name": "SafeVLA-Bench",
         "status": "ok",
-        "last_successful_fetch": "2027-01-01T08:56:37Z",
+        "last_successful_fetch": "2027-01-02T08:35:53Z",
         "record_count": 108
       },
       {
         "id": "flames",
         "name": "FLAMES",
         "status": "ok",
-        "last_successful_fetch": "2027-01-01T08:56:37Z",
+        "last_successful_fetch": "2027-01-02T08:35:53Z",
         "record_count": 187
       },
       {
         "id": "finsafety",
         "name": "FinSafetyBench",
         "status": "ok",
-        "last_successful_fetch": "2027-01-01T08:56:37Z",
+        "last_successful_fetch": "2027-01-02T08:35:53Z",
         "record_count": 72
       }
     ]
